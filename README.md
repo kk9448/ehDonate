@@ -1,18 +1,5 @@
 # eh捐赠教程
 
-e站表站: https://e-hentai.org/  
-e站里站: https://exhentai.org/  
-点击里站地址, 如果有内容出现, 则说明账号有里站权限
-
-图文教程如果有疏漏之处,可以参考视频教程  
-[视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
-
-不明白的地方可以tg群里提问  
-https://t.me/carbon_research
-
-实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200RMB(自己立刻捐赠成本约为150RMB) 详情请见  
-[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
-
 ## 目录
 
 *  [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
@@ -25,11 +12,37 @@ https://t.me/carbon_research
 
 *  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
-## 1.捐赠与不捐赠区别
+## 1.捐赠准备
 
-eh有一部分内容(里区), 仅针对部分用户开放
+e站表站: https://e-hentai.org/  
+e站里站: https://exhentai.org/  
 
-**捐赠**: 可以立刻解锁里站权限(表站看里站内容), 立刻浏览全部eh内容，表站的速度个人感觉也比里站快\
+1. 自己的e站账户, 没有账户请注册
+[e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
+2. 自己的币安账户, 没有账户请注册
+[币安注册链接](https://www.bsmkweb.cc/join?ref=R1SE0A44)  
+3. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.cc/join?ref=R1SE0A44), 完成第一笔合约交易会送7美元, 成本为100 RMB(不完成则还为150 RMB)
+4. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB
+[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
+
+图文教程如果有疏漏之处,可以参考视频教程  
+[视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
+
+不明白的地方可以tg群里提问  
+https://t.me/carbon_research
+
+
+## 2.捐赠与不捐赠区别
+
+里站会比表站多出一部分内容
+里站权限可以免费获得, 但是对注册ip, 邮箱等有着严格的要求
+机场的ip一般都不符合条件
+捐赠后, 无论注册ip和邮箱, 表站立刻可以浏览全部内容, 和里站完全一致
+表站相对来说, 下载速度会更快, 捐赠用户推荐选择表站
+点击里站地址, 如果有内容出现, 则说明账号有里站权限  
+
+**捐赠**: 在表站即可立即浏览eh全部内容, 表站的速度个人感觉也比里站快  
+
 **不捐赠**: 新注册之后, 没有里区权限,如果想获得里区权限,需要使用原生欧美ip注册, 等待大约2周,有一定机率可以进入里区, 比较拼人品
 
 捐赠用户还会获得一些额外权限  
