@@ -22,7 +22,7 @@ e站里站: https://exhentai.org/
 2. 自己的币安账户, 没有账户请注册  
 [币安注册链接](https://www.bsmkweb.cc/join?ref=R1SE0A44)  
 1. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.cc/join?ref=R1SE0A44), 完成第一笔合约交易会送7美元,  
-成本为100 RMB(不完成则还为150 RMB)
+完成新手任务,成本为100 RMB(不完成则还为150 RMB)
 2. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB  
 [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
