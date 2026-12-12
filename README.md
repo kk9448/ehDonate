@@ -6,7 +6,7 @@
 
 *  [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利)
 
-*  [BN购买美股(英伟达)教程](https://github.com/kk9448/ehDonate/tree/main/BN购买美股(英伟达)教程)
+*  [BN购买美股教程](BN购买美股教程/README.md)
 
 *  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载教程)  
 
@@ -81,7 +81,7 @@ https://t.me/carbon_research
 
 币安是世界最大的数字资产交易平台, 无需换汇美元, 即可交易**美股**与**数字货币**,
 
-[BN购买美股(英伟达)教程](https://github.com/kk9448/ehDonate/tree/main/BN购买美股(英伟达)教程)
+[BN购买美股教程](BN购买美股教程/README.md)
 
  (注册时请不要使用美国ip, 使用链接或者手动输入邀请码 **R1SE0A44**注册, 即获得 完成任意一笔合约交易,可领取7美元)  
 

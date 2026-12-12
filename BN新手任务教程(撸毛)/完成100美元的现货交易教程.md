@@ -6,7 +6,7 @@
 
 *  [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利)
 
-*  [BN购买美股(英伟达)教程](https://github.com/kk9448/ehDonate/tree/main/BN购买美股(英伟达)教程)
+*  [BN购买美股教程](../BN购买美股教程/README.md)
 
 *  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载教程)  
 

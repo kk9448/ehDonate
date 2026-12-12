@@ -6,7 +6,7 @@
 
 *  [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/blob/main/Eh捐赠用户特别福利.md)
 
-*  [内地购买美股教程](https://github.com/kk9448/ehDonate/blob/main/币安购买美股教程.md)
+*  [内地购买美股教程](../BN购买美股教程/README.md)
 
 *  [Ehv最新版本下载](Ehv最新版本下载.md)  
 
