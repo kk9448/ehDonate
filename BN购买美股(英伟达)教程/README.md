@@ -14,13 +14,13 @@
 
 只需注册币安账户, 即刻购买美股
 ------------
-[币安注册链接](https://www.bsmkweb.cc/join?ref=R1SE0A44) 
+[币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) 
 
 国内炒美股一直比较困难
 
 很多朋友想买**美股**，但一直被复杂的海外开户流程和高门槛劝退。
 
-现在只需要注册一个[币安账户](https://www.bsmkweb.cc/join?ref=R1SE0A44)，就能直接买卖美国上市股票和 ETF 了。
+现在只需要注册一个[币安账户](https://www.bsmkweb.net/join?ref=R1SE0A44)，就能直接买卖美国上市股票和 ETF 了。
 
 最低 5 美元就能起投，不用来回折腾换汇转账，在熟悉的币安界面就能低成本体验美股的魅力。
 
