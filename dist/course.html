@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="金融研究自动化实战课程。从 Python 收益率计算到只读 MCP 行情工具，用 NMR 和美股案例练习可复查的研究流程。">
+<title>金融研究自动化实战课｜研究与实作</title>
+<style>
+:root{color-scheme:light;--ink:#112e2b;--muted:#4c625d;--paper:#f5f7f1;--line:#cfdad3;--green:#c5f36b;--dark:#102d28}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #478b58;outline-offset:5px}[hidden]{display:none!important}.wrap{width:min(1140px,calc(100% - 56px));margin:auto}header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}.brand{font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:10px}.brand span{display:grid;place-items:center;border-radius:8px;background:var(--dark);color:var(--green);width:33px;height:33px;font-family:monospace}nav{display:flex;gap:25px}nav a{text-decoration:none;font-size:15px}nav a:hover{text-decoration:underline}.hero{padding:76px 0 64px;display:grid;grid-template-columns:1fr .92fr;gap:42px;align-items:center}.eyebrow,.tag{font-size:14px;color:var(--muted);font-weight:650;letter-spacing:.08em}.hero h1{font-size:clamp(38px,5.1vw,73px);line-height:1.13;letter-spacing:-.06em;margin:15px 0 23px}.hero p{max-width:470px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.button{background:var(--green);color:var(--ink);border:1px solid transparent;display:inline-flex;align-items:center;min-height:46px;padding:9px 18px;border-radius:7px;font-weight:700;text-decoration:none}.button.alt{background:transparent;border-color:#aabdaf}.panel{background:var(--dark);color:#edf9ef;border-radius:16px;min-height:355px;padding:28px 30px;position:relative;overflow:hidden;background-image:linear-gradient(#c4f36b0d 1px,transparent 1px),linear-gradient(90deg,#c4f36b0d 1px,transparent 1px);background-size:27px 27px}.panel .tag{color:#b7d3c5}.panel h2{font-size:24px;margin:5px 0 20px}.section{padding:46px 0 65px;border-top:1px solid var(--line)}h2{font-size:clamp(27px,4vw,43px);line-height:1.2;letter-spacing:-.04em;margin:0 0 12px}.intro{color:var(--muted);margin:0 0 22px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}button{font:inherit;font-size:15px;color:inherit;background:transparent;border:1px solid var(--line);border-radius:30px;padding:6px 15px;cursor:pointer}button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:start}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.card h3{font-size:22px;line-height:1.35;margin:8px 0}.card p{margin:10px 0;color:var(--muted)}summary{cursor:pointer;font-weight:700;margin-top:17px}details[open] summary{margin-bottom:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf3ed;padding:12px;border-radius:6px;font-size:14px}.projects{display:grid;grid-template-columns:1fr 1fr;gap:15px}.project{background:#e4eee6}.about{max-width:690px}footer{border-top:1px solid var(--line);color:var(--muted)}@media(max-width:760px){.wrap{width:calc(100% - 34px)}.hero,.grid,.projects{grid-template-columns:1fr}.hero{padding-top:43px;gap:26px}.panel{min-height:auto;padding:23px}nav{gap:12px}header .wrap{gap:8px}.brand{gap:6px}nav a{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.course-panel{min-height:315px}.case-row{display:grid;grid-template-columns:44px 1fr;gap:15px;border-top:1px solid #749582;padding:10px 0;align-items:baseline}.case-row span{color:var(--green);font-weight:700}.case-row p{margin:0;font-size:15px}.case-link{display:inline-block;margin-top:12px;color:#edf9ef}.course-heading{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start;margin-bottom:22px}.course-heading .intro{max-width:630px;margin-bottom:0}.course-note{background:#e4eee6;border-radius:9px;padding:12px 16px}.course-note p{margin:4px 0;font-size:15px;color:var(--muted)}.curriculum{align-items:stretch}.curriculum .card{display:flex;flex-direction:column}.curriculum a{margin-top:auto;padding-top:6px}.button:hover{filter:brightness(.95)}@media(max-width:760px){.course-heading{grid-template-columns:1fr;gap:12px}.course-panel{min-height:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#"><span aria-hidden="true">R</span>研究与实作</a><nav aria-label="主导航"><a href="#curriculum">课程大纲</a><a href="#tutorials">试看</a><a href="#projects">案例</a></nav></div></header>
+<main>
+<section class="hero wrap">
+<div><div class="eyebrow">Python · 市场数据 · AI / MCP</div><h1>金融研究自动化<br>实战课</h1><p>从计算一组收益率开始，练习校验行情数据、设计只读 MCP 工具，把重复查询整理成可复查的研究流程。</p><div class="actions"><a class="button" href="#returns" data-lesson="returns">免费试看第一课</a><a class="button alt" href="#curriculum">查看课程大纲</a></div></div>
+<div class="panel course-panel"><div class="tag">课程案例</div><h2>一份 NMR 研究笔记怎么做？</h2><div class="case-row"><span>获取</span><p>对齐现货价格和永续持仓的时间窗口</p></div><div class="case-row"><span>核对</span><p>区分合约数量和美元名义价值</p></div><div class="case-row"><span>输出</span><p>记录变化幅度、数据来源和待核实项</p></div><a class="case-link" href="#projects">查看课程案例</a></div>
+</section>
+<div class="wrap">
+<section id="curriculum" class="section"><div class="course-heading"><div><h2>课程大纲</h2><p class="intro">适合想把手动查行情、整理数据变成固定流程的投资研究者。学过变量、列表和函数，就能跟着示例练习。</p></div><div class="course-note"><strong>准备工具</strong><p>Python 3 和编辑器。试看使用固定样本，无需账户或 API 密钥。</p></div></div>
+<div class="grid curriculum">
+<article class="card"><span class="tag">Python 数据处理</span><h3>计算并校验收益率</h3><p>选定基准价格，用同一起点比较不同资产，并用等比例样本核对结果。</p><a href="#returns" data-lesson="returns">试看收益率计算</a></article>
+<article class="card"><span class="tag">市场数据解读</span><h3>拆解价格与持仓变化</h3><p>用一致的交易所、合约和时间窗口比较 OI，写出数据能支持的判断。</p><a href="#open-interest" data-lesson="open-interest">试看持仓量分析</a></article>
+<article class="card"><span class="tag">AI 与 MCP</span><h3>设计只读行情工具</h3><p>为 Agent 定义查询输入、成功响应和错误状态，用模拟行情验证行为。</p><a href="#mcp" data-lesson="mcp">试看工具设计</a></article>
+</div></section>
+<section id="tutorials" class="section"><h2>课程试看</h2><p class="intro">打开任意一课，跟着示例完成一道小练习。</p>
+<div class="filters" aria-label="筛选教程"><button type="button" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="python" aria-pressed="false">Python</button><button type="button" data-filter="mcp" aria-pressed="false">AI / MCP</button><button type="button" data-filter="finance" aria-pressed="false">金融研究</button></div>
+<div class="grid">
+<article class="card lesson" data-category="python"><span class="tag">Python · 入门</span><h3>计算累计收益率</h3><p>把不同价格水平的资产放在同一个起点比较。</p><details id="returns"><summary>打开教程</summary><p>先按时间排序并统一交易时段，再用第一笔有效价格作基准。以下示例可直接用 Python 运行。</p><pre><code>prices = [100, 105, 102, 110]
+base = prices[0]
+returns = [round((p / base - 1) * 100, 2)
+           for p in prices]
+print(returns)</code></pre><p>验证输出为 [0.0, 5.0, 2.0, 10.0]。将另外一组价格换成 [200, 210, 204, 220]，检查两个序列是否一致。</p></details></article>
+<article class="card lesson" data-category="mcp"><span class="tag">AI / MCP · 入门</span><h3>设计只读行情工具</h3><p>用模拟报价练习定义输入、输出和失败状态。</p><details id="mcp"><summary>打开教程</summary><p>定义工具 get_quote，输入为 symbol。先写一个离线处理函数，再把它接到所用 MCP 框架的工具注册入口。</p><pre><code>def get_quote(symbol):
+    if symbol.upper() != "NMRUSDT":
+        return {"error": "unsupported_symbol"}
+    return {"symbol": "NMRUSDT",
+            "price": 10.0, "source": "mock"}</code></pre><p>分别传入 nmrusdt 和 UNKNOWN，确认成功报价带有模拟来源，未知代码返回明确错误。真实接入时增加报价时间和超时处理。</p></details></article>
+<article class="card lesson" data-category="finance"><span class="tag">金融研究 · 入门</span><h3>读懂永续合约持仓量</h3><p>对照价格和 OI，区分持仓变化与方向判断。</p><details id="open-interest"><summary>打开教程</summary><p>先用同一交易所、同一合约和同一时间窗口取两个 OI 快照。用合约数量口径对比，减少美元名义价值随价格变化的影响。</p><p>练习使用模拟数据。价格从 10 升到 11，OI 从 1,000 张升到 1,200 张。价格涨 10%，未平仓合约数增 20%。每张合约都有多空双方，因此这些数据无法单独确认哪一方更主动。</p></details></article>
+</div>
+</section>
+<section id="projects" class="section"><h2>课程案例</h2><p class="intro">看看同一套数据校验和记录方法，如何用于加密市场和美股研究。</p><div class="projects">
+<article class="card project"><span class="tag">研究案例 · 加密市场</span><h3>NMR 每日监控</h3><p>并列记录现货价格、永续持仓、资金费率和链上事件。每天保留数据时间与来源，便于对照变化。</p><a href="#open-interest" data-lesson="open-interest">阅读持仓量教程</a></article>
+<article class="card project"><span class="tag">研究案例 · 美股</span><h3>美股新闻与行情日报</h3><p>汇总公司公告、监管披露和行情，把重复报道归并到同一事件，并标记有待确认的信息。</p><a href="#returns" data-lesson="returns">阅读收益率教程</a></article>
+</div></section>
+<section id="about" class="section"><div class="about"><h2>从第一组数据开始</h2><p>用四个模拟价格算出累计收益率，再拿第二组价格核对结果。代码可以直接复制到 Python 运行。</p><a class="button" href="#returns" data-lesson="returns">打开第一课</a></div></section>
+</div>
+</main>
+<footer><div class="wrap"><span>研究与实作</span><a href="#">回到顶部</a></div></footer>
+<script>
+const filters = [...document.querySelectorAll('[data-filter]')];
+const lessons = [...document.querySelectorAll('.lesson')];
+function showCategory(category) {
+  filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
+  lessons.forEach(lesson => { lesson.hidden = category !== 'all' && lesson.dataset.category !== category; });
+}
+filters.forEach(button => button.addEventListener('click', () => showCategory(button.dataset.filter)));
+function revealLesson(id) {
+  const lesson = document.getElementById(id);
+  if (lesson?.tagName === 'DETAILS') {
+    showCategory('all');
+    lesson.open = true;
+    lesson.scrollIntoView({block: 'start'});
+    lesson.querySelector('summary')?.focus({preventScroll: true});
+  }
+}
+document.querySelectorAll('[data-lesson]').forEach(link =>
+  link.addEventListener('click', () => revealLesson(link.dataset.lesson))
+);
+window.addEventListener('hashchange', () => revealLesson(location.hash.slice(1)));
+revealLesson(location.hash.slice(1));
+</script>
+</body>
+</html>
