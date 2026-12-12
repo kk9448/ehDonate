@@ -101,16 +101,16 @@ https://t.me/carbon_research
 
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/05/1552690628.png" width="400px">
+<img src="media/1552690628.png" width="400px">
 
 交易选项卡中, 选择c2c
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/2772776738.jpeg" width="400px">
+<img src="media/手机交易选项卡C2C.jpeg" width="400px">
 
 就可以使用银行卡,微信,支付宝,购买usdt了  
 选择快捷区, 输入150
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/4020565188.jpeg" width="400px">
+<img src="media/购买usdt.jpeg" width="400px">
 
 所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, **1 USDT就相当于1美元**)进行交易的
 注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了
@@ -119,23 +119,23 @@ https://t.me/carbon_research
 
 首页中选择最上方的搜索框, 输入bch
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/3153137878.jpeg" width="400px">
+<img src="media/3153137878.jpeg" width="400px">
 
 选择bch/usdt交易对
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/4148300901.jpeg" width="400px">
+<img src="media/选择bch_usdt交易对.jpeg" width="400px">
 
 点击买入
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/229552120.jpeg" width="400px">
+<img src="media/点击买入.jpeg" width="400px">
 
 选择市单价, 输入20,点击买入bch
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/2571400450.jpeg" width="400px">
+<img src="media/输入20.jpeg" width="400px">
 
 如果想把bch换成usdt, 则
 
-<img src="http://sinner.ehentai.info/usr/uploads/2026/04/2740250428.png" width="400px">
+<img src="media/2740250428.png" width="400px">
 
 
 因为捐赠需要的是bch, 如果需要捐赠  
@@ -149,16 +149,16 @@ https://t.me/carbon_research
 
 之后在底部选择资金, 在上方选择现货选项卡, 点击bch
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/1474867040.jpeg" width="400px">
+<img src="media/点击bch.jpeg" width="400px">
 
 
 选择提现
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/909008597.jpeg" width="400px">
+<img src="media/选择提现.jpeg" width="400px">
 
 选择通过区块链转账
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/2458589661.jpeg" width="400px">
+<img src="media/选择通过区块链转账.jpeg" width="400px">
 
 然后进入e站, My Home → Donation → Bitcoin Cash  
 红色方块中的一串数字, 就是自己eh账户的bch地址,复制下来, 之后要填写到币安的提现地址之中.
@@ -168,7 +168,7 @@ https://t.me/carbon_research
 提现地址填写我们上一步中获取的, 自己eh账户的bch地址, 复制粘贴到币安的提现地址  
 主网络选择bch,输入需要提现的数量,点击提现
 
-<img src="http://sinner.ehentai.info/usr/uploads/2024/01/3165186840.jpeg" width="400px">
+<img src="media/选择bch网络.jpeg" width="400px">
 
 
 
