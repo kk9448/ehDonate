@@ -14,7 +14,7 @@
 
 ## 1.捐赠准备
 
-需要准备2个账户
+需要准备2个账户, e站账户和币安账户
 
 1. 自己的e站账户, 没有账户请注册  
 [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
