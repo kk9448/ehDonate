@@ -14,13 +14,17 @@
 
 ## 1.捐赠准备
 
-e站表站: https://e-hentai.org/  
-e站里站: https://exhentai.org/  
+需要准备2个账户
 
 1. 自己的e站账户, 没有账户请注册  
 [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
 2. 自己的币安账户, 没有账户请注册  
 [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  
+
+### 1.1捐赠成本
+
+2026年12月: 自己捐赠成本约150 RMB, 如果之前没有币安账户, 参加币安12月活动, 即可免费获得e站铜星, 活动教程如下
+
 1. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 完成第一笔合约交易会送7美元,  
 完成新手任务,成本为100 RMB(不完成则还为150 RMB)
 2. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB  
@@ -34,6 +38,9 @@ https://t.me/carbon_research
 
 
 ## 2.捐赠与不捐赠区别
+
+e站表站: https://e-hentai.org/  
+e站里站: https://exhentai.org/  
 
 里站会比表站多出一部分内容
 里站权限可以免费获得, 但是对注册ip, 邮箱等有着严格的要求
