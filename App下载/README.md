@@ -11,18 +11,6 @@
 *  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
 
-Ehv各版本下载
-------------
-
-**Ehviewer-xiaojieonly 版**  
-https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases
-
-**ENekoInverter 版**  
-https://github.com/EhViewer-NekoInverter/EhViewer/releases
-
-**FooIbar 版**  
-https://github.com/FooIbar/EhViewer/releases
-
 币安App下载
 ------------
 
@@ -34,6 +22,18 @@ https://github.com/kk9448/ehDonate/blob/main/App下载/安卓手机下载币安A
 
 苹果手机下载币安App教程  
 https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md
+
+Ehv各版本下载
+------------
+
+**Ehviewer-xiaojieonly 版**  
+https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases
+
+**ENekoInverter 版**  
+https://github.com/EhViewer-NekoInverter/EhViewer/releases
+
+**FooIbar 版**  
+https://github.com/FooIbar/EhViewer/releases
 
 # Ehv的历史介绍
 
