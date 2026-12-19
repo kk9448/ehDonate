@@ -18,7 +18,7 @@
 
 1. 自己的e站账户, 没有账户请注册  
 [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
-2. 自己的币安账户, 没有账户请注册 (邀请码R1SE0A44)
+2. 自己的币安账户, 没有账户请注册 (邀请码R1SE0A44)  
 [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  
 
 ## 1.1捐赠成本
