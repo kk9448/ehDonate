@@ -1,6 +1,6 @@
 ## e站捐赠教程
 
-## 导航
+## 相关导航
 
 *  [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
 
@@ -12,8 +12,21 @@
 
 *  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
+## 0. 教程结构
 
-## 1.捐赠准备
+| 你的情况 | 从这里开始 |
+| --- | --- |
+| 从0开始, 完全不了解 | [1.捐赠前需要准备什么？](#cost) |
+| 捐赠与不捐赠区别 | [2.捐赠与不捐赠区别](#different) |
+| 获取自己的e站捐赠地址| [3.获取地址与核对数量](#address) |
+| 注册币安与下载 | [4.注册币安与下载](#binance)|
+| 币安App提现操作 | [5.1手机 App教程](#mobile) |
+| 币安App提现操作 | [5.2电脑网页版教程](#desktop) |
+| 确认捐赠 | [确认到账](#finish) · [常见问题](#faq) |
+
+<a id="cost"></a>  
+
+## 1.捐赠前需要准备什么？
 
 需要准备2个账户, e站账户和币安账户
 
@@ -49,6 +62,8 @@
 https://t.me/carbon_research
 
 
+<a id="different"></a>  
+
 ## 2.捐赠与不捐赠区别
 
 e站表站: https://e-hentai.org/  
@@ -72,6 +87,8 @@ e站里站: https://exhentai.org/
 有疑问的话, 欢迎加入群组讨论  
 https://t.me/carbon_research
 
+
+<a id="address"></a>  
 ## 3.获取自己e站账户的捐赠地址
 
 进入e站, My Home → Donation → Bitcoin Cash
@@ -83,9 +100,10 @@ https://t.me/carbon_research
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
-## 4.如何购买数字货币
 
-**个人推荐**
+<a id="binance"></a>  
+## 4.注册币安购买数字货币
+
 
 **币安**: [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  
 
@@ -101,7 +119,10 @@ https://t.me/carbon_research
 
 [苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md)
 
-## 5.1手机版教程(网页版教程在后边)
+<a id="mobile"></a>
+
+
+## 5.1手机版教程
 
 首先在[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
 
@@ -184,6 +205,8 @@ https://t.me/carbon_research
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
 
 
+<a id="desktop"></a>  
+
 ## 5.2网页版教程
 
 切换语言为简体中文
@@ -236,11 +259,19 @@ https://t.me/carbon_research
 
 ![提现bch2.jpeg](media/提现bch2.jpeg)
 
+<a id="finish"></a>  
+
+## 6. 确认捐赠  
+
 ![捐赠数量.jpeg](media/捐赠数量.jpeg)
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
 
-## 6.如何使用15美元达到捐赠20美元的效果
+<a id="faq"></a>
+
+## 8.其他问题
+
+## 8.1 如何使用15美元达到捐赠20美元的效果
 
 e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
 
@@ -256,7 +287,7 @@ tips: 矿工费: 因为所有的虚拟货币要记录在链上, 所以每笔链�
 **比特现金(BCH)**  
 提现手续费为0.001BCH, 以700美元/BCH计价, 手续费为0.7美金，比特币(BTC) 提现手续费为0.0005BTC, 以40000美元/BTC计价, 提现手续费为20美金
 
-## 7.捐赠有10%的奖励
+## 8.2 捐赠有10%的奖励
 
 *   首先, e站对于所有对捐赠, 都有10%的额外奖励(bonus), 举例来说
 
@@ -272,7 +303,7 @@ x = 18.2
 也就是说, 只需要捐赠18.2美元, 就想当与捐赠20美元  
 那么如何只使用15美元呢, 请继续往下看
 
-## 8.利用虚拟币的涨跌
+## 8.3利用虚拟币的涨跌
 
 *   e站对与虚拟货币的计价方式, 并不是实时的价格, 而是以过去一段时间的平均值进行计算的, 而虚拟货币交易所, 是以实时的价格来计算的, 虚拟货币有一个特点, 就是经常涨跌, 我们就是要利用虚拟货币的涨跌, 来降低我们的成本
 
