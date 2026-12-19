@@ -1,6 +1,4 @@
-# e站捐赠教程
-
-## 目录
+# 目录
 
 *  [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
 
@@ -11,6 +9,8 @@
 *  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)  
 
 *  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
+
+## e站捐赠教程
 
 ## 1.捐赠准备
 
