@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="source-revision" content="be2e15d5961ce05b0a00dea84c50e2d26cca1fae">
+<title>EH 捐赠教程｜ehDonate</title>
+<link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
+<link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
+<style>:root {
+  color-scheme: dark;
+  --sidebar-width: 265px;
+  --page: #121a27;
+  --ink: #e5edf6;
+  --muted: #a8b7c9;
+  --line: #334155;
+  --link: #72cdf7;
+  --surface: #1b2738;
+  --surface-hover: #23364b;
+  --sidebar: #1f2937;
+  --sidebar-text: #aeb9c8;
+  --active: #19b5ef;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 88px; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.75 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
+.site-sidebar {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--sidebar-width);
+  background: var(--sidebar);
+  color: #fff;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  z-index: 10;
+  scrollbar-width: thin;
+  scrollbar-color: #536171 transparent;
+}
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 27px 23px 25px;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  color: #f8fafc;
+  text-decoration: none;
+}
+.brand-icon {
+  display: block;
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  border: 1px solid #526477;
+  border-radius: 8px;
+}
+.sidebar-nav { padding: 0 0 24px; }
+.sidebar-section { margin: 0; padding: 11px 24px 7px; color: #8494a8; font-size: 12px; font-weight: 650; }
+.sidebar-nav ul { list-style: none; margin: 0 0 13px; padding: 0; }
+.sidebar-nav li { margin: 0; }
+.sidebar-nav a {
+  border-left: 4px solid transparent;
+  padding: 11px 15px 11px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 48px;
+  text-decoration: none;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 650;
+  color: var(--sidebar-text);
+  transition: background .15s, color .15s;
+}
+.sidebar-nav a:hover { background: #283649; color: #f3f6fa; }
+.sidebar-nav a[aria-current="page"] {
+  border-left-color: var(--active);
+  color: var(--active);
+  background: #23384a;
+}
+.menu-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 25px;
+  font: 400 24px/1 system-ui, "Arial Unicode MS", sans-serif;
+  color: currentColor;
+}
+.site-body { margin-left: var(--sidebar-width); min-height: 100vh; }
+.site-header {
+  position: sticky;
+  top: 0;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 12px clamp(20px, 4vw, 56px);
+  gap: 16px;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+  z-index: 5;
+}
+.source-link { font-size: 14px; font-weight: 650; }
+.mobile-brand, .menu-toggle { display: none; }
+.site-content { padding: 0 clamp(24px, 4.5vw, 64px); }
+.readme { max-width: 820px; margin: 0 auto; padding: 40px 0 64px; overflow-wrap: anywhere; min-width: 0; }
+.readme h1 { font-size: clamp(32px, 4vw, 54px); line-height: 1.15; letter-spacing: -.035em; margin: 0 0 22px; }
+.readme h2 { margin: 34px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: clamp(24px, 3vw, 36px); line-height: 1.3; }
+.readme h3 { font-size: 21px; margin: 28px 0 10px; }
+.readme p { margin: 0 0 16px; }
+.readme ul, .readme ol { padding-left: 1.5em; }
+.readme li { margin: 4px 0; }
+.readme li p { margin: 0 0 5px; }
+.readme a { font-weight: 550; }
+.readme a:hover { background: var(--surface-hover); color: #a5e4ff; }
+.readme figure { margin: 1em 0; }
+.readme img { display: block; margin: 10px 0; max-width: 100%; height: auto; border-radius: 5px; }
+.readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
+.readme code { background: var(--surface); padding: 2px 4px; }
+.readme figcaption { color: var(--muted); }
+.readme table { width: 100%; border-collapse: collapse; }
+.readme th, .readme td { padding: 8px; border: 1px solid var(--line); text-align: left; }
+.readme th { background: var(--surface-hover); }
+.readme tr:nth-child(even) td { background: var(--surface); }
+.readme blockquote { border-left: 4px solid var(--active); background: var(--surface); padding: 12px 16px; margin: 1rem 0; }
+.site-footer { border-top: 1px solid var(--line); padding: 22px clamp(24px,4.5vw,64px); font-size: 14px; color: var(--muted); }
+.site-footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 820px; margin: auto; }
+@media (max-width: 760px) {
+  .site-body { margin-left: 0; }
+  .site-header { min-height: 60px; padding: 10px 16px; justify-content: flex-start; }
+  .mobile-brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 800; font-size: 19px; color: var(--ink); margin-right: auto; }
+  .mobile-brand .brand-icon { flex: 0 0 25px; width: 25px; height: 25px; border-radius: 6px; }
+  .menu-toggle { display: grid; place-items: center; width: 38px; height: 38px; background: var(--sidebar); border: 0; border-radius: 6px; color: #fff; cursor: pointer; font-size: 22px; }
+  .site-sidebar { display: none; top: 60px; width: min(280px, 87vw); box-shadow: 18px 0 50px #0f172a33; }
+  .site-sidebar.is-open { display: block; }
+  .sidebar-brand { display: none; }
+  .sidebar-nav { padding-top: 12px; }
+  .site-content { padding-inline: 20px; }
+  .readme { padding: 26px 0 50px; }
+  .readme h1 { font-size: clamp(30px, 8vw, 43px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-nav a { transition: none; }
+}
+</style>
+</head>
+<body>
+<aside class="site-sidebar" id="site-sidebar">
+<a class="sidebar-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="35" height="35" alt=""><span>ehDonate</span></a>
+<nav class="sidebar-nav" aria-label="网站导航"><div class="sidebar-section">捐赠与服务</div><ul><li><a href="/" aria-current="page"><span class="menu-icon" aria-hidden="true">⌂</span><span>网站首页</span></a></li><li><a href="/donor-benefits.html"><span class="menu-icon" aria-hidden="true">☆</span><span>捐赠用户福利</span></a></li><li><a href="/proxy-donation.html"><span class="menu-icon" aria-hidden="true">◇</span><span>代捐赠</span></a></li><li><a href="/binance-promotion.html"><span class="menu-icon" aria-hidden="true">▤</span><span>币安活动</span></a></li><li><a href="/us-stocks.html"><span class="menu-icon" aria-hidden="true">▥</span><span>币安购买美股</span></a></li><li><a href="/app-downloads.html"><span class="menu-icon" aria-hidden="true">⇩</span><span>App 下载教程</span></a></li></ul><div class="sidebar-section">更多教程</div><ul><li><a href="/binance-android.html"><span class="menu-icon" aria-hidden="true">▣</span><span>安卓手机下载币安</span></a></li><li><a href="/binance-ios.html"><span class="menu-icon" aria-hidden="true">◉</span><span>苹果手机下载币安</span></a></li><li><a href="/first-deposit.html"><span class="menu-icon" aria-hidden="true">↓</span><span>首次充值教程</span></a></li><li><a href="/spot-trading.html"><span class="menu-icon" aria-hidden="true">↔</span><span>现货交易教程</span></a></li><li><a href="/futures-tutorial.html"><span class="menu-icon" aria-hidden="true">⇄</span><span>合约交易教程</span></a></li></ul></nav>
+</aside>
+<div class="site-body">
+<header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="https://github.com/kk9448/ehDonate/blob/main/README.md" rel="noopener" target="_blank">GitHub 原文</a></header>
+<main class="site-content">
+<article class="readme" id="readme"><h1 id="eh捐赠教程">eh捐赠教程</h1>
+<h2 id="目录">目录</h2>
+<ul>
+<li><p><a href="/index.html">Eh捐赠教程</a></p>
+</li>
+<li><p><a href="/donor-benefits.html">E站捐赠用户特别福利</a></p>
+</li>
+<li><p><a href="/us-stocks.html">BN购买美股教程</a></p>
+</li>
+<li><p><a href="/app-downloads.html">Ehv最新版本下载</a></p>
+</li>
+<li><p><a href="/proxy-donation.html">代捐赠</a></p>
+</li>
+</ul>
+<h2 id="1捐赠准备">1.捐赠准备</h2>
+<p>需要准备2个账户, e站账户和币安账户</p>
+<ol>
+<li>自己的e站账户, 没有账户请注册<br/>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&amp;CODE=00">e站注册链接</a></li>
+<li>自己的币安账户, 没有账户请注册 (邀请码R1SE0A44)
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44">币安注册链接</a></li>
+</ol>
+<h2 id="11捐赠成本">1.1捐赠成本</h2>
+<p>日常捐赠成本约150 RMB</p>
+<p>如果币安有新用户活动(并不是每天都有)<br/>
+有活动我会在下方更新, 活动结束我会删除<br/>
+每次活动力度也不同<br/>
+12月的活动个人觉得可以参与</p>
+<p>2026年12月活动: 免费获得e站铜星<br/>
+如果之前没有币安账户, 12月<a href="https://www.bsmkweb.net/join?ref=R1SE0A44">注册币安</a><br/>
+(或手动输入币安邀请码R1SE0A44), 即可免费获得e站铜星</p>
+<p>详见<a href="/binance-promotion.html">币安活动教程</a></p>
+<ol>
+<li>自己捐赠成本约150 RMB, 新用户<a href="https://www.bsmkweb.net/join?ref=R1SE0A44">注册币安</a>  (币安邀请码R1SE0A44)</li>
+<li>实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB<br/>
+<a href="/proxy-donation.html">代捐赠</a></li>
+</ol>
+<p>图文教程如果有疏漏之处,可以参考视频教程</p>
+<p><a href="https://www.youtube.com/watch?v=pzJsRtCWFlI">视频教程</a></p>
+<p>不明白的地方可以tg群里提问<br/>
+<a href="https://t.me/carbon_research">https://t.me/carbon_research</a></p>
+<h2 id="2捐赠与不捐赠区别">2.捐赠与不捐赠区别</h2>
+<p>e站表站: <a href="https://e-hentai.org/">https://e-hentai.org/</a><br/>
+e站里站: <a href="https://exhentai.org/">https://exhentai.org/</a></p>
+<p>里站会比表站多出一部分内容
+里站权限可以免费获得, 但是对注册ip, 邮箱等有着严格的要求
+机场的ip一般都不符合条件
+捐赠后, 无论注册ip和邮箱, 表站立刻可以浏览全部内容, 和里站完全一致
+表站相对来说, 下载速度会更快, 捐赠用户推荐选择表站
+点击里站地址, 如果有内容出现, 则说明账号有里站权限</p>
+<p><strong>捐赠</strong>: 在表站即可立即浏览eh全部内容, 表站的速度个人感觉也比里站快</p>
+<p><strong>不捐赠</strong>: 新注册之后, 没有里区权限,如果想获得里区权限,需要使用原生欧美ip注册, 等待大约2周,有一定机率可以进入里区, 比较拼人品</p>
+<p>捐赠用户还会获得一些额外权限<br/>
+详情请见<br/>
+<a href="/donor-benefits.html">E站捐赠用户特别福利</a></p>
+<p>有疑问的话, 欢迎加入群组讨论<br/>
+<a href="https://t.me/carbon_research">https://t.me/carbon_research</a></p>
+<h2 id="3获取自己e站账户的捐赠地址">3.获取自己e站账户的捐赠地址</h2>
+<p>进入e站, My Home → Donation → Bitcoin Cash
+左边可以看到一串字母</p>
+<p><strong>qp0mq6efflz626m59pfq63en8eu4hq4pdukpffthcq</strong></p>
+<p>这就是我们的bch钱包地址, 复制下来(请关闭自动翻译，会导致复制出错), 我们之后要用</p>
+<div data-full-width="false"><figure><img alt="eh_home" decoding="async" loading="lazy" src="/repo-media/media/eh_home.jpeg"/><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
+<h2 id="4如何购买数字货币">4.如何购买数字货币</h2>
+<p><strong>个人推荐</strong></p>
+<p><strong>币安</strong>: <a href="https://www.bsmkweb.net/join?ref=R1SE0A44">币安注册链接</a></p>
+<p>币安是世界最大的数字资产交易平台, 无需换汇美元, 即可交易<strong>美股</strong>与<strong>数字货币</strong>,</p>
+<p><a href="/us-stocks.html">BN购买美股教程</a></p>
+<p>(注册时请不要使用美国ip, 使用链接或者手动输入邀请码 <strong>R1SE0A44</strong>注册, 领取新手奖励)</p>
+<p>币安App下载链接</p>
+<p><a href="https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk">Android币安App下载链接</a></p>
+<p><a href="/binance-android.html">安卓手机下载币安App教程</a></p>
+<p><a href="/binance-ios.html">苹果手机下载币安App教程</a></p>
+<h2 id="51手机版教程网页版教程在后边">5.1手机版教程(网页版教程在后边)</h2>
+<p>首先在<a href="https://www.bsmkweb.net/join?ref=R1SE0A44">注册币安</a>, 网页与浏览器均可</p>
+<p>注册账户后,左上角进入账户管理, 下方切换为专业版</p>
+<img alt="1552690628" decoding="async" loading="lazy" src="/repo-media/media/1552690628.png" width="400px"/>
+<p>交易选项卡中, 选择c2c</p>
+<img alt="手机交易选项卡C2C" decoding="async" loading="lazy" src="/repo-media/media/%E6%89%8B%E6%9C%BA%E4%BA%A4%E6%98%93%E9%80%89%E9%A1%B9%E5%8D%A1C2C.jpeg" width="400px"/>
+<p>就可以使用银行卡,微信,支付宝,购买usdt了<br/>
+选择快捷区, 输入150</p>
+<img alt="购买usdt" decoding="async" loading="lazy" src="/repo-media/media/%E8%B4%AD%E4%B9%B0usdt.jpeg" width="400px"/>
+<p>所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, <strong>1 USDT就相当于1美元</strong>)进行交易的
+注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了</p>
+<p>输入要购买的金额150, 选择CNY, 点击购买, 之后跟着平台提示进行操作即可, 平台作为担保, 将购买的金额转到卖方指定的账户即可</p>
+<p>首页中选择最上方的搜索框, 输入bch</p>
+<img alt="3153137878" decoding="async" loading="lazy" src="/repo-media/media/3153137878.jpeg" width="400px"/>
+<p>选择bch/usdt交易对</p>
+<img alt="选择bch_usdt交易对" decoding="async" loading="lazy" src="/repo-media/media/%E9%80%89%E6%8B%A9bch_usdt%E4%BA%A4%E6%98%93%E5%AF%B9.jpeg" width="400px"/>
+<p>点击买入</p>
+<img alt="点击买入" decoding="async" loading="lazy" src="/repo-media/media/%E7%82%B9%E5%87%BB%E4%B9%B0%E5%85%A5.jpeg" width="400px"/>
+<p>选择市单价, 输入20,点击买入bch</p>
+<img alt="输入20" decoding="async" loading="lazy" src="/repo-media/media/%E8%BE%93%E5%85%A520.jpeg" width="400px"/>
+<p>如果想把bch换成usdt, 则</p>
+<img alt="2740250428" decoding="async" loading="lazy" src="/repo-media/media/2740250428.png" width="400px"/>
+<p>因为捐赠需要的是bch, 如果需要捐赠<br/>
+我们需要把usdt换成bch(买入bch)<br/>
+如果想提现成RMB,<br/>
+则需要把多余的bch换成usdt(卖出bch)</p>
+<p>之后在底部选择资金, 在上方选择现货选项卡, 点击bch</p>
+<img alt="点击bch" decoding="async" loading="lazy" src="/repo-media/media/%E7%82%B9%E5%87%BBbch.jpeg" width="400px"/>
+<p>选择提现</p>
+<img alt="选择提现" decoding="async" loading="lazy" src="/repo-media/media/%E9%80%89%E6%8B%A9%E6%8F%90%E7%8E%B0.jpeg" width="400px"/>
+<p>选择通过区块链转账</p>
+<img alt="选择通过区块链转账" decoding="async" loading="lazy" src="/repo-media/media/%E9%80%89%E6%8B%A9%E9%80%9A%E8%BF%87%E5%8C%BA%E5%9D%97%E9%93%BE%E8%BD%AC%E8%B4%A6.jpeg" width="400px"/>
+<p>然后进入e站, My Home → Donation → Bitcoin Cash<br/>
+红色方块中的一串数字, 就是自己eh账户的bch地址,复制下来, 之后要填写到币安的提现地址之中.</p>
+<p><img alt="media/eh_home.jpeg" decoding="async" loading="lazy" src="/repo-media/media/eh_home.jpeg"/></p>
+<p>提现地址填写我们上一步中获取的, 自己eh账户的bch地址, 复制粘贴到币安的提现地址<br/>
+主网络选择bch,输入需要提现的数量,点击提现</p>
+<img alt="选择bch网络" decoding="async" loading="lazy" src="/repo-media/media/%E9%80%89%E6%8B%A9bch%E7%BD%91%E7%BB%9C.jpeg" width="400px"/>
+<p>在捐赠页面下方的框里输入20, 蓝色方块里显示的就是你最少需要的bch数量<br/>
+在提现时, 扣去手续费后, 提现的数量必须大于等于蓝色方块里的数量</p>
+<p><img alt="media/捐赠数量.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg"/></p>
+<p>到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容</p>
+<h2 id="52网页版教程">5.2网页版教程</h2>
+<p>切换语言为简体中文</p>
+<p><img alt="切换语言.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E5%88%87%E6%8D%A2%E8%AF%AD%E8%A8%80.jpeg"/></p>
+<p>左上角,选择一键买币</p>
+<figure><img alt="选择一键买币" decoding="async" loading="lazy" src="/repo-media/media/%E9%80%89%E6%8B%A9%E4%B8%80%E9%94%AE%E4%B9%B0%E5%B8%81.jpeg"/><figcaption></figcaption></figure>
+<p>所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, <strong>1 USDT就相当于1美元</strong>)进行交易的
+注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了</p>
+<p>输入要购买的金额150, 选择CNY, 点击购买, 之后跟着平台提示进行操作即可</p>
+<figure><img alt="快捷区购买usdt" decoding="async" loading="lazy" src="/repo-media/media/%E5%BF%AB%E6%8D%B7%E5%8C%BA%E8%B4%AD%E4%B9%B0usdt.jpeg"/><figcaption></figcaption></figure>
+<p>购买完成后, usdt会出现在我们的资金账户中</p>
+<p><img alt="进入资金账户.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E8%BF%9B%E5%85%A5%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7.jpeg"/></p>
+<p>进入资金账户后, 点击划转</p>
+<p><img alt="从资金账户划转到现货账户.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E4%BB%8E%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7%E5%88%92%E8%BD%AC%E5%88%B0%E7%8E%B0%E8%B4%A7%E8%B4%A6%E6%88%B7.jpeg"/></p>
+<p>选择从资金账户划转到现货账户, 选择USDT, 输入数量,点击确认</p>
+<p><img alt="划转usdt.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E5%88%92%E8%BD%ACusdt.jpeg"/></p>
+<p>选择交易,现货交易</p>
+<p><img alt="现货交易.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E7%8E%B0%E8%B4%A7%E4%BA%A4%E6%98%93.jpeg"/></p>
+<p>首页中选择最上方的搜索框, 输入bch, 选择bch/usdt交易对</p>
+<p><img alt="输入bch电脑版.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E8%BE%93%E5%85%A5bch%E7%94%B5%E8%84%91%E7%89%88.jpeg"/></p>
+<p>选择市价, 输入20, 点击买入bch</p>
+<p><img alt="输入20点击确定电脑版.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E8%BE%93%E5%85%A520%E7%82%B9%E5%87%BB%E7%A1%AE%E5%AE%9A%E7%94%B5%E8%84%91%E7%89%88.jpeg"/></p>
+<p>回到现货账户, 点击提现</p>
+<p><img alt="提现bch1.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E6%8F%90%E7%8E%B0bch1.jpeg"/></p>
+<p>选择bch, 把开头获得的地址粘贴进去, 转账网络选择bch, 点击全部<br/>
+需要注意的是,我们要保证减去手续费后, 大于下图中篮框里的值</p>
+<p><img alt="提现bch2.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg"/></p>
+<p><img alt="捐赠数量.jpeg" decoding="async" loading="lazy" src="/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg"/></p>
+<p>到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容</p>
+<h2 id="6如何使用15美元达到捐赠20美元的效果">6.如何使用15美元达到捐赠20美元的效果</h2>
+<p>e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式</p>
+<ol>
+<li>比特币(BTC)</li>
+<li>比特现金(BCH)</li>
+</ol>
+<p><strong>推荐使用比特现金(BCH)</strong> 支付, 因为比特现金的矿工费远低于比特币<br/>
+tips: 矿工费: 因为所有的虚拟货币要记录在链上, 所以每笔链上交易都要付给矿工矿工费</p>
+<p>举例:<br/>
+以币安交易所为例</p>
+<p><strong>比特现金(BCH)</strong><br/>
+提现手续费为0.001BCH, 以700美元/BCH计价, 手续费为0.7美金，比特币(BTC) 提现手续费为0.0005BTC, 以40000美元/BTC计价, 提现手续费为20美金</p>
+<h2 id="7捐赠有10的奖励">7.捐赠有10%的奖励</h2>
+<ul>
+<li><p>首先, e站对于所有对捐赠, 都有10%的额外奖励(bonus), 举例来说</p>
+<pre><code> 如果现价BCH的价格为1000美元/BCH, 那么e站将会按照1100美元/BCH计算
+</code></pre>
+</li>
+</ul>
+<p>如果要捐赠20美元</p>
+<p>1.1x = 20<br/>
+x = 18.2</p>
+<p>也就是说, 只需要捐赠18.2美元, 就想当与捐赠20美元<br/>
+那么如何只使用15美元呢, 请继续往下看</p>
+<h2 id="8利用虚拟币的涨跌">8.利用虚拟币的涨跌</h2>
+<ul>
+<li><p>e站对与虚拟货币的计价方式, 并不是实时的价格, 而是以过去一段时间的平均值进行计算的, 而虚拟货币交易所, 是以实时的价格来计算的, 虚拟货币有一个特点, 就是经常涨跌, 我们就是要利用虚拟货币的涨跌, 来降低我们的成本</p>
+<p>举例说明</p>
+<p>假如目前BCH的价格为1000美元, 则e站会按1100美元/BCH来计算, 如果某天BCH出现20%的跌幅(几乎每个月都会有), 在交易所的买入价则为800美元, 但是由于这20%的跌幅是在很短的时间内完成的, e站是以过去一段时间的平均值来计算, 所以在e站的价格依然是1100美元</p>
+<p>x * 11 / 8 = 20<br/>
+x = 14.55美元</p>
+<p>在快速下跌20%的情况下, 成本约为15美元</p>
+</li>
+</ul>
+</article>
+</main>
+<footer class="site-footer"><div class="site-footer-inner"><a href="/">返回首页</a><a href="https://github.com/kk9448/ehDonate/blob/main/README.md" rel="noopener" target="_blank">GitHub 原文</a></div></footer>
+</div>
+<script>
+const menuButton = document.querySelector('.menu-toggle');
+const sidebar = document.querySelector('.site-sidebar');
+function setMenu(open) {
+  sidebar.classList.toggle('is-open', open);
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.setAttribute('aria-label', open ? '关闭网站导航' : '打开网站导航');
+}
+menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+</script>
+</body>
+</html>
