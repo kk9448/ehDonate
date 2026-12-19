@@ -1,0 +1,43 @@
+name: Build ehDonate website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ehdonate-website
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build static pages
+        run: |
+          python -m pip install -r .github/site/requirements.txt
+          python .github/site/build.py --output "$RUNNER_TEMP/ehdonate-site"
+      - name: Publish build for Vultr
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin website-build >/dev/null; then
+            git fetch origin website-build:refs/remotes/origin/website-build
+            git worktree add -B website-build "$RUNNER_TEMP/publish" origin/website-build
+          else
+            git worktree add --detach "$RUNNER_TEMP/publish" HEAD
+            git -C "$RUNNER_TEMP/publish" switch --orphan website-build
+          fi
+          mkdir -p "$RUNNER_TEMP/publish/site"
+          rsync -a --delete "$RUNNER_TEMP/ehdonate-site/" "$RUNNER_TEMP/publish/site/"
+          git -C "$RUNNER_TEMP/publish" add -A site
+          git -C "$RUNNER_TEMP/publish" commit -m "Publish website from ${GITHUB_SHA}" || git -C "$RUNNER_TEMP/publish" diff --cached --quiet
+          git -C "$RUNNER_TEMP/publish" push origin website-build
