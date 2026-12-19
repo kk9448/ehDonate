@@ -8,7 +8,7 @@
 
 *  [BN购买美股教程](BN购买美股教程/README.md)
 
-*  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载教程)  
+*  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)  
 
 *  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
@@ -98,9 +98,9 @@ https://t.me/carbon_research
 
 [Android币安App下载链接](https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk)  
 
-[安卓手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载教程/安卓手机下载币安App教程.md)  
+[安卓手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/安卓手机下载币安App教程.md)  
 
-[苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载教程/苹果手机下载币安App教程.md)
+[苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md)
 
 ## 5.1手机版教程(网页版教程在后边)
 
