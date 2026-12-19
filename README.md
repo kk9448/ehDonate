@@ -32,7 +32,8 @@
 
 2026年12月活动: 免费获得e站铜星  
 如果之前没有币安账户, 12月[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)  
-(或手动输入邀请码R1SE0A44), 即可免费获得e站铜星     
+(或手动输入邀请码R1SE0A44), 即可免费获得e站铜星  
+   
 详见[币安活动教程](币安活动教程.md)
 
 1. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)  (邀请码R1SE0A44)
@@ -40,6 +41,7 @@
 [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
 图文教程如果有疏漏之处,可以参考视频教程  
+
 [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
 
 不明白的地方可以tg群里提问  
