@@ -18,7 +18,7 @@
 
 1. 自己的e站账户, 没有账户请注册  
 [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00)
-2. 自己的币安账户, 没有账户请注册  
+2. 自己的币安账户, 没有账户请注册 (邀请码R1SE0A44)
 [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  
 
 ## 1.1捐赠成本
@@ -31,10 +31,10 @@
 12月的活动个人觉得可以参与  
 
 2026年12月活动: 免费获得e站铜星  
-如果之前没有币安账户, 12月[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 即可免费获得e站铜星  
+如果之前没有币安账户, 12月[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)(邀请码R1SE0A44), 即可免费获得e站铜星  
 详见[币安活动教程](币安活动教程.md)
 
-1. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)  
+1. 自己捐赠成本约150 RMB, 新用户[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)  ((邀请码R1SE0A44))
 2. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB  
 [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
