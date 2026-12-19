@@ -83,7 +83,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   font: 400 24px/1 system-ui, "Arial Unicode MS", sans-serif;
   color: currentColor;
 }
-a[href="/donor-benefits.html"] .menu-icon { font-size: 20px; }
+a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 .site-body { margin-left: var(--sidebar-width); min-height: 100vh; }
 .site-header {
   position: sticky;
