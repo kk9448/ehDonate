@@ -24,11 +24,11 @@ pages = {
     'README.md': ('index.html', 'EH 捐赠教程'),
     'Eh捐赠用户特别福利/README.md': ('donor-benefits.html', 'E 站捐赠用户特别福利'),
     'BN购买美股教程/README.md': ('us-stocks.html', '币安购买美股教程'),
-    'App下载教程/README.md': ('app-downloads.html', 'Ehv 和币安 App 下载'),
+    'App下载/README.md': ('app-downloads.html', 'Ehv 和币安 App 下载'),
     'Eh代捐赠/README.md': ('proxy-donation.html', '代捐赠'),
     '币安活动教程.md': ('binance-promotion.html', '币安活动教程'),
-    'App下载教程/安卓手机下载币安App教程.md': ('binance-android.html', '安卓手机下载币安 App'),
-    'App下载教程/苹果手机下载币安App教程.md': ('binance-ios.html', '苹果手机下载币安 App'),
+    'App下载/安卓手机下载币安App教程.md': ('binance-android.html', '安卓手机下载币安 App'),
+    'App下载/苹果手机下载币安App教程.md': ('binance-ios.html', '苹果手机下载币安 App'),
     'BN新手任务教程(撸毛)/README.md': ('binance-new-user.html', '币安开户奖励'),
     'BN新手任务教程(撸毛)/合约交易教程.md': ('futures-tutorial.html', '合约交易教程'),
     'BN新手任务教程(撸毛)/完成100美元的现货交易教程.md': ('spot-trading.html', '完成 100 美元的现货交易教程'),
@@ -49,7 +49,7 @@ if "README.md" not in pages:
 aliases = {
     'Eh捐赠用户特别福利.md': 'Eh捐赠用户特别福利/README.md',
     'Eh代捐赠.md': 'Eh代捐赠/README.md',
-    'App下载教程/Ehv最新版本下载.md': 'App下载教程/README.md',
+    'App下载/Ehv最新版本下载.md': 'App下载/README.md',
 }
 markdown = mistune.create_markdown(escape=False, plugins=['url', 'table', 'strikethrough', 'task_lists'])
 style = (Path(__file__).parent / 'theme.css').read_text(encoding='utf-8')
@@ -61,7 +61,7 @@ navigation = [
         ('proxy-donation.html', '◇', '代捐赠'),
         ('binance-promotion.html', '▤', '币安活动'),
         ('us-stocks.html', '▥', '币安购买美股'),
-        ('app-downloads.html', '⇩', 'App 下载教程'),
+        ('app-downloads.html', '⇩', 'App下载'),
     ]),
     ('更多教程', [
         ('binance-android.html', '▣', '安卓手机下载币安'),
@@ -125,7 +125,7 @@ def slug(label):
 for current, (filename, label) in pages.items():
     body = BeautifulSoup(markdown((source / current).read_text(encoding="utf-8")), 'html.parser')
     first = body.find('h1')
-    if first is None or not first.get_text(strip=True) or current == 'App下载教程/README.md':
+    if first is None or not first.get_text(strip=True) or current == 'App下载/README.md':
         heading = body.new_tag('h1')
         heading.string = label
         if first is not None and not first.get_text(strip=True):
