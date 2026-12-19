@@ -56,7 +56,7 @@ style = (Path(__file__).parent / 'theme.css').read_text(encoding='utf-8')
 shutil.copyfile(Path(__file__).parent / 'favicon.png', output / 'favicon.png')
 navigation = [
     ('捐赠与服务', [
-        ('index.html', '⌂', '网站首页'),
+        ('index.html', '⌂', 'e站捐献教程'),
         ('donor-benefits.html', '☆', '捐赠用户福利'),
         ('proxy-donation.html', '◇', '代捐赠'),
         ('binance-promotion.html', '▤', '币安活动'),
