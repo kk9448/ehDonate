@@ -1,17 +1,17 @@
 {
-  "revision": "c65a19a34b8528ecd512e95a709974b990a8a128",
+  "revision": "b92b27431be2a877d478471a51df6330b343719a",
   "files": {
-    "app-downloads.html": "cbbf7c12c5fd71567e13a07df07257e87a22aeea69e209a5fbde2885a0906c82",
-    "binance-android.html": "ecd4607861a4b92cdf75029e819b7373d793eff3dfbc8c08d924c9ea87b7bcee",
-    "binance-ios.html": "7a5b4f5df512b1d5fd1ea834fca27df69818e10bed6c29fa6b044f371cca54e1",
-    "binance-new-user.html": "3fb6d879d330b8bdb2fa3854c27592403e4fd9bea255064fe0ddeb2f65e03429",
-    "binance-promotion.html": "315df6b537949fe72e7cadcbd6c1bd60c626f83dd03a7414c46fcbdf1da414dd",
-    "donor-benefits.html": "9b4deaf9b9b64e0ba62fefbe42d85c0df3d06f044e625e4e129804cbe2177bb2",
+    "app-downloads.html": "18730a18d66ec930573879327a80f4e1be277922973ab086f9626b38791e2e3b",
+    "binance-android.html": "5d023f749ca48e3853dded28964786d85a1d7865e09bf10111ccdf3c4b6aa518",
+    "binance-ios.html": "58c8bcf2f3b4a0f7f6480008aa69b5dff4008ea8c67388afa2388d65ded4c322",
+    "binance-new-user.html": "1a417217e5ca3552afee9c29c42dd709ba411a7e1bab799bc1367430709391c9",
+    "binance-promotion.html": "ec6e63a837174a353801227a8bbccbb6848f9991edacb97740cfe84ad673e31d",
+    "donor-benefits.html": "6091a685134d4c11c44dce7d9d99f8c1f1382770e702a1c400df47b0829e3758",
     "favicon.png": "fc31f45fe10dcce8325daae6cd30ed3b7e7701837828237d2197e5e2e9fd6259",
-    "first-deposit.html": "49a7ca84abc217fc0f2b531d0c801814c535c18f123b22724fd95d759e381ab8",
-    "futures-tutorial.html": "f186af9dd573725c9d69ec4ec84dfd46b08875a677efd52b49a4768b6da1cfda",
-    "index.html": "aa5518ed6356ab723eb4a82d81688e61a51d2078f2847cee16f8ddae8eff83ee",
-    "proxy-donation.html": "9dde78e3c61a7a35a1fbac9b16d137791c99c3b491babf739ae7c6d7547c0411",
+    "first-deposit.html": "ccdae28e16c163b468dcf35f4cdd4061dc44d9782aacbba3dfcea01822ac4fa5",
+    "futures-tutorial.html": "d9b718d2c47a741baff861b69627a9bf9d6dcd4454590fb4441050964d15cc71",
+    "index.html": "63117e826dc314925b2a32ef939abcd83e9ff0d5ce7083cdb33879cbbac343d0",
+    "proxy-donation.html": "225c5f62f76bf3a1fed211e36efdb6fa0565120a00c81e3d35a1120e275b81c9",
     "repo-media/App下载/media/app_donload.jpeg": "9ee2236c3857bf8886fdfcb950c8b5c6120dd68c64a27a1bdabae58c33e3b68b",
     "repo-media/App下载/media/苹果手机币安App下载/Apple ID.jpeg": "147c63d77315c125d1015d33042273c8e30af5078d9ee1c366f50c0adee297be",
     "repo-media/App下载/media/苹果手机币安App下载/aggree.png": "c7aec6dcd6550f8bde431e15d889c3d2384201c971c2e6cbf43bdc9c3a5f4a96",
@@ -56,7 +56,7 @@
     "repo-media/media/选择一键买币.jpeg": "e21c12bad6b831d2d06713d730fe9f503efd853b7a884f7b1f1b28bdd029a545",
     "repo-media/media/选择提现.jpeg": "89352d658dbe9a86a1c56816abaafeea7e875f102da04d6bda2d6ba1aacc92ea",
     "repo-media/media/选择通过区块链转账.jpeg": "a1d98f132f16a5751fec2f98cfabb9cc77f1e4ba237d2c9815725b18c9fd959c",
-    "spot-trading.html": "b80723a428b8a5f11549d4b963da1137b94b192770dd72dd09db11055da463fd",
-    "us-stocks.html": "2267c853dfca29393a31d0833cabb4b9f33b542774f9959679c7e06397c9f3f9"
+    "spot-trading.html": "dcc8313f87f71dce405f5636b11472cb7a24a7d3a8a5dcdf4324ca573ba393b6",
+    "us-stocks.html": "82cf6bebf48b1d11d251fc851c2a22af4bc6ba0e9028d8493867dbd845864a01"
   }
 }
