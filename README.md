@@ -37,9 +37,11 @@
 | 币安账户 | [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) (邀请码R1SE0A44) |
 
 
-## 1.1捐赠成本
+## 1.1捐赠需要多少钱
 
-日常捐赠成本约150 RMB  
+1. 自己捐赠成本约150 RMB  
+2. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB  
+[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)  
 
 如果币安有新用户活动(并不是每天都有)  
 有活动我会在下方更新, 活动结束我会删除   
@@ -50,11 +52,7 @@
 如果之前没有币安账户, 12月[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44)  
 (或手动输入币安邀请码R1SE0A44), 即可免费获得e站铜星  
    
-详见[币安活动教程](币安活动教程.md)
-
-1. 自己捐赠成本约150 RMB  
-2. 实在嫌麻烦的朋友, 可以让楼主代为捐赠, 铜星200 RMB  
-[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
+详见[币安活动教程](币安活动教程.md)  
 
 图文教程如果有疏漏之处,可以参考视频教程  
 
@@ -104,6 +102,7 @@ https://t.me/carbon_research
 
 
 <a id="binance"></a>  
+
 ## 4.注册币安购买数字货币
 
 
@@ -126,7 +125,7 @@ https://t.me/carbon_research
 
 ## 5.1手机版教程
 
-首先在[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
+首先[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
 
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
