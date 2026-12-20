@@ -95,7 +95,6 @@ https://t.me/carbon_research
 >
 > - 不要复制教程或截图中的示例地址。
 > - 复制前请关闭浏览器自动翻译功能。
-> - 转账前请再次核对地址和转账网络。
 
 进入e站, My Home → Donation → Bitcoin Cash
 左边可以看到一串字母
