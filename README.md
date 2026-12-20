@@ -131,6 +131,10 @@ https://t.me/carbon_research
 
 ## 5.手机版教程  
 
+
+<details open>
+<summary><strong>⏳ 手机版教程</strong></summary>
+
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
 <img src="media/1552690628.png" width="400px">
@@ -209,9 +213,15 @@ https://t.me/carbon_research
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
 
+</details>
+
+
 <a id="desktop"></a>  
 
 ## 6.网页版教程
+
+<details open>
+<summary><strong>⏳ 网页版教程</strong></summary>
 
 切换语言为简体中文
 
@@ -262,6 +272,9 @@ https://t.me/carbon_research
 需要注意的是,我们要保证减去手续费后, 大于下图中篮框里的值
 
 ![提现bch2.jpeg](media/提现bch2.jpeg)
+
+
+</details>
 
 <a id="finish"></a>  
 
