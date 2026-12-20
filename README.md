@@ -2,17 +2,18 @@
 
 本文适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。
 
-## 相关导航
+## 快速指引
 
-*  [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
+| 相关页面 | 快速链接 |
+| --- | --- |
+| Eh捐赠教程(本教程) | [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) |
+| telegram交流群(e站,AI) | [telegram交流群](https://t.me/carbon_research) |
+| E站捐赠用户特别福利| [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利) |
+| 视频教程 | [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  |
+| 币安购买美股教程 |  [币安购买美股教程](BN购买美股教程/README.md) |
+| Ehv最新版本下载 | [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)   |
+| 代捐赠 |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) |
 
-*  [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利)
-
-*  [BN购买美股教程](BN购买美股教程/README.md)
-
-*  [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)  
-
-*  [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)
 
 ## 0. 教程结构
 
