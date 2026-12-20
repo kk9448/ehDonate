@@ -90,7 +90,7 @@ https://t.me/carbon_research
 <a id="address"></a>  
 ## 3.获取自己e站账户的捐赠地址
 
-> [!CAUTION]
+> [!WARNING]
 > 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
 >
 > - 不要复制教程或截图中的示例地址。
