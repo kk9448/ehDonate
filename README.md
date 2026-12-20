@@ -120,10 +120,12 @@ https://t.me/carbon_research
 
 [苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md)
 
-<a id="mobile"></a>
+
 
 <details open>
 <summary><h2>5.1 手机版教程</h2></summary>
+
+<a id="mobile"></a>  
 
 首先[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
 
