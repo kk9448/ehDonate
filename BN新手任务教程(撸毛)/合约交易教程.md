@@ -8,7 +8,7 @@
 | telegram交流群(e站,AI) | [telegram交流群](https://t.me/carbon_research) |
 | E站捐赠用户特别福利| [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利) |
 | 视频教程 | [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  |
-| 币安购买美股教程 |  [币安购买美股教程](BN购买美股教程/README.md) |
+| 币安购买美股教程 |  [币安购买美股教程](../BN购买美股教程/README.md) |
 | Ehv最新版本下载 | [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)   |
 | 代捐赠 |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) |
 
