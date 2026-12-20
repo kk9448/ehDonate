@@ -123,7 +123,7 @@ https://t.me/carbon_research
 <a id="mobile"></a>
 
 <details open>
-<summary><h2> 手机版教程</h2></summary>
+<summary><strong> 手机版教程</strong></summary>
 
 ## 5.1手机版教程
 
