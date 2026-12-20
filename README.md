@@ -65,6 +65,9 @@ https://t.me/carbon_research
 
 ## 2.捐赠与不捐赠区别
 
+<details open>
+<summary><strong>⏳ 捐赠与不捐赠区别 </strong></summary>
+
 e站表站: https://e-hentai.org/  
 e站里站: https://exhentai.org/  
 
@@ -85,6 +88,10 @@ e站里站: https://exhentai.org/
 
 有疑问的话, 欢迎加入群组讨论  
 https://t.me/carbon_research
+
+</details>
+
+
 
 
 <a id="address"></a>  
