@@ -124,10 +124,6 @@ https://t.me/carbon_research
 
 ## 5.1 手机版教程  
 
-<details open>
-<summary><strong>点击展开 / 收起手机版教程<strong></summary>  
-
-
 
 首先[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
 
@@ -208,8 +204,6 @@ https://t.me/carbon_research
 
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
-
-</details>
 
 <a id="desktop"></a>  
 
