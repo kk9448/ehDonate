@@ -125,7 +125,7 @@ https://t.me/carbon_research
 ## 5.1 手机版教程  
 
 <details open>
-<summary><strong>点击展开 / 收起手机版教程<strong></summary>
+<summary><strong>点击展开 / 收起手机版教程<strong></summary>  
 
 
 
