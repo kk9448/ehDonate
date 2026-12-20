@@ -122,9 +122,10 @@ https://t.me/carbon_research
 
 <a id="mobile"></a>  
 
----
+## 5.1 手机版教程  
+
 <details open>
-<summary><h2>5.1 手机版教程</h2></summary>
+<summary><strong>点击展开 / 收起手机版教程<strong></summary>
 
 
 
