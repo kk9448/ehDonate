@@ -90,6 +90,13 @@ https://t.me/carbon_research
 <a id="address"></a>  
 ## 3.获取自己e站账户的捐赠地址
 
+> [!CAUTION]
+> 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
+>
+> - 不要复制教程或截图中的示例地址。
+> - 复制前请关闭浏览器自动翻译功能。
+> - 转账前请再次核对地址和转账网络。
+
 进入e站, My Home → Donation → Bitcoin Cash
 左边可以看到一串字母
 
@@ -97,12 +104,6 @@ https://t.me/carbon_research
 
 这就是我们的bch钱包地址, 复制下来(请关闭自动翻译，会导致复制出错), 我们之后要用
 
-> [!CAUTION]
-> 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
->
-> - 不要复制教程或截图中的示例地址。
-> - 复制前请关闭浏览器自动翻译功能。
-> - 转账前请再次核对地址和转账网络。
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
