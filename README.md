@@ -130,9 +130,6 @@ https://t.me/carbon_research
 
 ## 5.1 手机版教程  
 
-
-首先[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44), 网页与浏览器均可  
-
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
 <img src="media/1552690628.png" width="400px">
