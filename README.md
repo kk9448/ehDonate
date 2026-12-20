@@ -122,6 +122,8 @@ https://t.me/carbon_research
 
 <a id="mobile"></a>
 
+<details open>
+<summary><h2> 手机版教程</h2></summary>
 
 ## 5.1手机版教程
 
@@ -205,6 +207,7 @@ https://t.me/carbon_research
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
 
+</details>
 
 <a id="desktop"></a>  
 
