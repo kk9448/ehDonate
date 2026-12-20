@@ -1,6 +1,6 @@
 ## e站捐赠教程
 
-适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。
+本文适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。
 
 ## 相关导航
 
@@ -96,6 +96,12 @@ https://t.me/carbon_research
 **qp0mq6efflz626m59pfq63en8eu4hq4pdukpffthcq**
 
 这就是我们的bch钱包地址, 复制下来(请关闭自动翻译，会导致复制出错), 我们之后要用
+
+[!CAUTION]
+每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
+- 不要复制教程或截图中的示例地址。
+- 复制前请关闭浏览器自动翻译功能。
+- 转账前请再次核对地址和转账网络。
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
