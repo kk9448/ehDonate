@@ -278,6 +278,7 @@ https://t.me/carbon_research
 <details>
 <summary><strong>⏳ Pending 多长时间到账？</strong></summary>
 
+## Pending 多长时间到账？
 Pending 时间一般为 30 分钟至 1 小时，到账后请及时捐赠，以防 BCH 价格出现波动。
 
 </details>
@@ -286,6 +287,7 @@ Pending 时间一般为 30 分钟至 1 小时，到账后请及时捐赠，以�
 <details>
 <summary><strong>💰 为什么推荐使用BCH捐赠 </strong></summary>
 
+## 为什么推荐使用BCH捐赠
 e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
 
 1. 比特币(BTC)
@@ -306,6 +308,7 @@ tips: 矿工费: 因为所有的虚拟货币要记录在链上, 所以每笔链�
 <details>
 <summary><strong>⭐ 如何使用15美元完成20美元捐赠</strong></summary>
 
+## 如何使用15美元完成20美元捐赠
 *   首先, e站对于所有对捐赠, 都有10%的额外奖励(bonus), 举例来说
 
     ```
