@@ -1,5 +1,7 @@
 ## e站捐赠教程
 
+适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。
+
 ## 相关导航
 
 *  [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
