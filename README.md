@@ -67,7 +67,7 @@ https://t.me/carbon_research
 ## 2.捐赠与不捐赠区别
 
 <details open>
-<summary><strong>⚖️  捐赠与不捐赠区别 </strong></summary>
+<summary><strong>⚖️  （点击展开/收起） </strong></summary>
 
 e站表站: https://e-hentai.org/  
 e站里站: https://exhentai.org/  
@@ -99,12 +99,12 @@ https://t.me/carbon_research
 <details open>
 <summary><strong>📱（点击展开/收起）</strong></summary>  
 
-> [!CAUTION]
+> 🚨 **注意**
+>
 > 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
 >
-> - 不要复制教程或截图中的示例地址。
-> - 复制前请关闭浏览器自动翻译功能。 
-
+> - ❌ 不要复制教程或截图中的示例地址。
+> - ⚠️ 复制前请关闭浏览器自动翻译功能。
 
 进入e站, My Home → Donation → Bitcoin Cash
 左边可以看到一串字母
