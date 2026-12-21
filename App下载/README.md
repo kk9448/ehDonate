@@ -2,7 +2,7 @@
 
 | 相关页面 | 快速链接 |
 | --- | --- |
-| Eh捐赠教程(本教程) | [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) |
+| Eh捐赠教程 | [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) |
 | telegram交流群(e站,AI) | [telegram交流群](https://t.me/carbon_research) |
 | E站捐赠用户特别福利| [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利) |
 | 视频教程 | [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  |
