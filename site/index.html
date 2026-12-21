@@ -3,10 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="a04f73e4c527642d4bf340cbbe710f30f922d6aa">
+<meta name="source-revision" content="3f219f5ed12f4d5141e55a6268f60cc45a126afb">
 <title>EH 捐赠教程｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
 <link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
+<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
+  } catch { /* Storage can be disabled. Keep the current theme. */ }
+}
+restoreTheme();
+</script>
 <style>:root {
   color-scheme: dark;
   --sidebar-width: 265px;
@@ -20,6 +30,29 @@
   --sidebar: #1f2937;
   --sidebar-text: #aeb9c8;
   --active: #19b5ef;
+  --brand: #f8fafc;
+  --section: #8494a8;
+  --nav-hover: #283649;
+  --nav-active: #23384a;
+  --link-hover: #a5e4ff;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page: #fff;
+  --ink: #172538;
+  --muted: #526479;
+  --line: #d6e0eb;
+  --link: #006b9e;
+  --surface: #f4f7fb;
+  --surface-hover: #e6f1fa;
+  --sidebar: #f1f5f9;
+  --sidebar-text: #42546a;
+  --active: #006a99;
+  --brand: var(--ink);
+  --section: #566a81;
+  --nav-hover: #e4ecf4;
+  --nav-active: #d8edfc;
+  --link-hover: #004a75;
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 88px; }
@@ -31,7 +64,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   inset: 0 auto 0 0;
   width: var(--sidebar-width);
   background: var(--sidebar);
-  color: #fff;
+  color: var(--brand);
   overflow-y: auto;
   overscroll-behavior: contain;
   z-index: 10;
@@ -46,7 +79,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   font-size: 23px;
   font-weight: 800;
   letter-spacing: -.04em;
-  color: #f8fafc;
+  color: var(--brand);
   text-decoration: none;
 }
 .brand-icon {
@@ -59,7 +92,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   border-radius: 8px;
 }
 .sidebar-nav { padding: 0 0 24px; }
-.sidebar-section { margin: 0; padding: 11px 24px 7px; color: #8494a8; font-size: 12px; font-weight: 650; }
+.sidebar-section { margin: 0; padding: 11px 24px 7px; color: var(--section); font-size: 12px; font-weight: 650; }
 .sidebar-nav ul { list-style: none; margin: 0 0 13px; padding: 0; }
 .sidebar-nav li { margin: 0; }
 .sidebar-nav a {
@@ -76,11 +109,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   color: var(--sidebar-text);
   transition: background .15s, color .15s;
 }
-.sidebar-nav a:hover { background: #283649; color: #f3f6fa; }
+.sidebar-nav a:hover { background: var(--nav-hover); color: var(--brand); }
 .sidebar-nav a[aria-current="page"] {
   border-left-color: var(--active);
   color: var(--active);
-  background: #23384a;
+  background: var(--nav-active);
 }
 .menu-icon {
   display: flex;
@@ -108,6 +141,24 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   z-index: 5;
 }
 .source-link { font-size: 14px; font-weight: 650; }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 14px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.theme-toggle:hover { background: var(--surface-hover); }
+.theme-toggle svg { width: 19px; height: 19px; }
+.theme-toggle .moon, [data-theme="light"] .theme-toggle .sun { display: none; }
+[data-theme="light"] .theme-toggle .moon { display: block; }
 .mobile-brand, .menu-toggle { display: none; }
 .site-content { padding: 0 clamp(24px, 4.5vw, 64px); }
 .readme { max-width: 820px; margin: 0 auto; padding: 40px 0 64px; overflow-wrap: anywhere; min-width: 0; }
@@ -119,7 +170,7 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 .readme li { margin: 4px 0; }
 .readme li p { margin: 0 0 5px; }
 .readme a { font-weight: 550; }
-.readme a:hover { background: var(--surface-hover); color: #a5e4ff; }
+.readme a:hover { background: var(--surface-hover); color: var(--link-hover); }
 .readme figure { margin: 1em 0; }
 .readme img { display: block; margin: 10px 0; max-width: 100%; height: auto; border-radius: 5px; }
 .readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
@@ -133,11 +184,13 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 .site-footer { border-top: 1px solid var(--line); padding: 22px clamp(24px,4.5vw,64px); font-size: 14px; color: var(--muted); }
 .site-footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 820px; margin: auto; }
 @media (max-width: 760px) {
+  .theme-toggle { width: 38px; padding: 0; flex-shrink: 0; }
+  .theme-toggle span { display: none; }
   .site-body { margin-left: 0; }
-  .site-header { min-height: 60px; padding: 10px 16px; justify-content: flex-start; }
+  .site-header { gap: 10px; min-height: 60px; padding: 10px 16px; justify-content: flex-start; }
   .mobile-brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 800; font-size: 19px; color: var(--ink); margin-right: auto; }
   .mobile-brand .brand-icon { flex: 0 0 25px; width: 25px; height: 25px; border-radius: 6px; }
-  .menu-toggle { display: grid; place-items: center; width: 38px; height: 38px; background: var(--sidebar); border: 0; border-radius: 6px; color: #fff; cursor: pointer; font-size: 22px; }
+  .menu-toggle { display: grid; place-items: center; width: 38px; height: 38px; background: var(--sidebar); border: 0; border-radius: 6px; color: var(--brand); cursor: pointer; font-size: 22px; }
   .site-sidebar { display: none; top: 60px; width: min(280px, 87vw); box-shadow: 18px 0 50px #0f172a33; }
   .site-sidebar.is-open { display: block; }
   .sidebar-brand { display: none; }
@@ -145,6 +198,9 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   .site-content { padding-inline: 20px; }
   .readme { padding: 26px 0 50px; }
   .readme h1 { font-size: clamp(30px, 8vw, 43px); }
+}
+@media (max-width: 370px) {
+  .source-link { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sidebar-nav a { transition: none; }
@@ -157,7 +213,15 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 <nav class="sidebar-nav" aria-label="网站导航"><div class="sidebar-section">捐赠与服务</div><ul><li><a href="/" aria-current="page"><span class="menu-icon" aria-hidden="true">⌂</span><span>e站捐献教程</span></a></li><li><a href="/donor-benefits.html"><span class="menu-icon" aria-hidden="true">☆</span><span>捐赠用户福利</span></a></li><li><a href="/proxy-donation.html"><span class="menu-icon" aria-hidden="true">◇</span><span>代捐赠</span></a></li><li><a href="/binance-promotion.html"><span class="menu-icon" aria-hidden="true">▤</span><span>币安活动</span></a></li><li><a href="/us-stocks.html"><span class="menu-icon" aria-hidden="true">▥</span><span>币安购买美股</span></a></li><li><a href="/app-downloads.html"><span class="menu-icon" aria-hidden="true">⇩</span><span>App下载</span></a></li></ul><div class="sidebar-section">更多教程</div><ul><li><a href="/binance-android.html"><span class="menu-icon" aria-hidden="true">▣</span><span>安卓手机下载币安</span></a></li><li><a href="/binance-ios.html"><span class="menu-icon" aria-hidden="true">◉</span><span>苹果手机下载币安</span></a></li><li><a href="/first-deposit.html"><span class="menu-icon" aria-hidden="true">↓</span><span>首次充值教程</span></a></li><li><a href="/spot-trading.html"><span class="menu-icon" aria-hidden="true">↔</span><span>现货交易教程</span></a></li><li><a href="/futures-tutorial.html"><span class="menu-icon" aria-hidden="true">⇄</span><span>合约交易教程</span></a></li></ul></nav>
 </aside>
 <div class="site-body">
-<header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="https://github.com/kk9448/ehDonate/blob/main/README.md" rel="noopener" target="_blank">GitHub 原文</a></header>
+<header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="https://github.com/kk9448/ehDonate/blob/main/README.md" rel="noopener" target="_blank">GitHub 原文</a>
+<button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
+</svg>
+<span>白天模式</span>
+</button>
+</header>
 <main class="site-content">
 <article class="readme" id="readme"><h1 id="eh-捐赠教程">EH 捐赠教程</h1><h2 id="e站捐赠教程">e站捐赠教程</h2>
 <p>本文适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。</p>
@@ -171,7 +235,7 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 </thead>
 <tbody>
 <tr>
-<td>Eh捐赠教程(本教程)</td>
+<td>Eh捐赠教程</td>
 <td><a href="/index.html">Eh捐赠教程</a></td>
 </tr>
 <tr>
@@ -470,6 +534,30 @@ x = 14.55美元</p>
 <footer class="site-footer"><div class="site-footer-inner"><a href="/">返回首页</a><a href="https://github.com/kk9448/ehDonate/blob/main/README.md" rel="noopener" target="_blank">GitHub 原文</a></div></footer>
 </div>
 <script>
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
+
 const menuButton = document.querySelector('.menu-toggle');
 const sidebar = document.querySelector('.site-sidebar');
 function setMenu(open) {
