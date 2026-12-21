@@ -37,7 +37,7 @@ jobs:
             git -C "$RUNNER_TEMP/publish" switch --orphan website-build
           fi
           mkdir -p "$RUNNER_TEMP/publish/site"
-          rsync -a --delete "$RUNNER_TEMP/ehdonate-site/" "$RUNNER_TEMP/publish/site/"
+          rsync -a --checksum --delete "$RUNNER_TEMP/ehdonate-site/" "$RUNNER_TEMP/publish/site/"
           git -C "$RUNNER_TEMP/publish" add -A site
           git -C "$RUNNER_TEMP/publish" commit -m "Publish website from ${GITHUB_SHA}" || git -C "$RUNNER_TEMP/publish" diff --cached --quiet
           git -C "$RUNNER_TEMP/publish" push origin website-build
