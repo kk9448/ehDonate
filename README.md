@@ -64,10 +64,10 @@ https://t.me/carbon_research
 
 <a id="different"></a>  
 
-## 2.捐赠与不捐赠区别
+## 2.⚖️捐赠与不捐赠区别
 
 <details open>
-<summary><strong>⚖️  （点击展开/收起） </strong></summary>
+<summary><strong>👉 点击展开/收起 </strong></summary>
 
 e站表站: https://e-hentai.org/  
 e站里站: https://exhentai.org/  
