@@ -97,7 +97,7 @@ https://t.me/carbon_research
 ## 3.获取自己账户的捐赠地址
 
 <details open>
-<summary><strong>📱（点击展开/收起）</strong></summary>
+<summary><strong>📱（点击展开/收起）</strong></summary>  
 
 > [!CAUTION]
 > 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
