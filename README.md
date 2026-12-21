@@ -97,7 +97,7 @@ https://t.me/carbon_research
 ## 3.获取自己账户的捐赠地址
 
 <details open>
-<summary><strong>📱（点击展开/收起）</strong></summary>  
+<summary><strong>👉 点击展开/收起 </strong></summary>  
 
 > 🚨 **注意**
 >
@@ -143,11 +143,11 @@ https://t.me/carbon_research
 
 <a id="mobile"></a>  
 
-## 5.手机版教程  
+## 5.📱手机版教程  
 
 
 <details open>
-<summary><strong>📱 手机版教程</strong></summary>
+<summary><strong>👉 点击展开/收起</strong></summary>
 
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
