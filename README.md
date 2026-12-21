@@ -93,10 +93,11 @@ https://t.me/carbon_research
 </details>
 
 
-
-
 <a id="address"></a>  
-## 3.获取自己e站账户的捐赠地址
+## 3.获取自己账户的捐赠地址
+
+<details open>
+<summary><strong>📱 获取自己账户的捐赠地址（点击展开/收起）</strong></summary>
 
 > [!CAUTION]
 > 每个 E站账户都有自己的捐赠地址，请务必从自己的账户中复制。
@@ -114,6 +115,11 @@ https://t.me/carbon_research
 
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
+
+
+
+</details>
+
 
 
 <a id="binance"></a>  
