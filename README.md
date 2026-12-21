@@ -233,10 +233,10 @@ https://t.me/carbon_research
 
 <a id="desktop"></a>  
 
-## 6.网页版教程
+## 6.💻网页版教程
 
 <details open>
-<summary><strong>💻 网页版教程</strong></summary>
+<summary><strong>👉 点击展开/收起</strong></summary>
 
 切换语言为简体中文
 
