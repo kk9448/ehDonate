@@ -31,13 +31,16 @@
 
 ## 1.捐赠前需要准备什么？
 
-需要准备2个账户, e站账户和币安账户
-直接使用下方链接注册, 或者输入邀请码R1SE0A44会有额外的奖励与优惠
+需要准备2个账户, e站账户和币安账户  
+使用下方链接注册, 或者输入邀请码R1SE0A44会有额外的奖励与优惠
 
 | 账户准备 | 注册链接 |
 | --- | --- |
 | e站账户 | [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00) |
 | 币安账户 | [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) (邀请码R1SE0A44) |
+
+
+
 
 
 ## 1.1捐赠需要多少钱?  
@@ -100,7 +103,8 @@ https://t.me/carbon_research
 <summary><strong>👉 点击展开/收起 </strong></summary>  
 
 
-进入e站, My Home → Donation → Bitcoin Cash
+登录自己的e站账户  
+My Home → Donation → Bitcoin Cash
 左边可以看到一串字母
 
 **qp0mq6efflz626m59pfq63en8eu4hq4pdukpffthcq**
@@ -117,10 +121,7 @@ https://t.me/carbon_research
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
-
-
 </details>
-
 
 
 <a id="binance"></a>  
