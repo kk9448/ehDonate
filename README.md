@@ -67,7 +67,7 @@ https://t.me/carbon_research
 ## 2.捐赠与不捐赠区别
 
 <details open>
-<summary><strong>⏳ 捐赠与不捐赠区别 </strong></summary>
+<summary><strong>⚖️  捐赠与不捐赠区别 </strong></summary>
 
 e站表站: https://e-hentai.org/  
 e站里站: https://exhentai.org/  
@@ -141,7 +141,7 @@ https://t.me/carbon_research
 
 
 <details open>
-<summary><strong>⏳ 手机版教程</strong></summary>
+<summary><strong>📱 手机版教程</strong></summary>
 
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
@@ -229,7 +229,7 @@ https://t.me/carbon_research
 ## 6.网页版教程
 
 <details open>
-<summary><strong>⏳ 网页版教程</strong></summary>
+<summary><strong>💻 网页版教程</strong></summary>
 
 切换语言为简体中文
 

@@ -16,10 +16,8 @@
 | 代捐赠 |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) |
 
 
-有疑问的话, 欢迎加入群组讨论 https://t.me/carbon_research
-
 相对于非捐赠用户, 捐赠用户有一些额外福利
-先上wiki图
+各个等级区别如下
 
 ![Donate_Bonus](media/Donate_Bonus.png)
 
