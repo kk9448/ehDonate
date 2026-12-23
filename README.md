@@ -37,7 +37,7 @@
 | 账户准备 | 注册链接 |
 | --- | --- |
 | e站账户 | [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00) |
-| 币安账户 | [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) (邀请码R1SE0A44) |
+| 币安账户 | [邀请码注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) (邀请码R1SE0A44) |
 
 
 
@@ -138,7 +138,7 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 
 |  | 注册以及下载链接 |
 | --- | --- | 
-| 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
+| 币安注册链接| [邀请码注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
 | 币安购买美股教程 | [币安购买美股教程](BN购买美股教程/README.md) |
 | 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
