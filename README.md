@@ -128,6 +128,9 @@ My Home → Donation → Bitcoin Cash
 
 ## 4.注册币安与下载
 
+<details open>
+<summary><strong>👉 点击展开/收起</strong></summary>
+
 e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
 所以需要注册币安购买捐赠所需要的BCH代币
 币安是世界最大的数字资产交易平台, 注册即可交易**美股**与**数字货币**,
@@ -137,19 +140,12 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 | --- | --- | 
 | 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
-| Android币安App安装包 | [Android币安App下载链接](https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk)   |
-| 苹果手机下载币安App | [苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md) |
+| 币安购买美股教程 | [币安购买美股教程](BN购买美股教程/README.md) |
+| 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
+
+</details>
 
 
-[BN购买美股教程](BN购买美股教程/README.md)  
-
-币安App下载链接
-
-[Android币安App下载链接](https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk)  
-
-[安卓手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/安卓手机下载币安App教程.md)  
-
-[苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md)
 
 <a id="mobile"></a>  
 
