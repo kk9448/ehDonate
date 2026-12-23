@@ -21,7 +21,7 @@ output.mkdir(parents=True, exist_ok=False)
 revision = subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip()
 repo_url = 'https://github.com/kk9448/ehDonate'
 pages = {
-    'README.md': ('index.html', 'EH 捐赠教程'),
+    'README.md': ('donation.html', 'EH 捐赠教程'),
     'Eh捐赠用户特别福利/README.md': ('donor-benefits.html', 'E 站捐赠用户特别福利'),
     'BN购买美股教程/README.md': ('us-stocks.html', '币安购买美股教程'),
     'App下载/README.md': ('app-downloads.html', 'Ehv 和币安 App 下载'),
@@ -56,7 +56,7 @@ style = (Path(__file__).parent / 'theme.css').read_text(encoding='utf-8')
 shutil.copyfile(Path(__file__).parent / 'favicon.png', output / 'favicon.png')
 navigation = [
     ('捐赠与服务', [
-        ('index.html', '⌂', 'e站捐献教程'),
+        ('donation.html', '⌂', 'e站捐献教程'),
         ('donor-benefits.html', '☆', '捐赠用户福利'),
         ('proxy-donation.html', '◇', '代捐赠'),
         ('binance-promotion.html', '▤', '币安活动'),
@@ -103,6 +103,8 @@ def localize(url, current, attr):
         return url, None
     else:
         candidate = posixpath.normpath(posixpath.join(posixpath.dirname(current), path))
+        if not document_target(candidate) and path in pages:
+            candidate = path
     target = document_target(candidate)
     if target and attr == 'href':
         link_count[current] += 1
@@ -249,7 +251,12 @@ document.addEventListener('keydown', (event) => {{
 '''
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
-print(f'{len(pages)} pages, {len(assets)} images/assets')
+home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
+for link in re.findall(r'href="/([^"]+\.html)"', home):
+    if link not in published:
+        raise ValueError(f'Missing homepage link: {link}')
+(output / 'index.html').write_text(home, encoding='utf-8')
+print(f'{len(pages)+1} pages, {len(assets)} images/assets')
 for issue in missing:
     print('MISSING', *issue)
 if missing:

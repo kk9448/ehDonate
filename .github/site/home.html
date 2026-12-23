@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="source-revision" content="{{revision}}">
+<title>ehDonate｜捐献与教程</title>
+<link rel="icon" href="/favicon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5fb;color:#202838;font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#3857ae;--line:#dae1ee}
+a{color:inherit;text-decoration:none}
+header{background:#fff;border-bottom:1px solid var(--line)}
+nav,main{width:min(94%,1340px);margin:auto}
+nav,.brand,h2,.row,footer,.meta{display:flex;align-items:center}
+nav{gap:24px;height:74px;font-weight:600;color:#51617a}
+.brand{margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:#182336}
+img{border-radius:10px}
+nav a:hover,.row:hover,footer a{color:var(--blue)}
+h2{gap:11px;font-size:22px;margin:28px 0 14px}
+h2 small{font-size:13px;color:#68758a;letter-spacing:.06em}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+h2 svg{width:36px;height:36px;padding:6px;background:#f8faff;color:var(--blue);border:1px solid #cad7fa;border-radius:10px;box-shadow:0 2px 5px #1938660d}
+.grid,.lower,.series{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.card,.list{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 16px #18366809}
+.card{padding:16px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover,.card:focus-visible{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 10px 25px #28417516}
+.card:hover h3,.card:hover strong{color:var(--blue)}
+.feature{display:grid;grid-template-columns:36% 1fr;align-items:center;gap:18px}
+.cover{position:relative;isolation:isolate;overflow:hidden;border-radius:11px;background:linear-gradient(125deg,#fafcff,var(--tint,#d8e6ff));aspect-ratio:1.52;color:var(--ink,#365abb);display:flex;align-items:center;justify-content:center}
+.cover:before,.cover:after{content:"";position:absolute;z-index:-1;width:76%;aspect-ratio:1;border-radius:50%;border:2px solid #ffffffa8;box-shadow:0 0 0 14px #fff3,0 0 0 30px #ffffff26;transform:translate(30%,12%)}
+.cover:after{width:7%;background:white;left:9%;top:17%;box-shadow:0 0 0 6px #ffffff59}
+.tile{width:46%;height:69%;padding:9%;border-radius:25%;background:linear-gradient(145deg,#fff,#ffffff80);border:2px solid white;box-shadow:0 5px 0 #ffffff91,0 13px 22px #30458329;transform:rotate(-10deg);stroke-width:1.55}
+.gold{--tint:#ffdfa4;--ink:#b97614}
+.mint{--tint:#bdece7;--ink:#137e80}
+.lilac{--tint:#dbd4ff;--ink:#634ec0}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{border-radius:6px;background:#eaf0ff;color:var(--blue);font-size:12px;font-weight:600;padding:2px 8px}
+.tags span:first-child{background:var(--blue);color:white}
+h3{font-size:20px;margin:10px 0 6px}
+p{color:#566379;margin:0 0 14px;line-height:1.8}
+.meta,.row:after{color:var(--blue);font-size:14px;font-weight:600}
+.meta:after,.row:after{content:'→';margin-left:auto;font:21px system-ui}
+.lower{grid-template-columns:1.65fr 1fr;gap:24px}
+.lower section{display:flex;flex-direction:column}
+.series{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;flex:1}
+.series .card{padding:10px;display:flex;flex-direction:column;gap:8px}
+.series strong{font-size:17px;color:#202838}
+.series .meta{margin-top:auto}
+.series small{color:#637089;font-size:13px}
+.list{display:grid;flex:1}
+.row{padding:12px 18px;gap:12px;font-weight:600}
+.row+.row{border-top:1px solid var(--line)}
+.row svg{color:var(--blue)}
+.row:hover{background:#f7f9ff;border-radius:12px}
+footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:1050px){.grid,.lower{grid-template-columns:1fr}.lower{gap:0}.feature{grid-template-columns:min(30%,220px) 1fr}}
+@media(max-width:650px){nav{height:62px;gap:14px;font-size:13px}.brand{font-size:19px;gap:6px}nav a:last-child,h2 small{display:none}h2{font-size:19px;margin:20px 0 12px}.feature{padding:12px;gap:12px;grid-template-columns:28% 1fr}.feature .cover{aspect-ratio:1}.tile{height:auto;aspect-ratio:1}.feature .tile{width:62%;padding:11%}.grid{gap:12px}.tags span{font-size:11px;padding:2px 5px}h3{font-size:17px;margin:6px 0}p{font-size:13px;margin-bottom:6px}.series{grid-template-columns:1fr}.series .card{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:14px}.series .cover{grid-row:1/3}.series .meta{margin:0;align-self:end}.series small{align-self:start}}
+</style>
+</head>
+<body>
+<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a></nav></header>
+<main>
+<h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>捐赠与服务 <small>GUIDES</small></h2>
+<div class="grid">
+<a class="card feature" href="/donation.html">
+<div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M12 21 3.5 12.3C-2 6 6 0 12 6.5 18 0 26 6 20.5 12.3Z" fill="currentColor"/><path stroke="white" d="M9 12h6m-3-3v6"/></svg></div>
+<div><div class="tags"><span>捐献教程</span><span>手机</span><span>网页版</span></div>
+<h3>e站捐献教程</h3><p>捐赠前要准备什么？从获取账户专属地址开始，按手机或网页版的步骤完成捐赠。</p><div class="meta">查看完整教程</div></div></a>
+<a class="card feature" href="/donor-benefits.html">
+<div class="cover gold"><svg class="tile" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/><path d="m9 11 2-1 1-2" stroke="white"/></svg></div>
+<div><div class="tags"><span>专属福利</span><span>等级对比</span></div>
+<h3>捐赠用户福利</h3><p>铜星、银星、金星和猫娘有什么区别？对照捐赠金额，了解各个等级的权益。</p><div class="meta">对比各级福利</div></div></a>
+</div>
+<div class="lower"><section id="guides">
+<h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>新手教程</h2>
+<div class="series">
+<a class="card" href="/app-downloads.html"><div class="cover mint"><svg class="tile" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg></div><div class="meta"><strong>App下载</strong></div><small>Ehv 与币安客户端</small></a>
+<a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
+<a class="card" href="/us-stocks.html"><div class="cover lilac"><svg class="tile" viewBox="0 0 24 24"><path d="M3 17 10 10l4 4 7-9m-7 0h7v7M3 21h18"/></svg></div><div class="meta"><strong>币安购买美股</strong></div><small>产品介绍与操作步骤</small></a>
+</div></section>
+<section><h2><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>快捷入口</h2>
+<div class="list">
+<a class="row" href="/proxy-donation.html"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg>代捐赠</a>
+<a class="row" href="/binance-promotion.html"><svg viewBox="0 0 24 24"><path d="M2 8h20v4H2zM4 12v9h16v-9M12 21V8C0 8 8-4 12 8c4-12 12 0 0 0"/></svg>币安活动</a>
+<a class="row" href="/binance-new-user.html"><svg viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M2 21a8 8 0 0 1 15-4m2-6v6m-3-3h6"/></svg>币安开户奖励</a>
+<a class="row" href="/spot-trading.html"><svg viewBox="0 0 24 24"><path d="M3 8h18l-5-5m5 13H3l5 5"/></svg>现货交易教程</a>
+<a class="row" href="/futures-tutorial.html"><svg viewBox="0 0 24 24"><path d="M5 3v18M2 7h6v8H2zM18 3v18m-3-11h6v7h-6z"/></svg>合约交易教程</a>
+</div></section></div>
+<footer>ehDonate <a href="/binance-android.html">安卓安装指南 →</a><a href="/binance-ios.html">苹果安装指南 →</a></footer>
+</main>
+<script>
+if (location.hash && location.hash !== '#guides') location.replace('/donation.html'+location.search+location.hash);
+</script>
+</body></html>
