@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="88cc9b136af3eb8b6c64583c676e5b5e0ba1da6e">
+<meta name="source-revision" content="73485dda03e18a97e1ee0bcff7d1b9fca72e26eb">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -86,6 +86,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:750px){.theme-toggle{width:38px;padding:0}.theme-toggle span{display:none}}
 @media(max-width:370px){nav{gap:8px}.brand{font-size:16px}}
 @media(max-width:440px){nav a[href="#guides"]{display:none}nav{gap:9px}}
+.cover.panda::before{inset:0;width:auto;aspect-ratio:auto;border:0;border-radius:0;transform:scale(1.2);background:url("/favicon.png") center/cover;filter:blur(9px)}
+.cover.panda::after{display:none}
+.panda img{position:absolute;height:100%;width:auto;border-radius:0}
 </style>
 </head>
 <body>
@@ -101,7 +104,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>捐赠与服务 <small>GUIDES</small></h2>
 <div class="grid">
 <a class="card feature" href="/donation.html">
-<div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M12 21 3.5 12.3C-2 6 6 0 12 6.5 18 0 26 6 20.5 12.3Z" fill="currentColor"/><path stroke="white" d="M9 12h6m-3-3v6"/></svg></div>
+<div class="cover panda"><img src="/favicon.png" alt=""></div>
 <div><div class="tags"><span>捐献教程</span><span>手机</span><span>网页版</span></div>
 <h3>e站捐献教程</h3><p>捐赠前要准备什么？从获取账户专属地址开始，按手机或网页版的步骤完成捐赠。</p><div class="meta">查看完整教程</div></div></a>
 <a class="card feature" href="/donor-benefits.html">
