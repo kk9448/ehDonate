@@ -316,7 +316,7 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 
 <a id="faq"></a>
 
-## 8.其他问题
+## 8.常见问题❓
 
 <details>
 <summary><strong>⏳ Pending 多长时间到账？</strong></summary>
