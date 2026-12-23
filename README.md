@@ -133,16 +133,19 @@ My Home → Donation → Bitcoin Cash
 <summary><strong>👉 点击展开/收起</strong></summary>
 
 e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
-所以需要注册币安购买捐赠所需要的BCH代币
-币安是世界最大的数字资产交易平台, 注册即可交易**美股**与**数字货币**,
+所以需要注册币安购买捐赠所需要的BCH代币  
 
+币安（Binance）是一家全球性的数字资产交易平台。
+除了数字货币交易外，大陆地区的用户还可以交易与
+**美股、纳斯达克指数、标普 500 指数**相关的金融产品。
 
-|  | 注册以及下载链接 |
+| 相关内容 | 快速入口 |
 | --- | --- | 
 | 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
-| 币安购买美股教程 | [币安购买美股教程](BN购买美股教程/README.md) |
+| 美股相关产品 | [币安购买美股教程](BN购买美股教程/README.md) |
 | 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
+
 
 </details>
 
