@@ -126,12 +126,20 @@ My Home → Donation → Bitcoin Cash
 
 <a id="binance"></a>  
 
-## 4.注册币安购买数字货币
+## 4.注册币安与下载
+
+e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
+所以需要注册币安购买捐赠所需要的BCH代币
+币安是世界最大的数字资产交易平台, 注册即可交易**美股**与**数字货币**,
 
 
-**币安**: [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  
+|  | 注册以及下载链接 |
+| --- | --- | 
+| 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
+| 币安邀请码 | R1SE0A44 |
+| Android币安App安装包 | [Android币安App下载链接](https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk)   |
+| 苹果手机下载币安App | [苹果手机下载币安App教程](https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md) |
 
-币安是世界最大的数字资产交易平台, 无需换汇美元, 即可交易**美股**与**数字货币**,
 
 [BN购买美股教程](BN购买美股教程/README.md)  
 
