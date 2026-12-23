@@ -123,11 +123,13 @@ My Home → Donation → Bitcoin Cash
 
 <div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
-</details>
-
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
 </p>
+
+</details>
+
+
 <a id="binance"></a>  
 
 ## 4.注册币安与下载 🔶
