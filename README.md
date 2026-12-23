@@ -302,9 +302,15 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 
 ## 7. 确认捐赠  
 
+<details open>
+<summary><strong>👉 点击展开/收起</strong></summary>  
+
+
 ![捐赠数量.jpeg](media/捐赠数量.jpeg)
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
+
+</details>
 
 <a id="faq"></a>
 
