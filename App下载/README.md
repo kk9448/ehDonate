@@ -7,16 +7,15 @@
 币安App下载
 ------------
 
-Android币安App下载链接  
-https://download-1306379396.file.myqcloud.com/pack/BNApp_F0000526.apk
+| 相关内容 | 快速入口 |
+| --- | --- | 
+| 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
+| 币安邀请码 | R1SE0A44 |
+| 美股相关产品 | [币安购买美股教程](BN购买美股教程/README.md) |
+| 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
 
-安卓手机下载币安App教程  
-https://github.com/kk9448/ehDonate/blob/main/App下载/安卓手机下载币安App教程.md
 
-苹果手机下载币安App教程  
-https://github.com/kk9448/ehDonate/blob/main/App下载/苹果手机下载币安App教程.md
-
-Ehv各版本下载
+Ehv下载
 ------------
 
 **Ehviewer-xiaojieonly 版**  
