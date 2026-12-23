@@ -241,7 +241,7 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 
 ## 6.网页版教程 💻
 
-<details open>
+<details>
 <summary><strong>💻 点击查看电脑版完整图文教程</strong></summary>
 
 切换语言为简体中文
