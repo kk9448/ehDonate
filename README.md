@@ -399,8 +399,16 @@ x = 18.2
 
 </details>
 
+---
+
 <p align="center">
-  <a href="#top">⬆️ 返回顶部</a>
+  <strong>感谢阅读，祝你捐赠顺利 ⭐</strong>
 </p>
 
-
+<p align="center">
+  <a href="https://t.me/carbon_research">💬 Telegram 交流群</a>
+  &nbsp;·&nbsp;
+   <a href="#top">⬆️ 返回顶部</a> &nbsp;·&nbsp;
+  <a href="https://github.com/kk9448/ehDonate/issues">🐛 反馈问题</a>
+ 
+</p>
