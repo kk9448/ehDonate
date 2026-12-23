@@ -15,7 +15,7 @@
 | 代捐赠 |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) |
 
 
-## 0.捐赠教程结构 📖
+## 0.捐赠教程结构 
 
 | 你的情况 | 从这里开始 |
 | --- | --- |
@@ -29,7 +29,7 @@
 
 <a id="cost"></a>  
 
-## 1.捐赠前需要准备什么？📋
+## 1.捐赠前需要准备什么？
 
 需要准备2个账户, e站账户和币安账户  
 使用下方链接注册, 或者输入邀请码R1SE0A44会有额外的奖励与优惠
@@ -43,7 +43,7 @@
 
 
 
-## 1.1捐赠需要多少钱?  💰
+## 1.1捐赠需要多少钱?  
 
 | 方式 | 成本 |说明|
 | --- | --- | --- |
@@ -67,7 +67,7 @@ https://t.me/carbon_research
 
 <a id="different"></a>  
 
-## 2.捐赠与不捐赠区别 ⚖️
+## 2.捐赠与不捐赠区别 
 
 <details open>
 <summary><strong>👉 点击展开/收起 </strong></summary>
@@ -99,7 +99,7 @@ https://t.me/carbon_research
 
 
 <a id="address"></a>  
-## 3.获取自己账户的捐赠地址 📥
+## 3.获取自己账户的捐赠地址 
 
 <details open>
 <summary><strong>👉 点击展开/收起 </strong></summary>  
