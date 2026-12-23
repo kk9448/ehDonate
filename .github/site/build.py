@@ -257,6 +257,9 @@ document.addEventListener('keydown', (event) => {{
 '''
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
+holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
+(output / "holdings.html").write_text(holdings, encoding="utf-8")
+published.add("holdings.html")
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = (home.replace('{{theme_init}}', theme_init)
             .replace('{{theme_button}}', theme_button)
@@ -265,7 +268,7 @@ for link in re.findall(r'href="/([^"]+\.html)"', home):
     if link not in published:
         raise ValueError(f'Missing homepage link: {link}')
 (output / 'index.html').write_text(home, encoding='utf-8')
-print(f'{len(pages)+1} pages, {len(assets)} images/assets')
+print(f'{len(pages)+2} pages, {len(assets)} images/assets')
 for issue in missing:
     print('MISSING', *issue)
 if missing:
