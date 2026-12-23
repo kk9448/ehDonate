@@ -124,6 +124,49 @@ def localize(url, current, attr):
 def slug(label):
     return re.sub(r'[^\w\-\u4e00-\u9fff ]', '', label.lower()).replace(' ', '-').strip('-')
 
+theme_init = '''<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
+  } catch { /* Storage can be disabled. Keep the current theme. */ }
+}
+restoreTheme();
+</script>'''
+
+theme_button = '''<button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
+</svg>
+<span>白天模式</span>
+</button>'''
+
+theme_events = '''const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();'''
+
 for current, (filename, label) in pages.items():
     body = BeautifulSoup(markdown((source / current).read_text(encoding="utf-8")), 'html.parser')
     first = body.find('h1')
@@ -174,16 +217,7 @@ for current, (filename, label) in pages.items():
 <title>{escape(label)}｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
 <link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
-<script>
-const themeKey = 'ehDonate.theme';
-const root = document.documentElement;
-function restoreTheme() {{
-  try {{
-    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
-  }} catch {{ /* Storage can be disabled. Keep the current theme. */ }}
-}}
-restoreTheme();
-</script>
+{theme_init}
 <style>{style}</style>
 </head>
 <body>
@@ -193,13 +227,7 @@ restoreTheme();
 </aside>
 <div class="site-body">
 <header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="{original_url}" rel="noopener" target="_blank">GitHub 原文</a>
-<button class="theme-toggle" type="button" aria-label="切换到白天模式">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
-<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
-</svg>
-<span>白天模式</span>
-</button>
+{theme_button}
 </header>
 <main class="site-content">
 <article class="readme" id="readme">{body}</article>
@@ -207,29 +235,7 @@ restoreTheme();
 <footer class="site-footer"><div class="site-footer-inner"><a href="/">返回首页</a><a href="{original_url}" rel="noopener" target="_blank">GitHub 原文</a></div></footer>
 </div>
 <script>
-const themeButton = document.querySelector('.theme-toggle');
-function updateThemeButton() {{
-  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
-  themeButton.querySelector('span').textContent = target;
-  themeButton.title = '切换到' + target;
-  themeButton.setAttribute('aria-label', themeButton.title);
-}}
-themeButton.addEventListener('click', () => {{
-  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-  updateThemeButton();
-  try {{ localStorage.setItem(themeKey, root.dataset.theme); }} catch {{ /* Page-only mode. */ }}
-}});
-function syncTheme() {{
-  restoreTheme();
-  updateThemeButton();
-}}
-window.addEventListener('storage', event => {{
-  if (event.key === themeKey || event.key === null) syncTheme();
-}});
-window.addEventListener('pageshow', event => {{
-  if (event.persisted) syncTheme();
-}});
-updateThemeButton();
+{theme_events}
 
 const menuButton = document.querySelector('.menu-toggle');
 const sidebar = document.querySelector('.site-sidebar');
@@ -252,6 +258,9 @@ document.addEventListener('keydown', (event) => {{
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
+home = (home.replace('{{theme_init}}', theme_init)
+            .replace('{{theme_button}}', theme_button)
+            .replace('{{theme_events}}', theme_events))
 for link in re.findall(r'href="/([^"]+\.html)"', home):
     if link not in published:
         raise ValueError(f'Missing homepage link: {link}')
