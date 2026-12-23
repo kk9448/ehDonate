@@ -80,6 +80,34 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .cover.panda::before{inset:0;width:auto;aspect-ratio:auto;border:0;border-radius:0;transform:scale(1.2);background:url("/favicon.png") center/cover;filter:blur(9px)}
 .cover.panda::after{display:none}
 .panda img{position:absolute;height:100%;width:auto;border-radius:0}
+
+.library h2 button,.company button,.library .company a{font:600 13px system-ui;color:var(--blue);padding:8px 0;border:none;background:none;cursor:pointer}
+.library h2 button{margin-left:auto}
+.library button:hover,.company a:hover{text-decoration:underline}
+.library .series .card{gap:4px;cursor:pointer;color:inherit;text-align:left;font:inherit;min-width:0}
+.library .series .meta{width:100%;margin-top:5px}
+.book{display:block;position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:linear-gradient(118deg,#fff 0%,#eef3fc 38%,#fff9 68%,#ccd9ed),repeating-linear-gradient(105deg,#e6ebf4 0 8px,#fff 12px 19px);color:#10233e;container-type:inline-size}
+.book:before{content:"";position:absolute;inset:72% 0 0;background:linear-gradient(#ffffffad,#fff0),repeating-linear-gradient(160deg,#f9faff 0 8px,#d9e1ed 15px);z-index:-1}
+.book b{position:absolute;top:20%;left:6%;font:900 8.1cqw/1.22 system-ui;letter-spacing:-.04em}
+.book em{display:block;border-top:1px solid #c69b51;margin-top:4cqw;padding-top:2cqw;font:600 3.5cqw system-ui;letter-spacing:.08em}
+.book svg{width:46%;height:86%;position:absolute;right:0;bottom:0;stroke:none;filter:drop-shadow(2px 5px 3px #293c6044)}
+.company{display:flex;align-items:center;padding:12px 16px;gap:9px}
+.company+.company{border-top:1px solid var(--line)}
+.company small{margin-right:auto}
+.company button{margin-left:7px}
+.mark{width:24px;height:24px;display:grid;place-items:center;border-radius:6px;background:#163563;color:white;font-weight:bold}
+.nv{background:#507600;font-size:11px}
+.ms{background:conic-gradient(#80bc06 25%,#ffb902 0 50%,#05a6f0 0 75%,#f35325 0);border-radius:3px;border:2px solid white}
+#reader{width:min(92vw,590px);max-height:85dvh;background:white;color:inherit;border:1px solid var(--line);border-radius:18px;padding:24px}
+[data-theme=dark] #reader{background:#1b2738}
+#reader::backdrop{background:#101c3766;backdrop-filter:blur(4px)}
+#reader form{float:right}
+#reader button{cursor:pointer;background:none;color:inherit;border:0;font-size:24px}
+#reader h2{margin:0 0 14px}
+#reader a{display:block;padding:12px 0;border-top:1px solid var(--line);color:var(--blue)}
+#reader a:hover{text-decoration:underline}
+#reader h3{font-size:17px}
+@media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company button{margin-left:0}.company small{font-size:11px}}
 </style>
 </head>
 <body>
@@ -112,6 +140,30 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="row" href="/spot-trading.html"><svg viewBox="0 0 24 24"><path d="M3 8h18l-5-5m5 13H3l5 5"/></svg>现货交易教程</a>
 <a class="row" href="/futures-tutorial.html"><svg viewBox="0 0 24 24"><path d="M5 3v18M2 7h6v8H2zM18 3v18m-3-11h6v7h-6z"/></svg>合约交易教程</a>
 </div></section></div>
+<div class="lower library"><section><h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>学习系列<button data-read="courses">全部系列 →</button></h2><div class="series"><button class="card" data-read="book0"><span class="book" aria-hidden="true"><b>纳指与标普<br>从入门到持有<em>指数构成 · 产品 · 费用</em></b><svg viewBox="0 0 100 105"><g transform="rotate(9 55 52)"><rect x="15" y="9" width="66" height="79" rx="5" fill="#172943" stroke="#c3a267"/><path d="M21 12v73M30 55l11-15 7 6 18-23m-9 1 9-1-1 9" stroke="#f5d18b"/><path d="M31 64h31m-31 7h20" stroke="white"/></g><rect x="41" y="67" width="48" height="24" rx="5" fill="#ffffffe0" stroke="#c79845"/><path d="M52 83v-5m10 5V73m10 10v-8" stroke="#39547e" stroke-width="5"/></svg></span><span class="meta"><strong>纳指与标普</strong></span><small>指数构成 · 产品 · 费用</small></button>
+<button class="card" data-read="book1"><span class="book" aria-hidden="true"><b>第一次买美股<br>从哪里开始？<em>账户 · 订单 · 成交</em></b><svg viewBox="0 0 100 105"><g fill="url(#metal)" stroke="#ab9266" stroke-width="1"><path d="M6 32 51 6 96 32zM11 35h80v6H11zM11 79h80v6H11zM6 86h90v6H6z"/><rect x="17" y="41" width="11" height="38"/><rect x="36" y="41" width="11" height="38"/><rect x="55" y="41" width="11" height="38"/><rect x="74" y="41" width="11" height="38"/></g><circle cx="51" cy="23" r="5" fill="#c19a5a"/></svg></span><span class="meta"><strong>美股从 0 到 1</strong></span><small>账户 · 订单 · 成交</small></button>
+<button class="card" data-read="book2"><span class="book" aria-hidden="true"><b>加密货币<br>从 0 到 1<em>钱包 · 网络 · 转账</em></b><svg viewBox="0 0 100 105"><g transform="rotate(13 52 45)"><circle cx="52" cy="45" r="37" fill="url(#metal)" stroke="#c49a54" stroke-width="3"/><circle cx="52" cy="45" r="30" fill="#fff9" stroke="#d5ad64"/><text x="52" y="62" text-anchor="middle" font-size="48" font-weight="900" fill="#d39327">₿</text></g><path d="m76 47-17 28 17 10 17-10z" fill="#7d90b8"/><path d="m76 47 17 28-17 10z" fill="#354971"/><path d="m59 79 17 10 17-10-17 20z" fill="#ac8656"/></svg></span><span class="meta"><strong>加密从 0 到 1</strong></span><small>钱包 · 网络 · 转账</small></button>
+</div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><span class="mark">μ</span><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><button data-read="MU" aria-label="读美光研究">读研究 〉</button></div>
+<div class="company"><span class="mark nv">NV</span><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><button data-read="NVDA" aria-label="读英伟达研究">读研究 〉</button></div>
+<div class="company"><span class="mark ms"></span><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><button data-read="MSFT" aria-label="读微软研究">读研究 〉</button></div>
+</div></section></div>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs><linearGradient id="metal"><stop stop-color="#b2bfd0"/><stop offset=".38" stop-color="white"/><stop offset=".66" stop-color="#e4d8bf"/><stop offset="1" stop-color="#95a7bf"/></linearGradient></defs></svg>
+<dialog id="reader" aria-labelledby="readerTitle"><form method="dialog"><button aria-label="关闭">×</button></form><h2 id="readerTitle"></h2><div></div></dialog>
+<template id="book0"><h3>纳指与标普</h3><p>先看指数，再看跟踪它的产品。纳斯达克 100 与标普 500 的选股范围不同，比较时先检查前十大成分股是否重叠。</p><p>选择跟踪指数的基金时，可在基金说明书中对照管理费、跟踪误差和交易币种。指数本身不能直接买入。</p><a href="https://indexes.nasdaqomx.com/Index/Overview/NDX">纳斯达克 100 指数资料 →</a><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">标普 500 指数资料 →</a></template><template id="book1"><h3>美股从 0 到 1</h3><p>先确认交易标的是公司股票、基金还是衍生品。即使名称相似，股东权利、价格跟踪方式和可交易时段也可能不同。</p><p>市价单优先成交，成交价格可能变化。限价单限定可接受的价格，但可能无法成交。下单前核对代码、数量、币种和费用。</p><a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks">股票基础知识 · Investor.gov →</a><a href="/us-stocks.html">站内教程 · 币安购买美股相关产品 →</a></template><template id="book2"><h3>加密从 0 到 1</h3><p>钱包通过私钥控制资产，收款地址可以分享，助记词和私钥必须保密。交易平台账户与自己保管私钥的钱包有不同的管理方式。</p><p>转账前核对币种、收款地址、网络和平台要求的备注。不同网络上的同名资产不一定兼容，转错后可能无法追回。</p><a href="https://bitcoin.org/en/how-it-works">比特币如何运作 →</a><a href="/first-deposit.html">站内教程 · 首次充值 →</a><a href="/spot-trading.html">站内教程 · 现货交易 →</a></template><template id="MU"><h3>美光 · 存储周期</h3><p>把 DRAM 和 NAND 的售价变化与出货量分开看，判断收入变化主要来自价格还是销量。</p><p>交叉检查库存、毛利率和资本支出。扩产到形成有效供给有时间差，单季利润变化很难说明整个周期。</p><a href="https://investors.micron.com/">投资者关系与财报 →</a><a href="https://13f.info/cusip/595112103">13F 机构持仓 →</a></template><template id="NVDA"><h3>英伟达 · 数据中心业务</h3><p>先区分数据中心业务中的计算和网络收入，再与游戏等业务比较，判断增长集中在哪里。</p><p>结合毛利率、库存和采购承诺观察新品切换的影响。关注财报风险因素中的客户集中度和出口限制。</p><a href="https://investor.nvidia.com/home/default.aspx">投资者关系与财报 →</a><a href="https://13f.info/cusip/67066G104">13F 机构持仓 →</a></template><template id="MSFT"><h3>微软 · 云业务与资本开支</h3><p>区分 Azure 增速和智能云分部整体收入，比较时注意报告汇率与固定汇率两种口径。</p><p>把经营现金流与数据中心投资放在一起看。设备采购先影响现金流，后续折旧才逐步进入利润表。</p><a href="https://www.microsoft.com/en-us/investor/default">投资者关系与财报 →</a><a href="https://13f.info/cusip/594918104">13F 机构持仓 →</a></template>
+<script>
+const reader=document.querySelector('#reader')
+document.querySelectorAll('[data-read]').forEach(button=>button.addEventListener('click',()=>{
+ const key=button.dataset.read
+ const series=key==='courses'||key.startsWith('book')
+ reader.querySelector('h2').textContent=series?'学习系列':'企业研究 · 财报导读'
+ const content=reader.querySelector('div')
+ content.replaceChildren()
+ const ids=key==='courses'?['book0','book1','book2']:key==='companies'?['MU','NVDA','MSFT']:[key]
+ ids.forEach(id=>content.append(document.getElementById(id).content.cloneNode(true)))
+ reader.showModal()
+ reader.scrollTop=0
+}))
+</script>
 <footer>ehDonate <a href="/binance-android.html">安卓安装指南 →</a><a href="/binance-ios.html">苹果安装指南 →</a></footer>
 </main>
 <script>
