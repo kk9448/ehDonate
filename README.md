@@ -4,7 +4,7 @@
 
 适用于第一次接触 E站捐赠的用户，包含手机 App 和电脑网页版图文教程。
 
-| 🎬 [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) | 💬 [Telegram 交流群](https://t.me/carbon_research) | ⭐ [捐赠用户福利](Eh捐赠用户特别福利/README.md) |
+| 🎬 [e站捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) | 💬 [Telegram 交流群](https://t.me/carbon_research) | ⭐ [捐赠用户福利](Eh捐赠用户特别福利/README.md) |
 | :---: | :---: | :---: |
 | 📈 [币安购买美股](BN购买美股教程/README.md) | 📱 [Ehv 最新版下载](App下载/README.md) | 🤝 [代捐赠](Eh代捐赠/README.md) |
 
