@@ -154,7 +154,7 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 
 
 <details>
-<summary><strong>📱 点击查看手机版完整图文教程</strong></summary>
+<summary><strong>👉 点击查看手机版完整图文教程</strong></summary>
 
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
@@ -242,7 +242,7 @@ e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行
 ## 6.网页版教程 💻
 
 <details>
-<summary><strong>💻 点击查看电脑版完整图文教程</strong></summary>
+<summary><strong>👉 点击查看电脑版完整图文教程</strong></summary>
 
 切换语言为简体中文
 
