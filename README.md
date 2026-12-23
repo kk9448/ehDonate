@@ -57,11 +57,7 @@
 [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
 
 有疑问的话, 欢迎加入群组讨论  
-https://t.me/carbon_research
-
-<p align="center">
-  <a href="#top">⬆️ 返回顶部</a>
-</p>
+https://t.me/carbon_research  
 
 <a id="different"></a>  
 
