@@ -2,15 +2,9 @@
 
 ## 快速指引
 
-| 相关页面 | 快速链接 |
-| --- | --- |
-| Eh捐赠教程 | [Eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) |
-| telegram交流群(e站,AI) | [telegram交流群](https://t.me/carbon_research) |
-| E站捐赠用户特别福利| [E站捐赠用户特别福利](https://github.com/kk9448/ehDonate/tree/main/Eh捐赠用户特别福利) |
-| 视频教程 | [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  |
-| 币安购买美股教程 |  [币安购买美股教程](../BN购买美股教程/README.md) |
-| Ehv最新版本下载 | [Ehv最新版本下载](https://github.com/kk9448/ehDonate/tree/main/App下载)   |
-| 代捐赠 |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) |
+| 🎬 [E站捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md) | 💬 [Telegram 交流群](https://t.me/carbon_research) | ⭐ [捐赠用户福利](Eh捐赠用户特别福利/README.md) |
+| :---: | :---: | :---: |
+| 📈 [币安购买美股](BN购买美股教程/README.md) | 📱 [Ehv 最新版下载](App下载/README.md) | 🤝 [代捐赠](Eh代捐赠/README.md) |
 
 由于中国大陆的苹果应用商店没有上架币安APP，所以需要使用海 外Apple ID，获取方式： 1. 自己注册一个新的海外Apple ID，下面有教程 2. 不会注册的人，也在淘宝上搜索“苹果i”买一个海外账号 （美国Apple ID不可以，推荐台湾地区Apple ID） 有了海外账号之后就可以准备安装了，详见“登陆新Apple ID下载”  
 
