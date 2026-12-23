@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="source-revision" content="88cc9b136af3eb8b6c64583c676e5b5e0ba1da6e">
+<title>名人持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
+main{width:min(94%,1440px);margin:auto}nav,.bar,.who,.legend div,.foot,.tools{display:flex;align-items:center;gap:12px}
+nav{height:74px;border-bottom:1px solid var(--line)}nav a:first-child{display:flex;align-items:center;gap:10px;color:white;font-size:21px;font-weight:750;margin-right:auto}img{border-radius:9px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.bar,.foot,.legend div{justify-content:space-between}.bar{margin:30px 0 20px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:29px}h1 small{font-size:13px;letter-spacing:.08em;color:var(--blue)}
+p,small,footer,.foot{color:var(--soft)}small,.foot,footer{font-size:13px}
+button,input{font:inherit;border:1px solid var(--line);background:#19263c;border-radius:10px;color:inherit;padding:10px 14px;min-width:0}button{cursor:pointer;background:#365ddd;border-color:#567afa}button:hover{background:#4970ef}button:disabled{opacity:.55}input{width:260px}input::placeholder{color:var(--soft)}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article,dialog{background:#19253b;color:inherit;border:1px solid var(--line);border-radius:19px;padding:clamp(14px,1.5vw,24px)}
+article:hover{border-color:var(--blue)}.avatar{border-radius:50%;display:grid;place-items:center;width:48px;height:48px;background:linear-gradient(145deg,#617cde,#2c458b);font-size:22px;font-family:serif}
+article:nth-child(2) .avatar{background:linear-gradient(135deg,#cd925a,#99573e)}article:nth-child(3) .avatar{background:linear-gradient(135deg,#44a499,#20616e)}
+h2{font-size:19px}.money{margin-left:auto;text-align:right}.money b{display:block;font-size:18px}
+.chart{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:6%;padding:26px 0;margin:20px 0;border-block:1px solid var(--line)}
+.ring{aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.ring div{display:grid;align-content:center;text-align:center;width:69%;aspect-ratio:1;background:#19253b;border-radius:50%;font-size:clamp(16px,1.6vw,26px);font-weight:700}.ring small{font-weight:400}
+.legend div{gap:5px;margin:8px 0;font-size:14px}.legend i{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:6px}.legend b{margin-left:auto}.foot{flex-wrap:wrap}.foot button{padding:0;background:none;border:0;color:var(--blue);font-weight:650;font-size:15px}
+footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,840px);max-height:86vh}dialog::backdrop{background:#030919bd}dialog .bar{margin:0 0 12px}.scroll{overflow:auto;max-height:60vh}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:10px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#22324c}td small{display:block}.up{color:#59d9bc}.down{color:#ff9696}
+@media(max-width:1180px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:790px){#grid{grid-template-columns:1fr}.tools{width:100%;flex-wrap:nowrap}input{flex:1;width:0}.bar{margin-top:18px}.who{gap:7px}.avatar{width:36px;height:36px}.money b,h2{font-size:16px}.legend div{font-size:13px}.chart{padding:15px 0;margin:14px 0}small{font-size:12px}}
+</style></head>
+<body><main>
+<nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav>
+<div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
+<div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
+<div id="grid"></div><p id="status" role="status">正在读取持仓…</p>
+<footer>来源为 <a href="https://13f.info/">13f.info</a> 汇总的 <a href="https://www.sec.gov/about/forms/form13f.pdf">SEC Form 13F</a>。金额按季末美元市值计算，源表以千美元为单位。排除期权和本金类记录，按 CUSIP 区分不同股类。灰色表示其余持仓。<br>
+增减按相邻季度申报股数比较，未调整拆股、合并等公司行动，不能据此推断实际交易。披露通常可滞后 45 天，不包括完整资产及空头。<br>
+服务器每日检查，页面每 15 分钟读取最新快照。若数据源异常或发现需复核的修订，保留上次成功结果。</footer>
+<dialog id="detail"><div class="bar"><h2></h2><button onclick="this.closest('dialog').close()">关闭 ×</button></div><p></p><div class="scroll"><table><thead><tr><th>证券</th><th>市值（美元）</th><th>权重</th><th>股数</th><th>较上季（股）</th></tr></thead><tbody></tbody></table></div></dialog>
+</main>
+<script>
+const $=s=>document.querySelector(s), colors=['#4079f7','#9b71e6','#f47572','#efbb40','#43b1b0','#364560']
+const names={AAPL:'苹果',AXP:'美国运通',KO:'可口可乐',GOOGL:'谷歌 A',GOOG:'谷歌 C',BAC:'美国银行','BRK-B':'伯克希尔 B',PDD:'拼多多',TSLA:'特斯拉',OXY:'西方石油',EWBC:'华美银行'}
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const num=n=>n.toLocaleString('en-US'), label=r=>names[r[0]]||r[0]
+let cards=[]
+function render(){
+ const query=$('#search').value.trim().toLowerCase()
+ const grid=$('#grid')
+ grid.replaceChildren()
+ for(const c of cards){
+  const {person,fund,now,prev}=c
+  if(![person,fund,...now.rows.flatMap(r=>[label(r),...r.slice(0,3)])].join(' ').toLowerCase().includes(query))continue
+  const total=now.rows.reduce((a,r)=>a+r[3],0)
+  const old=new Map(prev.rows.map(r=>[r[2],r[4]]))
+  const all=now.rows.concat(prev.rows.filter(r=>!now.rows.some(n=>n[2]===r[2])).map(r=>[...r.slice(0,3),0,0]))
+  const diff=r=>r[4]-(old.get(r[2])||0)
+  const kind=r=>!r[4]?'退出':!old.has(r[2])?'新列':diff(r)>0?'增加':diff(r)<0?'减少':'持平'
+  const summary=['新列','增加','减少','退出'].map(k=>k+' '+all.filter(r=>kind(r)===k).length).join(' · ')
+  const weight=r=>100*r[3]/total
+  let sum=0,stops=[]
+  const list=now.rows.slice(0,5).map((r,i)=>{
+   const start=sum
+   sum+=weight(r)
+   stops.push(colors[i]+' '+start+'% '+sum+'%')
+   return '<div><span><i style="background:'+colors[i]+'"></i>'+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
+  }).join('')
+  const article=document.createElement('article')
+  article.innerHTML=`<div class="who"><div class="avatar">${esc(person.split('·').pop()[0])}</div><div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
+  <div class="chart"><div class="ring" style="background:conic-gradient(${stops.join(',')},#364560 0)"><div>${sum.toFixed(1)}%<small>前五占比</small></div></div><div class="legend">${list}</div></div>
+  <div class="foot">${summary}<button>持仓详情 →</button></div><br><small>截至 ${esc(now.end)} · 申报 ${esc(now.filed)}</small>`
+  article.querySelector('button').onclick=()=>{
+   $('#detail h2').textContent=fund+' · '+now.end
+   $('#detail p').textContent='对比 '+prev.end+'，退出仅表示本期未列示。'
+   $('tbody').innerHTML=all.map(r=>`<tr><td>${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
+   $('#detail').showModal()
+   $('.scroll').scrollTop=0
+  }
+  const links=document.createElement('div')
+  for(const [title,url] of [['SEC 原文',now.sec],['上季原文',prev.sec],['数据表',now.source]]){
+   const a=document.createElement('a')
+   a.textContent=title+' ↗'
+   a.href=url
+   a.target='_blank'
+   a.rel='noopener'
+   links.append(a,'　')
+  }
+  links.style.fontSize='13px'
+  article.append(links)
+  grid.append(article)
+ }
+ if(!grid.children.length)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
+}
+async function update(){
+ const button=$('#refresh')
+ if(button.disabled)return
+ button.disabled=true
+ button.textContent='检查中…'
+ try{
+  const data=await (await fetch('/holdings.json',{cache:'no-store'})).json()
+  cards=data.cards
+  render()
+  $('#status').textContent='数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · 本次读取 '+new Date().toLocaleTimeString()
+ }catch{$('#status').textContent='无法读取最新快照，请稍后刷新。'}
+ finally{button.disabled=false;button.textContent='↻ 刷新数据'}
+}
+$('#status').style.marginTop='20px'
+$('#search').oninput=render
+$('#refresh').onclick=update
+update()
+setInterval(update,900000)
+</script></body></html>
