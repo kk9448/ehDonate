@@ -1,11 +1,21 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="1b08a6313f5bf8d6eac9063c2ab708e60478630d">
+<meta name="source-revision" content="d7b6b7b7d64a04d68a1792167fb5654c95cd54b3">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
+<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
+  } catch { /* Storage can be disabled. Keep the current theme. */ }
+}
+restoreTheme();
+</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f2f5fb;color:#202838;font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#3857ae;--line:#dae1ee}
@@ -55,11 +65,37 @@ p{color:#566379;margin:0 0 14px;line-height:1.8}
 .row:hover{background:#f7f9ff;border-radius:12px}
 footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;border-top:1px solid var(--line);font-size:13px}
 @media(max-width:1050px){.grid,.lower{grid-template-columns:1fr}.lower{gap:0}.feature{grid-template-columns:min(30%,220px) 1fr}}
-@media(max-width:650px){nav{height:62px;gap:14px;font-size:13px}.brand{font-size:19px;gap:6px}nav a:last-child,h2 small{display:none}h2{font-size:19px;margin:20px 0 12px}.feature{padding:12px;gap:12px;grid-template-columns:28% 1fr}.feature .cover{aspect-ratio:1}.tile{height:auto;aspect-ratio:1}.feature .tile{width:62%;padding:11%}.grid{gap:12px}.tags span{font-size:11px;padding:2px 5px}h3{font-size:17px;margin:6px 0}p{font-size:13px;margin-bottom:6px}.series{grid-template-columns:1fr}.series .card{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:14px}.series .cover{grid-row:1/3}.series .meta{margin:0;align-self:end}.series small{align-self:start}}
+@media(max-width:650px){nav{height:62px;gap:14px;font-size:13px}.brand{font-size:19px;gap:6px}nav a:last-of-type,h2 small{display:none}h2{font-size:19px;margin:20px 0 12px}.feature{padding:12px;gap:12px;grid-template-columns:28% 1fr}.feature .cover{aspect-ratio:1}.tile{height:auto;aspect-ratio:1}.feature .tile{width:62%;padding:11%}.grid{gap:12px}.tags span{font-size:11px;padding:2px 5px}h3{font-size:17px;margin:6px 0}p{font-size:13px;margin-bottom:6px}.series{grid-template-columns:1fr}.series .card{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:14px}.series .cover{grid-row:1/3}.series .meta{margin:0;align-self:end}.series small{align-self:start}}
+.theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+.theme-toggle:hover{color:var(--blue);border-color:currentColor}
+.theme-toggle svg{width:19px;height:19px}
+.theme-toggle .moon,[data-theme="light"] .sun{display:none}
+[data-theme="light"] .moon{display:block}
+[data-theme="dark"]{color-scheme:dark;background:#121a27}
+[data-theme="dark"] body{background:#121a27;color:#e5edf6;--blue:#72cdf7;--line:#334155}
+[data-theme="dark"] :is(header,.card,.list){background:#1b2738}
+[data-theme="dark"] :is(nav,p,small,footer){color:#b4c3d7}
+[data-theme="dark"] :is(.brand,.series strong){color:#f8fafc}
+[data-theme="dark"] .series .card:hover strong{color:var(--blue)}
+[data-theme="dark"] :is(h2 svg,.tags span,.row:hover){background:#23384a;border-color:var(--line)}
+[data-theme="dark"] .tags span:first-child{background:#72cdf7;color:#102336}
+[data-theme="dark"] .cover{background:linear-gradient(125deg,#202e44,color-mix(in srgb,var(--tint,#8eb5ff) 32%,#182538))}
+[data-theme="dark"] .cover:before{opacity:.23}
+[data-theme="dark"] .cover:after{opacity:.55}
+[data-theme="dark"] .tile{background:#182538;color:var(--tint,#96bfff);border-color:#ffffff40;box-shadow:0 5px 0 #ffffff20,0 13px 22px #0003}
+@media(max-width:750px){.theme-toggle{width:38px;padding:0}.theme-toggle span{display:none}}
+@media(max-width:370px){nav{gap:8px}.brand{font-size:16px}}
 </style>
 </head>
 <body>
-<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a></nav></header>
+<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
+</svg>
+<span>白天模式</span>
+</button>
+</nav></header>
 <main>
 <h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>捐赠与服务 <small>GUIDES</small></h2>
 <div class="grid">
@@ -90,6 +126,29 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <footer>ehDonate <a href="/binance-android.html">安卓安装指南 →</a><a href="/binance-ios.html">苹果安装指南 →</a></footer>
 </main>
 <script>
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
 if (location.hash && location.hash !== '#guides') location.replace('/donation.html'+location.search+location.hash);
 </script>
 </body></html>
