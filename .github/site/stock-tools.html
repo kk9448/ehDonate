@@ -1,0 +1,38 @@
+<div class="stock-fee">
+<label>成交金额（美元） <input id="amount" type="number" min="5" step="0.01" value="5"></label>
+<output id="estimate" for="amount" aria-live="polite"></output>
+</div>
+<dialog id="stock-zoom" aria-label="放大操作截图"><button type="button">关闭 ×</button><img alt="操作截图"></dialog>
+<script>
+{
+  const amount = document.querySelector('#amount');
+  const estimate = document.querySelector('#estimate');
+  function calculate() {
+    const value = amount.valueAsNumber;
+    if (!amount.validity.valid || !(value >= 5)) {
+      estimate.textContent = '请输入至少 5 美元，最多两位小数';
+      return;
+    }
+    const cents = Math.round(value * 100);
+    const fee = Math.max(17, Math.ceil(cents / 2000));
+    estimate.textContent = '预计单笔费用 $' + (fee / 100).toFixed(2) + ' · 占比 ' + +(fee * 100 / cents).toFixed(3) + '%';
+  }
+  amount.addEventListener('input', calculate);
+  calculate();
+  const zoom = document.querySelector('#stock-zoom');
+  zoom.addEventListener('click', () => zoom.close());
+  for (const image of document.querySelectorAll('#readme img[src]')) {
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'stock-shot';
+    trigger.setAttribute('aria-label', '放大查看' + image.alt);
+    image.replaceWith(trigger);
+    trigger.append(image);
+    trigger.onclick = () => {
+      zoom.querySelector('img').src = image.src;
+      zoom.showModal();
+      zoom.scrollTop = 0;
+    };
+  }
+}
+</script>

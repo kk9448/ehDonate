@@ -177,6 +177,9 @@ for current, (filename, label) in pages.items():
             first.replace_with(heading)
         else:
             body.insert(0, heading)
+    if filename == 'us-stocks.html':
+        widget = Path(__file__).with_name('stock-tools.html').read_text()
+        body.find('table').insert_before(BeautifulSoup(widget.split('<script>')[0], 'html.parser'))
     used = Counter()
     for heading in body.find_all(['h1', 'h2', 'h3', 'h4']):
         name = heading.get_text(' ', strip=True)
@@ -255,6 +258,8 @@ document.addEventListener('keydown', (event) => {{
 </body>
 </html>
 '''
+    if filename == 'us-stocks.html':
+        html = html.replace('</body>', '<script>' + widget.split('<script>')[1] + '</body>')
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
 holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
