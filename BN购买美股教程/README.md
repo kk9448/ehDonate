@@ -41,7 +41,7 @@
 
 准备好现货账户或资金账户里的可用余额。股票主要使用 USDC 购买。如果用 USDT 支付，提交订单时会自动兑换成 USDC，预览时可以查看汇率。
 
-[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44) · 邀请码 `R1SE0A44` · 作者可能获得邀请奖励
+[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44) · 邀请码 `R1SE0A44` 
 
 ## 查找股票
 
