@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="c6c250a0d360fa9258b89f1eb507a4893f2a6067">
+<meta name="source-revision" content="8871c97254d536e43f2324561d56d1ab72a12c91">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -36,7 +36,14 @@ h2 svg{width:36px;height:36px;padding:6px;background:#f8faff;color:var(--blue);b
 .card{padding:16px;transition:transform .2s,border-color .2s,box-shadow .2s}
 .card:hover,.card:focus-visible{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 10px 25px #28417516}
 .card:hover h3,.card:hover strong{color:var(--blue)}
-.feature{display:grid;grid-template-columns:36% 1fr;align-items:center;gap:18px}
+.feature{display:grid;grid-template-columns:36% 1fr;align-items:center;gap:14px}
+.feature>div:last-child{display:flex;flex-direction:column;justify-content:center;gap:7px}
+.feature h3{margin:0;line-height:1.35}
+.feature p{margin:0;line-height:1.6}
+.feature .meta{align-self:flex-start}
+.feature .meta:after{margin-left:6px;font-size:17px}
+@media(min-width:651px){.feature h3{font-size:21px}.feature p{font-size:16px}}
+@media(max-width:650px){.feature>div:last-child{gap:5px}}
 .cover{position:relative;isolation:isolate;overflow:hidden;border-radius:11px;background:linear-gradient(125deg,#fafcff,var(--tint,#d8e6ff));aspect-ratio:1.52;color:var(--ink,#365abb);display:flex;align-items:center;justify-content:center}
 .cover:before,.cover:after{content:"";position:absolute;z-index:-1;width:76%;aspect-ratio:1;border-radius:50%;border:2px solid #ffffffa8;box-shadow:0 0 0 14px #fff3,0 0 0 30px #ffffff26;transform:translate(30%,12%)}
 .cover:after{width:7%;background:white;left:9%;top:17%;box-shadow:0 0 0 6px #ffffff59}
