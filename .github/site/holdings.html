@@ -21,9 +21,9 @@ h2{font-size:19px}.money{margin-left:auto;text-align:right}.money b{display:bloc
 footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,840px);max-height:86vh}dialog::backdrop{background:#030919bd}dialog .bar{margin:0 0 12px}.scroll{overflow:auto;max-height:60vh}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:10px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#22324c}td small{display:block}.up{color:#59d9bc}.down{color:#ff9696}
 @media(max-width:1180px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:790px){#grid{grid-template-columns:1fr}.tools{width:100%;flex-wrap:nowrap}input{flex:1;width:0}.bar{margin-top:18px}.who{gap:7px}.avatar{width:36px;height:36px}.money b,h2{font-size:16px}.legend div{font-size:13px}.chart{padding:15px 0;margin:14px 0}small{font-size:12px}}
-</style></head>
+</style><style>.market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}.market-links a:hover{background:#638ffe33}@media(max-width:600px){.market-links{gap:6px}.market-links a{padding:6px 8px;font-size:13px}}</style></head>
 <body><main>
-<nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav>
+<nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav><div class="market-links"><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div>
 <div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
 <div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
 <div id="grid"></div><p id="status" role="status">正在读取持仓…</p>

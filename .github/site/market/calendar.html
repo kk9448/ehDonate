@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>市场关注日历 · ehDonate</title>
+<style>
+*{box-sizing:border-box}body{background:#171a20;color:#e7ebf3;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums;width:min(94%,680px);margin:26px auto}header,.flex,.days,.legend,.hero,.event{display:flex;align-items:center;gap:12px}header,.legend{justify-content:space-between}h1{font-size:25px;margin:0}button,a,input{font:inherit;color:#b2c7fa;background:none;border:0;padding:0;cursor:pointer;text-decoration:none}button:hover,a:hover{color:white}header svg{background:#242f46;border:1px solid #455e90;border-radius:11px;padding:8px;width:42px;height:42px}main{margin:16px 0;border:1px solid #455e90;border-radius:21px;background:#1e232c;overflow:hidden}.hero{width:100%;background:linear-gradient(115deg,#213e91,#486ae0);color:white;text-align:left;padding:26px;gap:22px}.sheet{background:white;color:#1a3069;border-radius:12px;box-shadow:0 4px #c8d4ff;text-align:center;flex:none;width:80px;font:bold 39px/1.3 system-ui;position:relative}.sheet span{display:block;background:#eb394f;color:white;font:bold 15px/2 system-ui;border-radius:11px 11px 0 0}.sheet:before,.sheet:after{content:'';position:absolute;top:-6px;left:15px;background:#eef3ff;border-radius:4px;width:5px;height:13px}.sheet:after{left:auto;right:15px}.hero strong{display:block;font-size:22px;line-height:1.45;margin:7px 0;overflow-wrap:anywhere}.hero small{color:#e3ebff}.hero em{font:32px system-ui;margin-left:auto}section{padding:20px}small,time,footer{color:#aebaca;font-size:14px}.badge{color:#ffb3b6;background:#402c34;padding:5px 10px;border-radius:10px;font-size:14px}.days{gap:6px;margin:16px 0}.days button{flex:1;min-width:0;border-radius:11px;padding:7px 0;color:#b2bfd0;border:2px solid transparent}.days .has{background:#242f45;color:white}.days .active{border-color:#a0b7ff;color:#aec6ff;background:#242f45}.days b{display:block;font-size:22px}.dots{height:10px;display:flex;justify-content:center;gap:4px}i{display:inline-block;width:9px;height:9px;background:var(--c);border-radius:50%;margin-right:5px}.dots i{margin:0;width:7px;height:7px}.legend{justify-content:space-around;margin:10px 0 16px;gap:4px}.legend button{color:#afbed0;font-size:14px}.legend b{color:white}.legend .on{color:#fff;text-decoration:underline;text-underline-offset:6px}.event{width:100%;text-align:left;border-top:1px solid #36404f;padding:14px 0}.event time{white-space:nowrap;min-width:108px}.event b{color:#e8ecf4;overflow-wrap:anywhere;font-size:15px}.event:hover b{color:#afcaff}.event span{margin-left:auto;font-size:20px}.wide{width:100%;background:#293755;padding:11px;border-radius:10px;margin-top:12px;font-weight:600}.week{font-size:19px}.week button{padding:0 4px}.week small{margin-left:6px}footer{line-height:2}dialog{background:#202836;color:white;border:1px solid #51658b;border-radius:16px;width:min(92%,540px);padding:22px;overflow-wrap:anywhere}dialog::backdrop{background:#080c17bb}input{color-scheme:dark;max-width:100%}.empty{color:#aebaca;text-align:center;padding:12px}#pick{margin:15px 0}summary{cursor:pointer;color:#afcaff}
+@media(max-width:530px){body{font-size:14px;margin:15px auto}h1{font-size:20px}.hero{padding:20px 14px;gap:12px}.hero strong{font-size:17px}.sheet{width:58px;font-size:29px}.sheet span{font-size:12px}section{padding:12px}.days{gap:3px}.days b{font-size:18px}.days small,.legend button,.week small,.badge,small,time{font-size:12px}.week{font-size:15px}.event time{min-width:78px;white-space:normal}.event{gap:7px}.event b{font-size:14px}.flex{gap:6px}.badge{padding:4px}.week button{padding:0}.hero em{font-size:20px}}
+</style>
+<style>
+html.embedded{background:#121a27;color-scheme:dark}
+html.embedded[data-theme=light]{background:#fff;color-scheme:light}
+html.embedded body>header{color:#e5edf6}
+html.embedded[data-theme=light] body>header{color:#203758}
+html.embedded body>header button{color:#96baf2}
+html.embedded[data-theme=light] body>header button{color:#315ca8}
+html.embedded .hero{padding:15px 18px;gap:16px}
+html.embedded .hero strong{font-size:18px;margin:3px 0}
+html.embedded .sheet{width:62px;font-size:30px}
+html.embedded section{padding:14px 16px}
+html.embedded .days{margin:10px 0}
+html.embedded .legend{margin:9px 0}
+html.embedded .event{padding:8px 0}
+html.embedded .wide{margin-top:8px;padding:8px}
+html.embedded body{background:transparent;width:100%;margin:0;display:flow-root}
+.embedded footer{display:none}.embedded main{margin:12px 0 0}.embedded h1{font-size:20px}.embedded header svg{width:34px;height:34px;padding:6px}
+.embedded body>header{color:#93a9df}.embedded body>header button{color:inherit}
+@media(min-width:850px){.embedded main{display:grid;grid-template-columns:40% 1fr}.embedded main>section:only-child{grid-column:1/-1}.embedded .days{margin:10px 0}.embedded .hero{padding:24px;gap:16px}.embedded .hero strong{font-size:20px}.embedded .event{padding:8px 0}.embedded .legend{margin:6px 0}.embedded section{padding:16px 20px}.embedded .wide{margin-top:8px}}
+</style><script>if(location.search==='?home=1')document.documentElement.classList.add('embedded')</script>
+<header><div class="flex"><svg viewBox="0 0 24 24" stroke="#b6c9ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></svg><h1>市场关注日历</h1></div><button onclick="if(document.documentElement.classList.contains('embedded'))window.top.location.href='/calendar.html';else openDates()">打开日历 →</button></header>
+<main id="app"><section>正在读取市场日程…</section></main>
+<footer><header><a href="/flash.html">← 美股快讯</a><button onclick="choose(today)">回到今天</button><a href="/">首页 →</a></header><details><summary>数据来源与时间说明</summary>经济数据采用美国经济分析局发布日程，宏观公告采用美联储已发布新闻，均按北京时间显示。美股财报采用 SEC 8-K 业绩公告的美国申报日期。重点标记包括 GDP、个人收入与支出及美联储利率声明。仅统计本站已收录事件。</details></footer>
+<dialog id="modal"><header><b id="caption"></b><button onclick="this.closest('dialog').close()">关闭 ×</button></header><div id="body"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),day=86400000,iso=n=>new Date(n).toISOString().slice(0,10),bj=t=>new Date(t*1000+28800000).toISOString(),today=iso(Date.now()+28800000),md=s=>s.slice(5).replace('-','/'),dow=s=>'周'+'日一二三四五六'[new Date(s).getUTCDay()],colors=['#ffac11','#447cf4','#0eb687'],cats=['宏观','经济数据','美股财报'],dot=k=>'<i style="--c:'+colors[k]+'"></i>'
+let data=[],selected=today,filter=-1,whole=false,week=[]
+function translate(h){const m=h.match(/January|February|March|April|May|June|July|August|September|October|November|December/),month=m?(new Date(m[0]+' 1, 2026 UTC').getUTCMonth()+1)+'月':'',q=h.match(/([1-4]).. Quarter/),quarter=q?'第'+q[1]+'季度':''
+if(h.startsWith('Personal Income'))return '美国'+month+'PCE 与核心 PCE 物价指数、个人收入与支出'
+if(h.startsWith('GDP'))return '美国'+quarter+'GDP '+(h.includes('Third')?'第三次估计':h.includes('Second')?'第二次估计':'初值')+(h.includes('Corporate Profits')?'及企业利润':'')
+if(h.startsWith('U.S. International Trade'))return '美国'+month+'商品与服务贸易'
+if(h.startsWith('U.S. International Transactions'))return '美国国际收支及国际投资头寸'
+return h}
+function choose(s){if(!s)return;selected=s;filter=-1;whole=false;draw()}
+function shift(n){choose(iso(Date.parse(selected)+day*n))}
+function draw(){
+const start=Date.parse(selected)-(new Date(selected).getUTCDay()+6)%7*day,days=Array.from({length:7},(_,i)=>iso(start+i*day))
+week=data.filter(x=>days.includes(x.date))
+let one=week.filter(x=>x.date===selected),hero=one.find(x=>x.title.includes('PCE'))||one.find(x=>x.hot)||one[0]||data.find(x=>x.date>selected),rows=week.filter(x=>(whole||x.date===selected)&&(filter<0||x.k===filter))
+$('app').innerHTML=(hero?`<button class="hero" onclick="detail(${hero.id})"><div class="sheet"><span>${Number(hero.date.slice(5,7))} 月</span>${hero.date.slice(-2)}</div><div><small>${one.length?(selected===today?'今日关注':'当日关注')+' · 共 '+one.length+' 项':'下一项日程'}</small><strong>${esc(hero.title)}</strong>◷　${md(hero.date)} ${dow(hero.date)}　${hero.time} <small>${hero.k===2?'美国申报日':'北京时间'}</small></div><em>›</em></button>`:'')+`<section><header><div class="flex week"><button aria-label="上一周" onclick="shift(-7)">‹</button><b>${days.includes(today)?'本周日程':'周日程'}</b><small>${md(days[0])} – ${md(days[6])}</small><button aria-label="下一周" onclick="shift(7)">›</button></div><span class="badge">◆ ${week.filter(x=>x.hot).length} 项重点</span></header>
+<div class="days">${days.map(s=>{let kinds=cats.map((_,k)=>week.some(x=>x.date===s&&x.k===k)?dot(k):'').join('');return `<button class="${kinds?'has':''} ${s===selected?'active':''}" onclick="choose('${s}')"><small>${dow(s)}</small><b>${s.slice(-2)}</b><div class="dots">${kinds}</div></button>`}).join('')}</div>
+<div class="legend">${cats.map((c,k)=>`<button class="${filter===k?'on':''}" onclick="filter=filter===${k}?-1:${k};whole=true;draw()">${dot(k)}${c} <b>${week.filter(x=>x.k===k).length}</b></button>`).join('')}</div>
+${rows.map(x=>`<button class="event" onclick="detail(${x.id})"><time>${md(x.date)} ${x.time||'美东'}</time><b>${esc(x.title)}</b><span>›</span></button>`).join('')||'<div class="empty">本时段暂无收录日程</div>'}
+<button class="wide" onclick="whole=filter>=0||!whole;filter=-1;draw()">${whole&&filter<0?'返回所选日期':'查看本周全部 '+week.length+' 项日程'}　→</button></section>`
+if(window.frameElement && document.documentElement.classList.contains('embedded'))window.frameElement.style.height=Math.ceil(document.body.getBoundingClientRect().height+4)+'px'
+}
+function show(t,h){$('caption').textContent=t;$('body').innerHTML=h;if(!$('modal').open)$('modal').showModal()}
+function detail(i){const x=data[i];show(cats[x.k],'<h3>'+esc(x.title)+'</h3><p>'+x.date+' '+dow(x.date)+' '+x.time+(x.k===2?' 美国申报日':' 北京时间')+'</p><p>'+esc(x.original)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">查看官方来源 ↗</a>')}
+function openDates(){show('选择日期','<input type="date" id="pick" value="'+selected+'" onchange="choose(this.value);this.closest(\'dialog\').close()"><br>已收录日程'+[...new Set(data.map(x=>x.date))].map(s=>`<button class="event" onclick="choose('${s}');this.closest('dialog').close()">${s}　${dow(s)}<span>${data.filter(x=>x.date===s).length} 项 ›</span></button>`).join(''))}
+async function load(){try{const d=await(await fetch('/flash.json',{cache:'no-cache'})).json();let a=[];function add(t,k,title,original,url,hot){let s=k===2?t:bj(t);a.push({date:s.slice(0,10),time:s.slice(11,16),k,title,original,url,hot})}
+for(let [t,h] of d.events)add(t,1,translate(h),h,'https://www.bea.gov/news/schedule',/^(GDP|Personal Income)/.test(h))
+for(let [t,h,u,k] of d.news)if(k==='Fed')add(t,0,/issues FOMC statement/i.test(h)?'美联储发布利率决议':'美联储公告 · '+h.slice(0,64)+(h.length>64?'…':''),h,u,/issues FOMC statement/i.test(h))
+for(let [s,t,u] of d.reports)add(s,2,t+' · 季度业绩公告','SEC Form 8-K · Item 2.02',u,false)
+data=a.sort((x,y)=>(x.date+x.time).localeCompare(y.date+y.time));data.forEach((x,i)=>x.id=i);draw()}catch{$('app').textContent='读取日程失败，请刷新重试。'}}
+load()
+</script></html>

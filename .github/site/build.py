@@ -260,6 +260,12 @@ document.addEventListener('keydown', (event) => {{
 holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
 (output / "holdings.html").write_text(holdings, encoding="utf-8")
 published.add("holdings.html")
+# Include market and learning pages in every release. Live JSON stays on the server.
+for page in sorted((Path(__file__).parent / "market").glob("*.html")):
+    if page.name in published or page.name in {"index.html", "course.html"}:
+        raise ValueError(f"Duplicate page: {page.name}")
+    (output / page.name).write_text(page.read_text().replace("{{revision}}", revision), encoding="utf-8")
+    published.add(page.name)
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = (home.replace('{{theme_init}}', theme_init)
             .replace('{{theme_button}}', theme_button)
