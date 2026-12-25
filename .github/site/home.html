@@ -145,14 +145,19 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:900px){.guide-calendar{grid-template-columns:1fr}.quick-links .list{grid-template-columns:1fr 1fr}.quick-links .row{justify-content:start;padding:12px}.quick-links .row+.row{border-left:0}.quick-links .row:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:550px){#guides .cover{aspect-ratio:1.25}#guides .card{gap:3px 12px}#guides small{font-size:12px}.quick-links .row{font-size:13px;gap:5px}}
 </style><style>
-@media(min-width:931px){.market-row{grid-template-columns:minmax(0,3fr) minmax(350px,2fr)}}
 .list.mag7-panel{padding:10px 18px 14px;font-size:16px}
 .mag7-panel a{grid-template-columns:36px minmax(0,1fr) 86px 70px;padding:9px 0}
 .mag7-panel small,.mag7-panel footer{font-size:12px}
 @container(max-width:635px){#mag7-quotes{grid-template-columns:1fr;row-gap:3px}.mag7-panel a{padding:7px 0}}
 @media(max-width:460px){.list.mag7-panel{padding:8px 12px 12px;font-size:15px}.mag7-panel a{grid-template-columns:30px minmax(0,1fr) 76px 63px;gap:4px}.mag7-panel small{font-size:11px}}
 @container(min-width:535px) and (max-width:635px){#mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:8px}.mag7-panel a{grid-template-columns:30px 1fr 74px 60px;font-size:14px;padding:9px 0;gap:4px}.mag7-panel small{font-size:11px}}
-</style></head>
+@media(min-width:1038px) and (max-width:1450px){
+#mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:8px}
+.mag7-panel a{min-height:55px}
+@container(max-width:635px){.mag7-panel a{grid-template-columns:32px 1fr 80px 65px;gap:4px;font-size:15px;padding:8px 0}.mag7-panel small{font-size:11px}}
+@container(max-width:525px){.mag7-panel a{grid-template-columns:24px 1fr 63px 52px;font-size:13px;gap:2px}.mag7-panel small{font-size:10px}}
+}
+@media(min-width:1038px) and (max-width:1216px){.mag7-panel a{min-height:51.25px}}</style></head>
 <body>
 <header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/holdings.html">名人持仓</a><a href="#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a>{{theme_button}}
 </nav></header>
