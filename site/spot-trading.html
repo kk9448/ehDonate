@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="30dcdafd5fd8d6533a9ec2b934ab94e0e79b8174">
+<meta name="source-revision" content="0b1a2763125d44e7185d53e899c8c66a4aaa43c4">
 <title>完成 100 美元的现货交易教程｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
 <link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
@@ -205,6 +205,23 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 @media (prefers-reduced-motion: reduce) {
   .sidebar-nav a { transition: none; }
 }
+
+.readme:has(.stock-fee) h1 {
+  padding: clamp(20px, 4vw, 44px);
+  background: linear-gradient(115deg,#102921,#215b43);
+  color: #fff;
+  border-radius: 16px;
+  border-left: 5px solid #ffda59;
+}
+.stock-fee { display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:20px; background:var(--surface); border:1px solid var(--line); border-radius:14px }
+.stock-fee input { width: 9em; max-width:100%; padding:8px; font:inherit; background:var(--page); color:var(--ink); border:1px solid var(--line); border-radius:8px }
+.stock-fee output { color:var(--link); font-weight:600 }
+.stock-shot { cursor:zoom-in; display:block; padding:0; background:none; border:0; max-width:100% }
+#stock-zoom { width:min(94vw,660px); max-height:90vh; padding:0; border:0; background:var(--page); cursor:zoom-out }
+#stock-zoom::backdrop { background:#000b }
+#stock-zoom img { width:100%; margin:0 }
+#stock-zoom button { position:sticky; top:0; width:100%; background:var(--surface); color:var(--ink); padding:12px; border:0; cursor:pointer }
+.readme:has(.stock-fee) summary { cursor:pointer; font-weight:600; padding:10px 0 }
 </style>
 </head>
 <body>

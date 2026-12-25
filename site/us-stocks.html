@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="30dcdafd5fd8d6533a9ec2b934ab94e0e79b8174">
+<meta name="source-revision" content="0b1a2763125d44e7185d53e899c8c66a4aaa43c4">
 <title>币安购买美股教程｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
 <link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
@@ -205,6 +205,23 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 @media (prefers-reduced-motion: reduce) {
   .sidebar-nav a { transition: none; }
 }
+
+.readme:has(.stock-fee) h1 {
+  padding: clamp(20px, 4vw, 44px);
+  background: linear-gradient(115deg,#102921,#215b43);
+  color: #fff;
+  border-radius: 16px;
+  border-left: 5px solid #ffda59;
+}
+.stock-fee { display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:20px; background:var(--surface); border:1px solid var(--line); border-radius:14px }
+.stock-fee input { width: 9em; max-width:100%; padding:8px; font:inherit; background:var(--page); color:var(--ink); border:1px solid var(--line); border-radius:8px }
+.stock-fee output { color:var(--link); font-weight:600 }
+.stock-shot { cursor:zoom-in; display:block; padding:0; background:none; border:0; max-width:100% }
+#stock-zoom { width:min(94vw,660px); max-height:90vh; padding:0; border:0; background:var(--page); cursor:zoom-out }
+#stock-zoom::backdrop { background:#000b }
+#stock-zoom img { width:100%; margin:0 }
+#stock-zoom button { position:sticky; top:0; width:100%; background:var(--surface); color:var(--ink); padding:12px; border:0; cursor:pointer }
+.readme:has(.stock-fee) summary { cursor:pointer; font-weight:600; padding:10px 0 }
 </style>
 </head>
 <body>
@@ -223,34 +240,73 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 </button>
 </header>
 <main class="site-content">
-<article class="readme" id="readme"><h1 id="币安购买美股教程以英伟达为例">币安购买美股教程(以英伟达为例)</h1>
-<h2 id="快速指引">快速指引</h2>
+<article class="readme" id="readme"><h1 id="如何在币安购买美股以英伟达为例">如何在币安购买美股？以英伟达为例</h1>
+<p><a href="#%E4%BA%A4%E6%98%93%E5%87%86%E5%A4%87">交易准备</a> · <a href="#%E6%9F%A5%E6%89%BE%E8%82%A1%E7%A5%A8">查找股票</a> · <a href="#%E4%B8%8B%E5%8D%95%E4%B8%8E%E6%8C%81%E4%BB%93">下单与持仓</a> · <a href="#%E8%B4%B9%E7%94%A8%E8%AF%95%E7%AE%97">费用试算</a> · <a href="#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98">常见问题</a></p>
+<h2 id="交易准备">交易准备</h2>
+<p><strong>不够买一整股，也能买英伟达吗？</strong></p>
+<p>可以。符合条件的用户可通过币安的股票服务买入碎股，最低从 5 美元起，具体门槛以个股交易页为准。假设股价为 200 美元，投入 10 美元就相当于买入 0.05 股，暂不计费用。</p>
+<blockquote>
+<p>先确认你所在的地区和账户支持股票服务，并按页面提示完成开通。注册币安账户并不保证能使用这项功能。</p>
+</blockquote>
+<p>准备好现货账户或资金账户里的可用余额。股票主要使用 USDC 购买。如果用 USDT 支付，提交订单时会自动兑换成 USDC，预览时可以查看汇率。</p>
+<p><a href="https://www.bsmkweb.net/join?ref=R1SE0A44">注册币安</a> · 邀请码 <code>R1SE0A44</code> · 作者可能获得邀请奖励</p>
+<h2 id="查找股票">查找股票</h2>
+<h3 id="01进入股票页面">01　进入股票页面</h3>
+<p>打开币安 App，点击底部的「交易」，再选择顶部的「股票」。</p>
+<img alt="币安交易页面的股票入口" decoding="async" loading="lazy" src="/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2352.PNG" width="340"/>
+<h3 id="02搜索-nvda">02　搜索 NVDA</h3>
+<p>输入股票代码 NVDA，核对名称为 NVIDIA，确认当前在股票栏目。</p>
+<img alt="搜索英伟达股票代码 NVDA" decoding="async" loading="lazy" src="/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2351.PNG" width="340"/>
+<h2 id="下单与持仓">下单与持仓</h2>
+<ol>
+<li><strong>选择买入方式。</strong> 市价单按市场可用价格撮合，成交价可能与预览不同。限价买单可以设定愿意支付的最高单价，但可能无法成交。</li>
+<li><strong>填写订单。</strong> 按页面提示输入金额或股数。使用限价单时还要填入每股限价。选择现货账户或资金账户付款。</li>
+<li><strong>预览并核对。</strong> 检查股票代码、预计股数、交易时段、订单有效期、费用和总扣款。使用 USDT 时再核对兑换汇率，确认无误后才提交。</li>
+<li><strong>查看成交状态。</strong> 提交后先查看订单记录。若显示待成交或部分成交，先核对剩余数量，避免重复下单。成交后在持仓中查看实际股数和成本。</li>
+</ol>
+<p>如何卖出？ 在持仓中选中 NVDA，选择卖出，填写数量并核对订单。卖出所得以 USDC 记入资金账户，即使用 USDT 买入也是如此。</p>
+<h2 id="费用试算">费用试算</h2>
+<p>普通用户单笔费用按最低平台费 0.17 美元和价差费（成交金额的 0.05%）中较高的一项估算，向上取整至美分。</p>
+<div class="stock-fee">
+<label>成交金额（美元） <input id="amount" min="5" step="0.01" type="number" value="5"/></label>
+<output aria-live="polite" for="amount" id="estimate"></output>
+</div>
+<dialog aria-label="放大操作截图" id="stock-zoom"><button type="button">关闭 ×</button><img alt="操作截图"/></dialog>
 <table>
 <thead>
 <tr>
-<th style="text-align:center">🎬 <a href="/donation.html">E站捐赠教程</a></th>
-<th style="text-align:center">💬 <a href="https://t.me/carbon_research">Telegram 交流群</a></th>
-<th style="text-align:center">⭐ <a href="/donor-benefits.html">捐赠用户福利</a></th>
+<th style="text-align:right">成交金额</th>
+<th style="text-align:right">单笔费用</th>
+<th style="text-align:right">费用占比</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:center">📈 <a href="/us-stocks.html">币安购买美股</a></td>
-<td style="text-align:center">📱 <a href="/app-downloads.html">Ehv 最新版下载</a></td>
-<td style="text-align:center">🤝 <a href="/proxy-donation.html">代捐赠</a></td>
+<td style="text-align:right">$5</td>
+<td style="text-align:right">$0.17</td>
+<td style="text-align:right">3.40%</td>
+</tr>
+<tr>
+<td style="text-align:right">$100</td>
+<td style="text-align:right">$0.17</td>
+<td style="text-align:right">0.17%</td>
+</tr>
+<tr>
+<td style="text-align:right">$500</td>
+<td style="text-align:right">$0.25</td>
+<td style="text-align:right">0.05%</td>
 </tr>
 </tbody>
 </table>
-<h2 id="只需注册币安账户-即刻购买美股">只需注册币安账户, 即刻购买美股</h2>
-<p><a href="https://www.bsmkweb.net/join?ref=R1SE0A44">币安注册链接</a></p>
-<p>国内炒美股一直比较困难</p>
-<p>很多朋友想买<strong>美股</strong>，但一直被复杂的海外开户流程和高门槛劝退。</p>
-<p>现在只需要注册一个<a href="https://www.bsmkweb.net/join?ref=R1SE0A44">币安账户</a>，就能直接买卖美国上市股票和 ETF 了。</p>
-<p>最低 5 美元就能起投，不用来回折腾换汇转账，在熟悉的币安界面就能低成本体验美股的魅力。</p>
-<p>如图所示, 在下方的选项卡选择交易, 上方选择股票即可</p>
-<img alt="IMG_2352" decoding="async" loading="lazy" src="/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2352.PNG" width="400px"/>
-<p>如果有自己想买的股票, 直接搜索即可, 想购买英伟达,输入NVDA即可</p>
-<img alt="IMG_2351" decoding="async" loading="lazy" src="/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2351.PNG" width="400px"/>
+<blockquote>
+<p>这是单次交易估算，买入和卖出分别计费。未计入兑换成本、税费等，实际以订单预览为准。</p>
+</blockquote>
+<h2 id="常见问题">常见问题</h2>
+<details open=""><summary>买到的是股票还是永续合约？</summary>通过股票服务购买后，你是股票的受益所有人，股票由合作券商托管，可按适用规则享有股息。永续合约不提供同样的股东权益。</details>
+<details><summary>为什么找不到「股票」入口？</summary>先检查 App 版本及账户服务资格。如果仍看不到，请向币安官方客服确认所在地区是否开放该服务。避免误入同名合约。</details>
+<details><summary>美股也可以全天候成交吗？</summary>股票有交易时段，是否支持盘前、盘后或隔夜交易取决于具体证券。下单前请查看交易时段和订单有效期。</details>
+<p><a href="https://www.binance.com/en/support/faq/detail/a7469c7703524024b5bc2d492b03639d">币安股票交易官方说明</a> · 更新于 2026 年 12 月 26 日</p>
+<p>本页仅演示操作流程，不提供交易功能。英伟达仅为示例，股票价格可能下跌，交易涉及资产兑换及托管风险。</p>
 </article>
 </main>
 <footer class="site-footer"><div class="site-footer-inner"><a href="/">返回首页</a><a href="https://github.com/kk9448/ehDonate/blob/main/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/README.md" rel="noopener" target="_blank">GitHub 原文</a></div></footer>
@@ -294,6 +350,39 @@ document.addEventListener('keydown', (event) => {
     menuButton.focus();
   }
 });
+</script>
+<script>
+{
+  const amount = document.querySelector('#amount');
+  const estimate = document.querySelector('#estimate');
+  function calculate() {
+    const value = amount.valueAsNumber;
+    if (!amount.validity.valid || !(value >= 5)) {
+      estimate.textContent = '请输入至少 5 美元，最多两位小数';
+      return;
+    }
+    const cents = Math.round(value * 100);
+    const fee = Math.max(17, Math.ceil(cents / 2000));
+    estimate.textContent = '预计单笔费用 $' + (fee / 100).toFixed(2) + ' · 占比 ' + +(fee * 100 / cents).toFixed(3) + '%';
+  }
+  amount.addEventListener('input', calculate);
+  calculate();
+  const zoom = document.querySelector('#stock-zoom');
+  zoom.addEventListener('click', () => zoom.close());
+  for (const image of document.querySelectorAll('#readme img[src]')) {
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'stock-shot';
+    trigger.setAttribute('aria-label', '放大查看' + image.alt);
+    image.replaceWith(trigger);
+    trigger.append(image);
+    trigger.onclick = () => {
+      zoom.querySelector('img').src = image.src;
+      zoom.showModal();
+      zoom.scrollTop = 0;
+    };
+  }
+}
 </script>
 </body>
 </html>
