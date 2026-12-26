@@ -1,7 +1,8 @@
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/blob/main/README.md"><img src="media/navigation/guide.png" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="media/navigation/chat.png" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="media/navigation/perks.png" width="30%" alt="捐赠用户福利"></a><br>
-<a href="BN购买美股教程/README.md"><img src="media/navigation/stocks.png" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="media/navigation/app.png" width="30%" alt="Ehv 最新版下载"></a> <a href="Eh代捐赠/README.md"><img src="media/navigation/help.png" width="30%" alt="代捐赠"></a>
+<a href="https://github.com/kk9448/ehDonate/blob/main/README.md"><img src="../media/navigation/guide.png" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="30%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="../media/navigation/perks.png" width="30%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.png" width="30%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.png" width="30%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.png" width="30%" alt="代捐赠"></a>
+
 币安App下载
 ------------
 
@@ -9,7 +10,7 @@
 | --- | --- | 
 | 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
-| 美股相关产品 | [币安购买美股教程](BN购买美股教程/README.md) |
+| 美股相关产品 | [币安购买美股教程](../BN购买美股教程/README.md) |
 | 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
 
 
