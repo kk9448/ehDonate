@@ -25,7 +25,7 @@
 R1SE0A44  
 也欢迎加入群组讨论
 
-[<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44) [<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
+[<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44)<br>[<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
 
 
 
