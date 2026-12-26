@@ -134,7 +134,8 @@ My Home → Donation → Bitcoin Cash
 <details open>
 <summary><strong>👉 点击展开/收起</strong></summary>
 
-e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
+因为e站只接受虚拟货币的捐赠  
+不接受支付宝, 微信, 银行卡等方式付款  
 所以需要注册币安购买捐赠所需要的BCH代币  
 
 币安（Binance）是一家全球性的数字资产交易平台。

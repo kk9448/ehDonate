@@ -12,7 +12,7 @@
 相对于非捐赠用户, 捐赠用户有一些额外福利
 各个等级区别如下
 
-![Donate_Bonus](media/Donate_Bonus.png)
+![Donate_Bonus](../media/Donate_Bonus.png)
 
 
 主要有4种级别铜星,银星, 金星, 和猫娘
