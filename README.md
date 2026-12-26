@@ -30,14 +30,11 @@
 
 ## 1.捐赠前需要准备什么？
 
-需要准备2个账户, e站账户和币安账户  
-使用下方链接注册, 或者输入邀请码R1SE0A44会有额外的奖励与优惠
+捐赠前需要准备 E站账户和币安账户。已有账户可跳过对应的注册步骤。
 
-| 账户准备 | 注册链接 |
-| --- | --- |
-| e站账户 | [e站注册链接](https://forums.e-hentai.org/index.php?act=Reg&CODE=00) |
-| 币安账户 | [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) (邀请码R1SE0A44) |
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh.png" width="204" alt="注册 E站账户"></a> <a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance.png" width="204" alt="注册币安账户"></a>
 
+币安邀请码：`R1SE0A44`。注册时可通过邀请链接自动填写，也可手动输入。奖励与优惠以活动规则为准。
 
 ## 1.1捐赠需要多少钱?  
 
