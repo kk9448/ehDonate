@@ -45,19 +45,15 @@
 | --- | --- | --- |
 | 自己捐赠 (不完成新手任务)| 150 RMB | 不完成新手任务 |
 | 自己捐赠 (参加新用户活动) | 免费获得 | [币安活动教程](币安活动教程.md) |
-| 代捐赠 | 200 RMB |全程楼主代操作, [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)  |  
+| 代捐赠 | 200 RMB |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) (全程楼主代操作)  |  
 
 12月的活动算是力度比较大的, 可以免费获得e站铜星(价值约150)
 大多数时候的新手任务,价值约为70RMB 
 因为每次的活动力度不同, 推荐参与  
 
-
 图文教程如果有疏漏之处,可以参考视频教程  
 
 [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
-
-有疑问的话, 欢迎加入群组讨论  
-https://t.me/carbon_research  
 
 <a id="different"></a>  
 

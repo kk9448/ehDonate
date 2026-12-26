@@ -24,18 +24,7 @@
 
 [<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44) [<img src="invite/details.png" alt="活动详情" width="206">](../币安活动教程.md) [<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
 
-<table>
-<tr>
-<td><strong>邀请码</strong></td>
-<td width="165">
 
-```text
-R1SE0A44
-```
-
-</td>
-</tr>
-</table>
 
 ## 查找股票
 
