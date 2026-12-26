@@ -2,8 +2,8 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="../media/navigation/guide.png?v=cf1c911" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png?v=cf1c911" width="25%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="../media/navigation/perks.png?v=cf1c911" width="25%" alt="捐赠用户福利"></a><br>
-<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.png?v=cf1c911" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.png?v=cf1c911" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.png?v=cf1c911" width="25%" alt="代捐赠"></a>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="../media/navigation/guide.png?v=bb90b1e4" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png?v=bb90b1e4" width="25%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="../media/navigation/perks.png?v=bb90b1e4" width="25%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.png?v=bb90b1e4" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.png?v=bb90b1e4" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.png?v=bb90b1e4" width="25%" alt="代捐赠"></a>
 
 由于中国大陆的苹果应用商店没有上架币安APP，所以需要使用海 外Apple ID，获取方式： 1. 自己注册一个新的海外Apple ID，下面有教程 2. 不会注册的人，也在淘宝上搜索“苹果i”买一个海外账号 （美国Apple ID不可以，推荐台湾地区Apple ID） 有了海外账号之后就可以准备安装了，详见“登陆新Apple ID下载”  
 
