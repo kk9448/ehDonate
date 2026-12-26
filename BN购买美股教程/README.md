@@ -20,14 +20,11 @@
 | 📱 **操作简单** | 直接在币安 App 内完成买卖 |
 | 🔄 **资产管理方便** | 加密货币与美股可以在同一个 App 内管理 |
 
-<img src="invite/banner.png" alt="币安邀请注册，邀请码 R1SE0A44" width="630">
-
-[<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44) [<img src="invite/details.png" alt="活动详情" width="206">](../币安活动教程.md) [<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
-
 <table>
 <tr>
-<td><strong>邀请码</strong></td>
-<td width="165">
+<td><img src="invite/intro.png" width="410" alt="币安 Binance 邀请注册，请核对右侧邀请码"></td>
+<td width="192" align="center">
+<strong>邀请码</strong>
 
 ```text
 R1SE0A44
@@ -36,6 +33,8 @@ R1SE0A44
 </td>
 </tr>
 </table>
+
+[<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44) [<img src="invite/details.png" alt="活动详情" width="206">](../币安活动教程.md) [<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
 
 ## 查找股票
 
