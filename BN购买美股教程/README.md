@@ -21,7 +21,7 @@
 | 🔄 **资产管理方便** | 加密货币与美股可以在同一个 App 内管理 |
 
 [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) 
-[注册币安](https://www.bsmkweb.net/join?ref=R1SE0A44) · 邀请码 `R1SE0A44` 
+邀请码 `R1SE0A44` 
 
 ## 查找股票
 
