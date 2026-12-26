@@ -20,9 +20,9 @@
 | 📱 **操作简单** | 直接在币安 App 内完成买卖 |
 | 🔄 **资产管理方便** | 加密货币与美股可以在同一个 App 内管理 |
 
-如果没有币安账户
+如果没有币安账户  
 可通过下方邀请按钮自动填写币安邀请码，也可手动输入
-R1SE0A44  
+**R1SE0A44**  
 也欢迎加入群组讨论
 
 [<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44)<br>[<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
