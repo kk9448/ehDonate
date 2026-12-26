@@ -20,8 +20,15 @@
 | 📱 **操作简单** | 直接在币安 App 内完成买卖 |
 | 🔄 **资产管理方便** | 加密货币与美股可以在同一个 App 内管理 |
 
-[币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44) 
-邀请码 `R1SE0A44` 
+![币安邀请注册，邀请码 R1SE0A44](invite/banner.svg)
+
+[![注册币安](invite/register.svg)](https://www.bsmkweb.net/join?ref=R1SE0A44) [![活动详情](invite/details.svg)](../币安活动教程.md) [![Telegram 交流群](invite/vip.svg)](https://t.me/carbon_research)
+
+**邀请码**
+
+```text
+R1SE0A44
+```
 
 ## 查找股票
 
