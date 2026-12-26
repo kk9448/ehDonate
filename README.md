@@ -35,7 +35,7 @@
 可通过下方邀请按钮自动填写币安邀请码，也可手动输入  
 **R1SE0A44**
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance.png" width="204" alt="注册币安账户"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a>
 
 
 
