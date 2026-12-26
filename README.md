@@ -32,7 +32,7 @@
 
 捐赠前需要准备 E站账户和币安账户。已有账户可跳过对应的注册步骤。
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh.png" width="204" alt="注册 E站账户"></a> <a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance.png" width="204" alt="注册币安账户"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance.png" width="204" alt="注册币安账户"></a>
 
 币安邀请码：`R1SE0A44`。注册时可通过邀请链接自动填写，也可手动输入。
 
