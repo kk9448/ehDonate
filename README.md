@@ -13,7 +13,7 @@
 <a href="BN购买美股教程/README.md"><img src="media/navigation/stocks.png" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="media/navigation/app.png" width="30%" alt="Ehv 最新版下载"></a> <a href="Eh代捐赠/README.md"><img src="media/navigation/help.png" width="30%" alt="代捐赠"></a>
 
 
-## 🧭 教程快速导航
+## 🧭 本教程快速导航
 
 | 你的情况 | 从这里开始 |
 | --- | --- |
