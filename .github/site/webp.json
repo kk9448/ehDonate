@@ -71,13 +71,13 @@
   },
   "media/navigation/chat.png": {
     "file": "media/navigation/chat.webp",
-    "original_sha256": "af96ae2818644d344a68735c83468ac15537817423b53a7843b5500d23b50ee6",
-    "webp_sha256": "3145491aa21bff9d423b8b3c56a1703924677425f5bef0801aa3408895983b58"
+    "original_sha256": "918104fca7e5996a73a9861630e150b7a3529d90d64c4ab39f925e8e825cc3fd",
+    "webp_sha256": "0254baf7897c01eb9020ccbe659635d04d38c3b577d3f3f1537f8447e0c0bf8a"
   },
   "media/navigation/guide.png": {
     "file": "media/navigation/guide.webp",
-    "original_sha256": "a497021b268b901eab713812f4d740caf62dd939963365886307f1993738fb86",
-    "webp_sha256": "2fe92034b934dd758448488c11b071faf84a6024324971c11009a96657895d8e"
+    "original_sha256": "b7db7b54d954fa29dfebf412a50fbc6325eecce65ddaf8200a68dd75688a9f4b",
+    "webp_sha256": "d8d5049324de8ae3c1e5c88152c7219fd795fb10b1d72a4cad5d3f312f5ac3fc"
   },
   "media/navigation/help.png": {
     "file": "media/navigation/help.webp",
@@ -156,13 +156,13 @@
   },
   "nav-card-preview/chat.png": {
     "file": "nav-card-preview/chat.webp",
-    "original_sha256": "af96ae2818644d344a68735c83468ac15537817423b53a7843b5500d23b50ee6",
-    "webp_sha256": "3145491aa21bff9d423b8b3c56a1703924677425f5bef0801aa3408895983b58"
+    "original_sha256": "918104fca7e5996a73a9861630e150b7a3529d90d64c4ab39f925e8e825cc3fd",
+    "webp_sha256": "0254baf7897c01eb9020ccbe659635d04d38c3b577d3f3f1537f8447e0c0bf8a"
   },
   "nav-card-preview/guide.png": {
     "file": "nav-card-preview/guide.webp",
-    "original_sha256": "a497021b268b901eab713812f4d740caf62dd939963365886307f1993738fb86",
-    "webp_sha256": "2fe92034b934dd758448488c11b071faf84a6024324971c11009a96657895d8e"
+    "original_sha256": "b7db7b54d954fa29dfebf412a50fbc6325eecce65ddaf8200a68dd75688a9f4b",
+    "webp_sha256": "d8d5049324de8ae3c1e5c88152c7219fd795fb10b1d72a4cad5d3f312f5ac3fc"
   },
   "nav-card-preview/help.png": {
     "file": "nav-card-preview/help.webp",
