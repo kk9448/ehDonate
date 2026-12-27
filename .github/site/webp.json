@@ -76,8 +76,8 @@
   },
   "media/navigation/guide.png": {
     "file": "media/navigation/guide.webp",
-    "original_sha256": "b7db7b54d954fa29dfebf412a50fbc6325eecce65ddaf8200a68dd75688a9f4b",
-    "webp_sha256": "d8d5049324de8ae3c1e5c88152c7219fd795fb10b1d72a4cad5d3f312f5ac3fc"
+    "original_sha256": "44cde8a618fb256fe4049ef10c78bac52b303da72979bfab3d98859a589c190f",
+    "webp_sha256": "6cc728e2fb1d04d9a45fe32cc49a80ffb0849ece2c0106ac8e38c75cd8c07da2"
   },
   "media/navigation/help.png": {
     "file": "media/navigation/help.webp",
@@ -101,8 +101,8 @@
   },
   "media/navigation/stocks.png": {
     "file": "media/navigation/stocks.webp",
-    "original_sha256": "e14f0773011df2af4c518bd4e5fcdadf193c733fcf765fc79ea03f542607c623",
-    "webp_sha256": "dd398d321b07c49b019357de3445ee4a91c91e7a7f1911c2aea53dea939b533a"
+    "original_sha256": "8b083681f085ff0105448ef82eee215321a09386e3eb3108fbb706d199fa9b46",
+    "webp_sha256": "6040349308d6922128ee02a4d0e12d34ecb92fa3774c739f67f5dc13ed7207c4"
   },
   "media/手机交易选项卡C2C.jpeg": {
     "file": "media/手机交易选项卡C2C.jpeg.webp",
@@ -161,8 +161,8 @@
   },
   "nav-card-preview/guide.png": {
     "file": "nav-card-preview/guide.webp",
-    "original_sha256": "b7db7b54d954fa29dfebf412a50fbc6325eecce65ddaf8200a68dd75688a9f4b",
-    "webp_sha256": "d8d5049324de8ae3c1e5c88152c7219fd795fb10b1d72a4cad5d3f312f5ac3fc"
+    "original_sha256": "44cde8a618fb256fe4049ef10c78bac52b303da72979bfab3d98859a589c190f",
+    "webp_sha256": "6cc728e2fb1d04d9a45fe32cc49a80ffb0849ece2c0106ac8e38c75cd8c07da2"
   },
   "nav-card-preview/help.png": {
     "file": "nav-card-preview/help.webp",
@@ -176,7 +176,7 @@
   },
   "nav-card-preview/stocks.png": {
     "file": "nav-card-preview/stocks.webp",
-    "original_sha256": "e14f0773011df2af4c518bd4e5fcdadf193c733fcf765fc79ea03f542607c623",
-    "webp_sha256": "dd398d321b07c49b019357de3445ee4a91c91e7a7f1911c2aea53dea939b533a"
+    "original_sha256": "8b083681f085ff0105448ef82eee215321a09386e3eb3108fbb706d199fa9b46",
+    "webp_sha256": "6040349308d6922128ee02a4d0e12d34ecb92fa3774c739f67f5dc13ed7207c4"
   }
 }
