@@ -172,7 +172,7 @@ My Home → Donation → Bitcoin Cash
 ## 5.手机版教程 📱
 
 
-<details>
+<details open>
 <summary><strong>👉 点击展开/收起手机版图文教程</strong></summary>
 
 ### 第一步：切换至专业版
