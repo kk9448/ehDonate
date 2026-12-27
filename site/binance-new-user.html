@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="da2fb75f8ed401014d530a6b52b864aaa289802a">
+<meta name="source-revision" content="be35e1e137f3f51bdba3dacffe01e55a029f8704">
 <title>币安开户奖励｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
 <link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
@@ -173,6 +173,16 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
 .readme a:hover { background: var(--surface-hover); color: var(--link-hover); }
 .readme figure { margin: 1em 0; }
 .readme img { display: block; margin: 10px 0; max-width: 100%; height: auto; border-radius: 5px; }
+/* Keep the README's manual row break out of the website grid. */
+.readme #相关页面链接 + p {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 10px;
+  max-width: 800px;
+}
+.readme #相关页面链接 + p > br { display: none; }
+.readme #相关页面链接 + p > a { max-width: 280px; min-width: 0; }
+.readme #相关页面链接 + p img { width: 100%; margin: 0; border-radius: 0; }
 .readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
 .readme code { background: var(--surface); padding: 2px 4px; }
 .readme figcaption { color: var(--muted); }
