@@ -1,5 +1,10 @@
 # 只需 5 美元，轻松投资美股
 
+### 相关页面链接
+
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="25%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=63138e7" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="25%" alt="代捐赠"></a>
+
 **不够买一整股，也能买英伟达吗？**
 
 可以。符合条件的用户可通过币安的股票服务买入碎股，最低从 5 美元起，具体门槛以个股交易页为准。假设股价为 200 美元，投入 10 美元就相当于买入 0.05 股。
