@@ -145,7 +145,7 @@ My Home → Donation → Bitcoin Cash
 除了数字货币交易外,  
 大陆地区的用户还可以交易与**美股、纳斯达克指数、标普 500 指数**相关的金融产品。
 
-可通过下方邀请按钮自动填写币安邀请码，也可手动输入  
+通过下方按钮注册，系统将自动填写邀请码，也可手动输入  
 **R1SE0A44**  
 
 <a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
