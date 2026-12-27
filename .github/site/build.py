@@ -176,6 +176,11 @@ def localize(url, current, attr):
         candidate = posixpath.normpath(posixpath.join(posixpath.dirname(current), path))
         if not document_target(candidate) and path in pages:
             candidate = path
+    # GitHub uses compact previews. Build responsive site images from the masters.
+    if attr == "src" and candidate.startswith("media/github/") and candidate.endswith(".webp"):
+        original = candidate.removeprefix("media/github/").removesuffix(".webp")
+        if (source / original).is_file():
+            candidate = original
     target = document_target(candidate)
     if target and attr == 'href':
         link_count[current] += 1
@@ -276,7 +281,10 @@ for current, (filename, label) in pages.items():
             tag['decoding'] = 'async'
             prepare_image(tag)
             if not tag.get('alt'):
-                tag['alt'] = Path(unquote(urlsplit(original).path)).stem
+                label_path = unquote(urlsplit(original).path)
+                if "media/github/" in label_path:
+                    label_path = label_path.removesuffix(".webp")
+                tag['alt'] = Path(label_path).stem
     assert not body.find(['script','iframe','object','embed'])
     sections = []
     for section, entries in navigation:

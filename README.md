@@ -9,8 +9,8 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png?v=d901275583b3" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png?v=aa2a60ef8912" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png?v=bb97537697f4" width="30%" alt="捐赠用户福利"></a><br>
-<a href="BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=836875f42c54" width="30%" alt="EhViewer下载"></a> <a href="Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="30%" alt="代捐赠"></a>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="media/navigation/guide.webp?v=d901275583b3" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="media/navigation/chat.webp?v=aa2a60ef8912" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="media/navigation/perks.webp?v=bb97537697f4" width="30%" alt="捐赠用户福利"></a><br>
+<a href="BN购买美股教程/README.md"><img src="media/navigation/stocks.webp?v=cf09189e0c58" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="media/navigation/app.webp?v=836875f42c54" width="30%" alt="EhViewer下载"></a> <a href="Eh代捐赠/README.md"><img src="media/navigation/help.webp?v=fe3a21e3cbcc" width="30%" alt="代捐赠"></a>
 
 
 ## 🧭 本教程快速导航
@@ -36,7 +36,7 @@
 点击下方邀请按钮注册时，系统会自动填写币安邀请码。你也可以手动输入：<br>
 **R1SE0A44**
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh-aligned.webp" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
 
 
 ## 1.1 捐赠需要多少钱？
@@ -122,7 +122,7 @@ My Home → Donation → Bitcoin Cash
 > - ⚠️ 复制前请关闭浏览器自动翻译功能。
 
 
-<div data-full-width="false"><figure><img src="https://sinner.ehentai.info/repo-media/media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="media/github/media/eh_home.jpeg.webp" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
@@ -149,7 +149,7 @@ E站只接受虚拟货币捐赠，
 点击下方按钮注册时，系统会自动填写邀请码。你也可以手动输入：<br>
 **R1SE0A44**  
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
 
 
@@ -179,17 +179,17 @@ E站只接受虚拟货币捐赠，
 ### 第一步：切换至专业版
 注册账户后，点击左上角的账户图标进入账户管理页面，在页面下方切换至专业版。
 
-<img src="https://sinner.ehentai.info/repo-media/media/1552690628.png" width="400px">
+<img src="media/github/media/1552690628.png.webp" width="400px">
 
 ### 第二步：购买 USDT
 在“交易”选项卡中选择“C2C”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E6%89%8B%E6%9C%BA%E4%BA%A4%E6%98%93%E9%80%89%E9%A1%B9%E5%8D%A1C2C.jpeg" width="400px">
+<img src="media/github/media/手机交易选项卡C2C.jpeg.webp" width="400px">
 
 你可以使用银行卡、微信或支付宝购买 USDT。
 选择“快捷区”，输入 150。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E8%B4%AD%E4%B9%B0usdt.jpeg" width="400px">
+<img src="media/github/media/购买usdt.jpeg.webp" width="400px">
 
 USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但实际价格可能会有波动。<br>
 本教程将使用 USDT 购买 BCH。
@@ -200,56 +200,56 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 ### 第三步：购买 BCH
 点击首页顶部的搜索框，输入 BCH。
 
-<img src="https://sinner.ehentai.info/repo-media/media/3153137878.jpeg" width="400px">
+<img src="media/github/media/3153137878.jpeg.webp" width="400px">
 
 选择 BCH/USDT 交易对。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch_usdt%E4%BA%A4%E6%98%93%E5%AF%B9.jpeg" width="400px">
+<img src="media/github/media/选择bch_usdt交易对.jpeg.webp" width="400px">
 
 点击“买入”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BB%E4%B9%B0%E5%85%A5.jpeg" width="400px">
+<img src="media/github/media/点击买入.jpeg.webp" width="400px">
 
 选择“市价单”，输入 20，点击“买入 BCH”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520.jpeg" width="400px">
+<img src="media/github/media/输入20.jpeg.webp" width="400px">
 
 如需将 BCH 换成 USDT，请按下图操作。
 
-<img src="https://sinner.ehentai.info/repo-media/media/2740250428.png" width="400px">
+<img src="media/github/media/2740250428.png.webp" width="400px">
 
 ### 第四步：提现 BCH
 买入 BCH 后，将其提现至你自己的 E站捐赠地址。
 
 点击底部的“资金”，再选择顶部的“现货”选项卡，点击 BCH。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BBbch.jpeg" width="400px">
+<img src="media/github/media/点击bch.jpeg.webp" width="400px">
 
 
 选择“提现”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E6%8F%90%E7%8E%B0.jpeg" width="400px">
+<img src="media/github/media/选择提现.jpeg.webp" width="400px">
 
 选择“通过区块链转账”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E9%80%9A%E8%BF%87%E5%8C%BA%E5%9D%97%E9%93%BE%E8%BD%AC%E8%B4%A6.jpeg" width="400px">
+<img src="media/github/media/选择通过区块链转账.jpeg.webp" width="400px">
 
 进入 E站，依次点击 My Home → Donation → Bitcoin Cash。<br>
 红框中的一串字母和数字就是你账户的 BCH 捐赠地址。请复制该地址，稍后将其填入币安的提现地址栏。
 
-![media/eh\_home.jpeg](https://sinner.ehentai.info/repo-media/media/eh_home.jpeg)
+![media/eh\_home.jpeg](media/github/media/eh_home.jpeg.webp)
 
 将上一步复制的 BCH 捐赠地址粘贴到币安的提现地址栏。<br>
 主网络选择 BCH，输入提现数量，点击“提现”。
 
-<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch%E7%BD%91%E7%BB%9C.jpeg" width="400px">
+<img src="media/github/media/选择bch网络.jpeg.webp" width="400px">
 
 
 
 在捐赠页面下方的输入框中输入 20，蓝框中就会显示捐赠所需的最低 BCH 数量。<br>
 扣除提现手续费后，实际到账数量必须大于或等于蓝框中显示的数量。
 
-![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
+![media/捐赠数量.jpeg](media/github/media/捐赠数量.jpeg.webp)
 
 转账后，请继续阅读[第七章：确认捐赠](#finish)。
 
@@ -269,11 +269,11 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 将语言切换为简体中文。
 
-![切换语言.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%87%E6%8D%A2%E8%AF%AD%E8%A8%80.jpeg)
+![切换语言.jpeg](media/github/media/切换语言.jpeg.webp)
 
 在左上角选择“一键买币”。
 
-<figure><img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E4%B8%80%E9%94%AE%E4%B9%B0%E5%B8%81.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="media/github/media/选择一键买币.jpeg.webp" alt=""><figcaption></figcaption></figure>
 
 USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但实际价格可能会有波动。<br>
 本教程将使用 USDT 购买 BCH。
@@ -281,46 +281,46 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 输入购买金额 150，选择 CNY，点击“购买”，然后按平台提示操作。
 
-<figure><img src="https://sinner.ehentai.info/repo-media/media/%E5%BF%AB%E6%8D%B7%E5%8C%BA%E8%B4%AD%E4%B9%B0usdt.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="media/github/media/快捷区购买usdt.jpeg.webp" alt=""><figcaption></figcaption></figure>
 
 购买完成后，USDT 会转入你的资金账户。
 
-![进入资金账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BF%9B%E5%85%A5%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7.jpeg)
+![进入资金账户.jpeg](media/github/media/进入资金账户.jpeg.webp)
 
 进入资金账户，点击“划转”。
 
-![从资金账户划转到现货账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E4%BB%8E%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7%E5%88%92%E8%BD%AC%E5%88%B0%E7%8E%B0%E8%B4%A7%E8%B4%A6%E6%88%B7.jpeg)
+![从资金账户划转到现货账户.jpeg](media/github/media/从资金账户划转到现货账户.jpeg.webp)
 
 选择从资金账户划转至现货账户，币种选择 USDT，输入数量后点击“确认”。
 
-![划转usdt.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%92%E8%BD%ACusdt.jpeg)
+![划转usdt.jpeg](media/github/media/划转usdt.jpeg.webp)
 
 依次选择“交易”→“现货交易”。
 
-![现货交易.jpeg](https://sinner.ehentai.info/repo-media/media/%E7%8E%B0%E8%B4%A7%E4%BA%A4%E6%98%93.jpeg)
+![现货交易.jpeg](media/github/media/现货交易.jpeg.webp)
 
 点击首页顶部的搜索框，输入 BCH，选择 BCH/USDT 交易对。
 
-![输入bch电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A5bch%E7%94%B5%E8%84%91%E7%89%88.jpeg)
+![输入bch电脑版.jpeg](media/github/media/输入bch电脑版.jpeg.webp)
 
 选择“市价单”，输入 20，点击“买入 BCH”。
 
 
-![输入20点击确定电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520%E7%82%B9%E5%87%BB%E7%A1%AE%E5%AE%9A%E7%94%B5%E8%84%91%E7%89%88.jpeg)
+![输入20点击确定电脑版.jpeg](media/github/media/输入20点击确定电脑版.jpeg.webp)
 
 
 返回现货账户，点击“提现”。
 
-![提现bch1.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch1.jpeg)
+![提现bch1.jpeg](media/github/media/提现bch1.jpeg.webp)
 
 选择 BCH，粘贴之前复制的捐赠地址，将转账网络设为 BCH，然后点击“全部”。<br>
 
-![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
+![提现bch2.jpeg](media/github/media/提现bch2.jpeg.webp)
 
 在捐赠页面下方的输入框中输入 20，蓝框中就会显示捐赠所需的最低 BCH 数量。<br>
 扣除提现手续费后，实际到账数量必须大于或等于蓝框中显示的数量。
 
-![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
+![media/捐赠数量.jpeg](media/github/media/捐赠数量.jpeg.webp)
 
 
 转账后，请继续阅读[第七章：确认捐赠](#finish)。
@@ -341,7 +341,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 ### 第一步：等待转账到账
 从币安提现后, 我们在这里会看见一个Pending, Pending 表示交易仍在等待区块链确认。通常会在 1 小时内完成确认, 部分情况下可能需要更长时间。 (2/2)的时候表示转账已经到账
 
-![BCH 转账等待确认](media/bch-pending.png)
+![BCH 转账等待确认](media/github/media/bch-pending.png.webp)
 
 
 ### 第二步：完成捐赠
@@ -351,7 +351,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 3. 查看页面显示的捐赠级别。
 
 
-![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
+![捐赠数量.jpeg](media/github/media/捐赠数量.jpeg.webp)
 
 🎉 恭喜你，已完成 E站捐赠！
 
