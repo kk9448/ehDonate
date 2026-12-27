@@ -8,16 +8,8 @@ App下载
 
 <a href="https://www.binance.com/zh-CN/download"><img src="../media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
-
-
-Ehv下载
-------------
-
-**Ehviewer-xiaojieonly 版**  
 <a href="https://github.com/xiaojieonly/Ehviewer_CN_SXJ/releases"><img src="../media/navigation/ehv-download.png" width="204" alt="下载EhViewer"></a>
 
-**ENekoInverter 版**  
-https://github.com/EhViewer-NekoInverter/EhViewer/releases
 
 # Ehv的历史介绍
 

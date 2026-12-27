@@ -36,13 +36,13 @@
 
 ## 查找股票
 
-### 01　进入股票页面
+### 1.进入股票页面
 
 打开币安 App，点击底部的「交易」，再选择顶部的「股票」。
 
 <img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2352.PNG" alt="币安交易页面的股票入口" width="340">
 
-### 02　搜索 NVDA
+### 2.搜索 NVDA
 
 输入股票代码 NVDA，核对名称为 NVIDIA，确认当前在股票栏目。
 
