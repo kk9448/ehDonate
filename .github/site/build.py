@@ -1,3 +1,4 @@
+from io import BytesIO
 from pathlib import Path
 from urllib.parse import urlsplit, unquote, quote, urlunsplit
 from html import escape
@@ -9,6 +10,8 @@ import json
 import subprocess
 import re
 import shutil
+from PIL import Image, ImageOps
+from functools import lru_cache
 import mistune
 from bs4 import BeautifulSoup
 
@@ -53,7 +56,10 @@ aliases = {
 }
 markdown = mistune.create_markdown(escape=False, plugins=['url', 'table', 'strikethrough', 'task_lists'])
 style = (Path(__file__).parent / 'theme.css').read_text(encoding='utf-8')
-shutil.copyfile(Path(__file__).parent / 'favicon.png', output / 'favicon.png')
+# Keep the master artwork in the repo. The largest icon consumer is Apple Touch.
+with Image.open(Path(__file__).with_name("favicon.png")) as icon:
+    icon.thumbnail((192, 192), Image.Resampling.LANCZOS)
+    icon.save(output / "favicon.png", optimize=True)
 navigation = [
     ('捐赠与服务', [
         ('donation.html', '⌂', 'e站捐献教程'),
@@ -101,6 +107,53 @@ for legacy, entry in webp_map.items():
         assets.add(asset)
 
 link_count = Counter()
+
+# Use content-addressed variants under the existing managed media directory.
+def web_variant(image, width, max_bytes=None):
+    scaled = image.resize((width, round(image.height * width / image.width)), Image.Resampling.LANCZOS)
+    buf = BytesIO()
+    scaled.save(buf, "WEBP", quality=90, method=4)
+    data = buf.getvalue()
+    if max_bytes and len(data) >= max_bytes:
+        return None
+    path = Path("repo-media/optimized") / (hashlib.sha256(data).hexdigest()[:20] + ".webp")
+    (output / path).parent.mkdir(parents=True, exist_ok=True)
+    (output / path).write_bytes(data)
+    assets.add(path)
+    return "/" + path.as_posix()
+
+
+@lru_cache(maxsize=None)
+def image_layout(path):
+    with Image.open(path) as original:
+        width, height = original.size
+        variants = []
+        if width >= 1200 and path.stat().st_size > 90000 and not getattr(original, "is_animated", False):
+            image = ImageOps.exif_transpose(original)
+            width, height = image.size
+            for size in (480, 840, 1280, 1680):
+                if size >= width * 0.9:
+                    break
+                url = web_variant(image, size, path.stat().st_size)
+                if url:
+                    variants.append(f"{url} {size}w")
+        return width, height, variants
+
+
+def prepare_image(tag):
+    url = unquote(urlsplit(tag["src"]).path)
+    if not url.startswith("/repo-media/") or not url.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+        return
+    width, height, variants = image_layout(output / url[1:])
+    # Reserve space even for percentage-width pictures, without overriding author CSS.
+    tag["style"] = f"aspect-ratio:{width}/{height};" + tag.get("style", "")
+    if variants and not tag.has_attr("srcset"):
+        if not tag.has_attr("width"):
+            tag["width"] = str(width)
+        tag["srcset"] = ", ".join([*variants, f"{tag['src']} {width}w"])
+        limit = min(820, int(tag["width"].removesuffix("px"))) if re.fullmatch(r"\d+(px)?", tag["width"]) else 820
+        tag["sizes"] = f"auto, (max-width: {limit + 40}px) calc(100vw - 40px), {limit}px"
+
 
 def localize(url, current, attr):
     parts = urlsplit(url)
@@ -221,6 +274,7 @@ for current, (filename, label) in pages.items():
         if tag.name == 'img':
             tag['loading'] = 'lazy'
             tag['decoding'] = 'async'
+            prepare_image(tag)
             if not tag.get('alt'):
                 tag['alt'] = Path(unquote(urlsplit(original).path)).stem
     assert not body.find(['script','iframe','object','embed'])
@@ -241,18 +295,18 @@ for current, (filename, label) in pages.items():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="source-revision" content="{revision}">
 <title>{escape(label)}｜ehDonate</title>
-<link rel="icon" type="image/png" href="/favicon.png?v=fc31f45f">
-<link rel="apple-touch-icon" href="/favicon.png?v=fc31f45f">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
 {theme_init}
 <style>{style}</style>
 </head>
 <body>
 <aside class="site-sidebar" id="site-sidebar">
-<a class="sidebar-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="35" height="35" alt=""><span>ehDonate</span></a>
+<a class="sidebar-brand" href="/"><img class="brand-icon" src="/favicon.png" width="35" height="35" alt=""><span>ehDonate</span></a>
 <nav class="sidebar-nav" aria-label="网站导航">{sidebar}</nav>
 </aside>
 <div class="site-body">
-<header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png?v=fc31f45f" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="{original_url}" rel="noopener" target="_blank">GitHub 原文</a>
+<header class="site-header"><button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="打开网站导航">☰</button><a class="mobile-brand" href="/"><img class="brand-icon" src="/favicon.png" width="25" height="25" alt="">ehDonate</a><a class="source-link" href="{original_url}" rel="noopener" target="_blank">GitHub 原文</a>
 {theme_button}
 </header>
 <main class="site-content">
@@ -295,6 +349,9 @@ for page in sorted((Path(__file__).parent / "market").glob("*.html")):
     (output / page.name).write_text(page.read_text().replace("{{revision}}", revision), encoding="utf-8")
     published.add(page.name)
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
+for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
+    with Image.open(source / 'nav-card-preview' / filename) as image:
+        home = home.replace('{{' + name + '}}', web_variant(image, size))
 home = (home.replace('{{theme_init}}', theme_init)
             .replace('{{theme_button}}', theme_button)
             .replace('{{theme_events}}', theme_events))
