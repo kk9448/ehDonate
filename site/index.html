@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="46fe2244d8e99793e0b04759d4d218b5de320544">
+<meta name="source-revision" content="53cff01952c5901377cf0f69da5ffe8ac8e0418d">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -128,7 +128,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .market-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
 .market-row>section{display:flex;flex-direction:column;min-width:0}
 .market-row>section>h2{min-height:36px;margin:0 0 10px}
-.market-row .list:not(.mag7-panel){grid-template-rows:repeat(3,1fr)}
+.market-row .list:not(.mag7-panel){grid-auto-rows:1fr}
 @media(max-width:930px){.market-row{grid-template-columns:1fr}}
 .list.mag7-panel{display:flex;flex-direction:column;container-type:inline-size;padding:6px 16px 10px;min-width:0;font:14px/1.25 system-ui;font-variant-numeric:tabular-nums;--muted:#b5bdd1;--up:#00c2aa;--down:#ff4985}
 [data-theme=light] .mag7-panel{--muted:#606d86;--up:#00816e;--down:#c52460}
@@ -197,6 +197,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 </div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><span class="mark">μ</span><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><button data-read="MU" aria-label="读美光研究">读研究 〉</button></div>
 <div class="company"><span class="mark nv">NV</span><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><button data-read="NVDA" aria-label="读英伟达研究">读研究 〉</button></div>
 <div class="company"><span class="mark ms"></span><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><button data-read="MSFT" aria-label="读微软研究">读研究 〉</button></div>
+<div class="company"><img class="mark" alt="" src="data:image/svg+xml;base64,PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBkPSJNMTYgNmMtMS4zOS4xMy02LjgyLjg3LTEwLjYgNUg0bC4xNi0uMTZDNC45NCAxMCA4LjQ0IDYuNDcgMTYgNlptLTYuNjEgNWgtMS40bC0xLjIyLS45NC43LS41M0w5LjM5IDExWk01LjQ2IDhsMSAuNzRjLS4yNC4xNS0uNTIuMzItLjc1LjQ5TDQuMDggNy45OWgxLjM4WiIgZmlsbD0iI2ZmZiIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjMuMzUiIHkxPSIzLjEyIiB4Mj0iMjEuOSIgeTI9IjI0LjQzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzFBMUUyMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA2MDYwQSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg=="><strong>SpaceX</strong><small>SPCX</small><a href="https://13f.info/cusip/84615Q103" target="_blank" rel="noopener" aria-label="SpaceX机构持仓">持仓 ↗</a><button data-read="SPCX" aria-label="读SpaceX研究">读研究 〉</button></div>
 </div></section></div>
 
 <script>
@@ -249,7 +250,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>EhViewer下载</strong></div><small>另含币安客户端下载</small></a>
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="/us-stocks.html"><div class="cover lilac"><img class="tile" style="padding:0;border:0;object-fit:cover;aspect-ratio:1;height:auto" alt="" src="/repo-media/optimized/610c9a30f34012f14fc1.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>币安购买美股</strong></div><small>英伟达买入图解与费用试算</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=46fe2244d8e99793e0b04759d4d218b5de320544" style="display:block;width:100%;height:360px;border:0;margin:0;color-scheme:normal;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=53cff01952c5901377cf0f69da5ffe8ac8e0418d" style="display:block;width:100%;height:360px;border:0;margin:0;color-scheme:normal;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 const body=frame.contentDocument.body;
@@ -275,6 +276,7 @@ new ResizeObserver(resizeCalendar).observe(body);resizeCalendar()
 <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs><linearGradient id="metal"><stop stop-color="#b2bfd0"/><stop offset=".38" stop-color="white"/><stop offset=".66" stop-color="#e4d8bf"/><stop offset="1" stop-color="#95a7bf"/></linearGradient></defs></svg>
 <dialog id="reader" aria-labelledby="readerTitle"><form method="dialog"><button aria-label="关闭">×</button></form><h2 id="readerTitle"></h2><div></div></dialog>
 <template id="book0"><a href="/nasdaq.html">阅读纳指与标普系列 · 18 篇 →</a><h3>纳指与标普</h3><p>先看指数，再看跟踪它的产品。纳斯达克 100 与标普 500 的选股范围不同，比较时先检查前十大成分股是否重叠。</p><p>选择跟踪指数的基金时，可在基金说明书中对照管理费、跟踪误差和交易币种。指数本身不能直接买入。</p><a href="https://indexes.nasdaqomx.com/Index/Overview/NDX">纳斯达克 100 指数资料 →</a><a href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/">标普 500 指数资料 →</a></template><template id="book1"><h3>美股从 0 到 1</h3><p>先确认交易标的是公司股票、基金还是衍生品。即使名称相似，股东权利、价格跟踪方式和可交易时段也可能不同。</p><p>市价单优先成交，成交价格可能变化。限价单限定可接受的价格，但可能无法成交。下单前核对代码、数量、币种和费用。</p><a href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks">股票基础知识 · Investor.gov →</a><a href="/us-stocks.html">站内教程 · 币安购买美股相关产品 →</a></template><template id="book2"><h3>加密从 0 到 1</h3><p>钱包通过私钥控制资产，收款地址可以分享，助记词和私钥必须保密。交易平台账户与自己保管私钥的钱包有不同的管理方式。</p><p>转账前核对币种、收款地址、网络和平台要求的备注。不同网络上的同名资产不一定兼容，转错后可能无法追回。</p><a href="https://bitcoin.org/en/how-it-works">比特币如何运作 →</a><a href="/first-deposit.html">站内教程 · 首次充值 →</a><a href="/spot-trading.html">站内教程 · 现货交易 →</a></template><template id="MU"><h3>美光 · 存储周期</h3><p>把 DRAM 和 NAND 的售价变化与出货量分开看，判断收入变化主要来自价格还是销量。</p><p>交叉检查库存、毛利率和资本支出。扩产到形成有效供给有时间差，单季利润变化很难说明整个周期。</p><a href="https://investors.micron.com/">投资者关系与财报 →</a><a href="https://13f.info/cusip/595112103">13F 机构持仓 →</a></template><template id="NVDA"><h3>英伟达 · 数据中心业务</h3><p>先区分数据中心业务中的计算和网络收入，再与游戏等业务比较，判断增长集中在哪里。</p><p>结合毛利率、库存和采购承诺观察新品切换的影响。关注财报风险因素中的客户集中度和出口限制。</p><a href="https://investor.nvidia.com/home/default.aspx">投资者关系与财报 →</a><a href="https://13f.info/cusip/67066G104">13F 机构持仓 →</a></template><template id="MSFT"><h3>微软 · 云业务与资本开支</h3><p>区分 Azure 增速和智能云分部整体收入，比较时注意报告汇率与固定汇率两种口径。</p><p>把经营现金流与数据中心投资放在一起看。设备采购先影响现金流，后续折旧才逐步进入利润表。</p><a href="https://www.microsoft.com/en-us/investor/default">投资者关系与财报 →</a><a href="https://13f.info/cusip/594918104">13F 机构持仓 →</a></template>
+<template id="SPCX"><h3>SpaceX · 火箭发射与星链</h3><p>读发射业务数据时，先把外部客户的任务和为自家星链部署卫星的任务分开。发射次数增加，未必意味着对外发射收入同步增长。</p><p>看星链业务时，把用户数量、服务收入和卫星部署成本放在一起比较，再对照经营现金流与资本支出，了解扩张需要多少资金。</p><a href="https://www.sec.gov/edgar/browse/?CIK=1181412">SEC 财报与公告 →</a><a href="https://13f.info/cusip/84615Q103">13F 机构持仓 →</a></template>
 <script>
 const reader=document.querySelector('#reader')
 document.querySelectorAll('[data-read]').forEach(button=>button.addEventListener('click',()=>{
@@ -283,7 +285,7 @@ document.querySelectorAll('[data-read]').forEach(button=>button.addEventListener
  reader.querySelector('h2').textContent=series?'学习系列':'企业研究 · 财报导读'
  const content=reader.querySelector('div')
  content.replaceChildren()
- const ids=key==='courses'?['book0','book1','book2']:key==='companies'?['MU','NVDA','MSFT']:[key]
+ const ids=key==='courses'?['book0','book1','book2']:key==='companies'?Array.from(document.querySelectorAll('.company [data-read]'), b=>b.dataset.read):[key]
  ids.forEach(id=>content.append(document.getElementById(id).content.cloneNode(true)))
  reader.showModal()
  reader.scrollTop=0
