@@ -21,8 +21,12 @@ html.embedded .wide{margin-top:8px;padding:8px}
 html.embedded body{background:transparent;width:100%;margin:0;display:flex;flex-direction:column;min-height:100vh}
 .embedded footer{display:none}.embedded main{margin:12px 0 0;flex:1;display:flex;flex-direction:column}
 .embedded body>header{height:36px}
-.embedded main>section{margin-block:auto;width:100%}
-.embedded .entries{max-height:144px;overflow:auto}
+.embedded main>section{margin-top:0;width:100%}
+/* Keep the calendar anchored when switching between a day and the full week. */
+.embedded .entries{height:144px;overflow:auto}
+.embedded .entries .empty{height:100%}
+.hero-meta{display:block}
+@media(max-width:380px){.hero-meta{min-height:3.1em}}
 .embedded:not([data-theme=light]) main{background:#1b2738;border-color:#334155}
 html.embedded #app .entries .event{min-height:36px;height:36px;padding-block:2px}
 .embedded h1{font-size:21px}
@@ -102,7 +106,7 @@ let one=week.filter(x=>x.date===selected),hero=one.find(x=>x.title.includes('PCE
 const targetDay=one.length?selected:(week.find(x=>x.date>selected)||week[0]||hero)?.date
 const preview=whole && filter<0 && !week.length
 if(preview) rows=data.filter(x=>x.date>days[6]).slice(0,3)
-$('app').innerHTML=(hero?`<button class="hero" onclick="detail(${hero.id})"><div class="sheet"><span>${Number(hero.date.slice(5,7))} 月</span>${hero.date.slice(-2)}</div><div><small>${one.length?(selected===today?'今日关注':'当日关注')+' · 共 '+one.length+' 项':'下一项日程'}</small><strong title="${esc(hero.original)}">${esc(hero.title)}</strong>◷　${md(hero.date)} ${dow(hero.date)}　${hero.time} <small>${zone(hero)}</small></div><em>›</em></button>`:'')+`<section><header><div class="flex week"><button aria-label="上一周" onclick="shift(-7)">‹</button><b>${days.includes(today)?'本周日程':'周日程'}</b><small>${md(days[0])} – ${md(days[6])}</small><button aria-label="下一周" onclick="shift(7)">›</button></div><span class="badge">◆ ${week.filter(x=>x.hot).length} 项重点</span></header>
+$('app').innerHTML=(hero?`<button class="hero" onclick="detail(${hero.id})"><div class="sheet"><span>${Number(hero.date.slice(5,7))} 月</span>${hero.date.slice(-2)}</div><div><small>${one.length?(selected===today?'今日关注':'当日关注')+' · 共 '+one.length+' 项':'下一项日程'}</small><strong title="${esc(hero.original)}">${esc(hero.title)}</strong><span class="hero-meta">◷　${md(hero.date)} ${dow(hero.date)}　${hero.time} <small>${zone(hero)}</small></span></div><em>›</em></button>`:`<button class="hero" onclick="openDates()"><div class="sheet"><span>${Number(selected.slice(5,7))} 月</span>${selected.slice(-2)}</div><div><small>日程查询</small><strong>暂无后续日程</strong><span class="hero-meta">选择其他日期</span></div><em>›</em></button>`)+`<section><header><div class="flex week"><button aria-label="上一周" onclick="shift(-7)">‹</button><b>${days.includes(today)?'本周日程':'周日程'}</b><small>${md(days[0])} – ${md(days[6])}</small><button aria-label="下一周" onclick="shift(7)">›</button></div><span class="badge">◆ ${week.filter(x=>x.hot).length} 项重点</span></header>
 <div class="days">${days.map(s=>{let kinds=cats.map((_,k)=>week.some(x=>x.date===s&&x.k===k)?dot(k):'').join('');return `<button class="${kinds?'has':''} ${s===selected?'active':''}" onclick="choose('${s}')"><small>${dow(s)}</small><b>${s.slice(-2)}</b><div class="dots">${kinds}</div></button>`}).join('')}</div>
 <div class="legend">${cats.map((c,k)=>`<button class="${filter===k?'on':''}" onclick="filter=filter===${k}?-1:${k};whole=true;draw()">${dot(k)}${c} <b>${week.filter(x=>x.k===k).length}</b></button>`).join('')}</div>
 ${preview&&rows.length?'<div class="upcoming">该周暂无收录 · 以下为后续日程</div>':''}
