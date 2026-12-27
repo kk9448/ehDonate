@@ -87,6 +87,19 @@ def document_target(path):
 
 missing = []
 assets = set()
+# Keep legacy URLs available during the rollout. A changed source must never
+# silently serve an obsolete WebP, even when the filename stays the same.
+webp_map = json.loads(Path(__file__).with_name('webp.json').read_text(encoding='utf-8'))
+for legacy, entry in webp_map.items():
+    for name in (legacy, entry['file']):
+        path = Path(name)
+        if path.is_absolute() or '..' in path.parts or not (source / path).resolve().is_relative_to(source):
+            raise ValueError(f'Invalid image path: {name}')
+        asset = Path('repo-media') / path
+        (output / asset).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / path, output / asset)
+        assets.add(asset)
+
 link_count = Counter()
 
 def localize(url, current, attr):
@@ -122,6 +135,11 @@ def localize(url, current, attr):
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(p, dest)
             assets.add(asset)
+        entry = webp_map.get(candidate) if attr == 'src' else None
+        if entry and hashlib.sha256(p.read_bytes()).hexdigest() == entry['original_sha256']:
+            webp = source / entry['file']
+            if hashlib.sha256(webp.read_bytes()).hexdigest() == entry['webp_sha256']:
+                asset = Path('repo-media') / entry['file']
         return urlunsplit(('', '', '/' + quote(asset.as_posix(), safe='/'), parts.query, parts.fragment)), None
     missing.append((current, attr, url, candidate))
     return url, None
