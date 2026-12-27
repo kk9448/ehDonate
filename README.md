@@ -44,7 +44,7 @@
 | 方式 | 成本 |说明|
 | --- | --- | --- |
 | 自己捐赠 | 150 RMB | 实际成本 |
-| 自己捐赠 (参加新用户活动) | 80 RMB | [币安活动教程](https://github.com/kk9448/ehDonate/tree/main/BN新手任务教程) (活动奖励70 RMB)|
+| 自己捐赠 (完成新用户活动) | 80 RMB | [币安活动教程](https://github.com/kk9448/ehDonate/tree/main/BN新手任务教程) (活动奖励70 RMB)|
 | 代捐赠 | 200 RMB |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) (楼主代操作)  |  
 
 <!--| 自己捐赠 (参加新用户活动) | 免费获得 | [币安活动教程](币安活动教程.md) |-->
