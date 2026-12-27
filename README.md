@@ -343,7 +343,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 ![Pasted Graphic](media/Pasted%20Graphic.png)
 
-从币安提现后, 我们在这里会看见一个pending, Pending 表示交易仍在等待确认,(2/2)时候表示转账已经到账
+从币安提现后, 我们在这里会看见一个Pending, PPending 表示交易仍在等待区块链确认。通常会在 1 小时内完成确认，部分情况下可能需要更长时间。 (2/2)时候表示转账已经到账
 
 ![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
@@ -362,7 +362,9 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 <details>
 <summary><strong>⏳ 处于 Pending 状态时，多久能到账？</strong></summary>
 
-Pending 表示交易仍在等待确认。到账时间取决于交易平台的处理进度和区块链网络的确认速度, 一般情况下为半小时。
+Pending 表示交易仍在等待区块链确认。通常会在 1 小时内完成确认，部分情况下可能需要更长时间。
+
+实际到账时间取决于交易平台的处理进度和区块链网络状况。
 
 到账后请及时完成捐赠，以免 BCH 价格波动导致余额不足。
 
