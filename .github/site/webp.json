@@ -66,8 +66,8 @@
   },
   "media/navigation/app.png": {
     "file": "media/navigation/app.webp",
-    "original_sha256": "80e0aa629c99d922d023e49887f8f72c6c78749d53fb2acc3a3c387a8a8e0526",
-    "webp_sha256": "eb71d2ee1d716420395e5fcd402d620395ed6d44b1d5de5a7568857f3cab0ee7"
+    "original_sha256": "c2cb354a658c311897b4889bc387b5adc0f4e4fb653f2bba37eed8a7c057ff22",
+    "webp_sha256": "7451d65637cff92c59817645d960fc563b2f161501bceaba9e360807d1af4340"
   },
   "media/navigation/chat.png": {
     "file": "media/navigation/chat.webp",
@@ -151,8 +151,8 @@
   },
   "nav-card-preview/app.png": {
     "file": "nav-card-preview/app.webp",
-    "original_sha256": "80e0aa629c99d922d023e49887f8f72c6c78749d53fb2acc3a3c387a8a8e0526",
-    "webp_sha256": "eb71d2ee1d716420395e5fcd402d620395ed6d44b1d5de5a7568857f3cab0ee7"
+    "original_sha256": "c2cb354a658c311897b4889bc387b5adc0f4e4fb653f2bba37eed8a7c057ff22",
+    "webp_sha256": "7451d65637cff92c59817645d960fc563b2f161501bceaba9e360807d1af4340"
   },
   "nav-card-preview/chat.png": {
     "file": "nav-card-preview/chat.webp",

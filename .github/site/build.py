@@ -24,7 +24,7 @@ pages = {
     'README.md': ('donation.html', 'EH 捐赠教程'),
     'Eh捐赠用户特别福利/README.md': ('donor-benefits.html', 'E 站捐赠用户特别福利'),
     'BN购买美股教程/README.md': ('us-stocks.html', '币安购买美股教程'),
-    'App下载/README.md': ('app-downloads.html', 'Ehv 和币安 App 下载'),
+    'App下载/README.md': ('app-downloads.html', 'EhViewer 和币安 App 下载'),
     'Eh代捐赠/README.md': ('proxy-donation.html', '代捐赠'),
     '币安活动教程.md': ('binance-promotion.html', '币安活动教程'),
     'App下载/安卓手机下载币安App教程.md': ('binance-android.html', '安卓手机下载币安 App'),
