@@ -4,8 +4,18 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="../media/navigation/guide.png?v=bb90b1e4" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png?v=bb90b1e4" width="25%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="../media/navigation/perks.png?v=bb90b1e4" width="25%" alt="捐赠用户福利"></a><br>
-<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.png?v=bb90b1e4" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.png?v=bb90b1e4" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.png?v=bb90b1e4" width="25%" alt="代捐赠"></a>
+<table>
+<tr>
+<td align="center"><a href="https://github.com/kk9448/ehDonate/tree/main"><strong>🎬 E站捐赠教程</strong><br><sub>手机与电脑图文指引</sub></a></td>
+<td align="center"><a href="https://t.me/carbon_research"><strong>💬 Telegram 交流群</strong><br><sub>加入群聊，交流答疑</sub></a></td>
+<td align="center"><a href="../Eh捐赠用户特别福利/README.md"><strong>⭐ 捐赠用户福利</strong><br><sub>查看专属权益</sub></a></td>
+</tr>
+<tr>
+<td align="center"><a href="../BN购买美股教程/README.md"><strong>📈 币安购买美股</strong><br><sub>以英伟达为例</sub></a></td>
+<td align="center"><a href="../App下载/README.md"><strong>📱 Ehv 最新版下载</strong><br><sub>查看版本与安装说明</sub></a></td>
+<td align="center"><a href="../Eh代捐赠/README.md"><strong>🤝 代捐赠</strong><br><sub>了解代捐赠流程</sub></a></td>
+</tr>
+</table>
 
 
 铜星200RMB(自己捐赠成本约为150RMB)  

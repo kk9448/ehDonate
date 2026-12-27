@@ -169,6 +169,23 @@ updateThemeButton();'''
 
 for current, (filename, label) in pages.items():
     body = BeautifulSoup(markdown((source / current).read_text(encoding="utf-8")), 'html.parser')
+    # GitHub uses text navigation so links survive image delivery failures.
+    # On the website, use the existing locally hosted artwork.
+    nav_heading = body.find('h3', string='相关页面链接')
+    if nav_heading and (grid := nav_heading.find_next_sibling('table')):
+        links = grid.find_all('a')
+        cards = ('guide', 'chat', 'perks', 'stocks', 'app', 'help')
+        if len(links) == len(cards) and all(a.strong for a in links):
+            block = body.new_tag('p')
+            for i, (link, card) in enumerate(zip(links, cards)):
+                if i:
+                    block.append(body.new_tag('br') if i == 3 else ' ')
+                path = posixpath.relpath(f'media/navigation/{card}.png', posixpath.dirname(current) or '.')
+                title = link.strong.get_text(strip=True).split(' ', 1)[-1]
+                link.clear()
+                link.append(body.new_tag('img', src=path, alt=title, width='30%' if current == 'README.md' else '25%'))
+                block.append(link)
+            grid.replace_with(block)
     first = body.find('h1')
     if first is None or not first.get_text(strip=True) or current == 'App下载/README.md':
         heading = body.new_tag('h1')
