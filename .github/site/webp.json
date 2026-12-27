@@ -86,8 +86,8 @@
   },
   "media/navigation/perks.png": {
     "file": "media/navigation/perks.webp",
-    "original_sha256": "e2c7659d02d1bb91b1e776d63f35396220cd71fbdb013fcdbf03e2dbcc140fc4",
-    "webp_sha256": "789ee58c10a78678a58544cd319ed8da522ce59ed6e14b630a56cd0b598aa27c"
+    "original_sha256": "5578173c05aba2d107af8c12ea2b04882a51fcbfca3482da553689227cd1b50b",
+    "webp_sha256": "5137ca678a135fa9022ced17891bf6c521e5d2b25f3377c7224e6b56f18932b9"
   },
   "media/navigation/register-binance-aligned.png": {
     "file": "media/navigation/register-binance-aligned.webp",
@@ -171,8 +171,8 @@
   },
   "nav-card-preview/perks.png": {
     "file": "nav-card-preview/perks.webp",
-    "original_sha256": "e2c7659d02d1bb91b1e776d63f35396220cd71fbdb013fcdbf03e2dbcc140fc4",
-    "webp_sha256": "789ee58c10a78678a58544cd319ed8da522ce59ed6e14b630a56cd0b598aa27c"
+    "original_sha256": "5578173c05aba2d107af8c12ea2b04882a51fcbfca3482da553689227cd1b50b",
+    "webp_sha256": "5137ca678a135fa9022ced17891bf6c521e5d2b25f3377c7224e6b56f18932b9"
   },
   "nav-card-preview/stocks.png": {
     "file": "nav-card-preview/stocks.webp",
@@ -181,7 +181,7 @@
   },
   "nav-card-preview/perks-avatar.png": {
     "file": "nav-card-preview/perks-avatar.webp",
-    "original_sha256": "cb162592f87d18d5ca03bf758e0a18714226b603c381b62e541625adecab8d65",
-    "webp_sha256": "fe4e08fcf531fe023bba9113b6c506d6e3ef6f9f096f1efbd1cee4c1ce7aa692"
+    "original_sha256": "ebea49aa26e781479518c5e7783f3bf717d3f0b8ca643c29deece3c61f3569a3",
+    "webp_sha256": "8a231d5fa009573a6f55ce686fbc1d4101125679d09319b1f8db5767d2565204"
   }
 }
