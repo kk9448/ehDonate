@@ -252,9 +252,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 ![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
-
-
-到账后，在页面下方输入 20 USD，再点击“Apply Donation”即可完成捐赠。页面下方会显示你的捐赠级别，之后你就可以在表站搜索到里站的内容。
+转账后，请继续阅读[第七章：确认捐赠](#finish)。
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
@@ -321,6 +319,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 ![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
 
+转账后，请继续阅读[第七章：确认捐赠](#finish)。
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
@@ -353,7 +352,6 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 <details>
 <summary><strong>⏳ 处于 Pending 状态时，多久能到账？</strong></summary>
 
-## 处于 Pending 状态时，多久能到账？
 Pending 表示交易仍在等待确认。到账时间取决于交易平台的处理进度和区块链网络的确认速度。
 
 到账后请及时完成捐赠，以免 BCH 价格波动导致余额不足。
@@ -364,7 +362,6 @@ Pending 表示交易仍在等待确认。到账时间取决于交易平台的处
 <details>
 <summary><strong>💰 为什么推荐使用 BCH 捐赠？</strong></summary>
 
-## 为什么推荐使用 BCH 捐赠？
 E站目前只接受两种虚拟货币捐赠，不支持支付宝、微信或银行卡付款。
 
 1. 比特币（BTC）
@@ -380,7 +377,6 @@ E站目前只接受两种虚拟货币捐赠，不支持支付宝、微信或银�
 <details>
 <summary><strong>⭐ 如何用 15 美元完成 20 美元的捐赠？</strong></summary>
 
-## 如何用 15 美元完成 20 美元的捐赠？
 *   E站对所有捐赠都提供 10% 的额外奖励（Bonus）。例如：
 
     ```
