@@ -4,8 +4,8 @@
 @media(max-width:530px){body{font-size:14px;margin:15px auto}h1{font-size:20px}.hero{padding:20px 14px;gap:12px}.hero strong{font-size:17px}.sheet{width:58px;font-size:29px}.sheet span{font-size:12px}section{padding:12px}.days{gap:3px}.days b{font-size:18px}.days small,.legend button,.week small,.badge,small,time{font-size:12px}.week{font-size:15px}.event time{min-width:78px;white-space:normal}.event{gap:7px}.event b{font-size:14px}.flex{gap:6px}.badge{padding:4px}.week button{padding:0}.hero em{font-size:20px}}
 </style>
 <style>
-html.embedded{background:#121a27;color-scheme:dark}
-html.embedded[data-theme=light]{background:#fff;color-scheme:light}
+html.embedded{background:transparent;color-scheme:dark}
+html.embedded[data-theme=light]{color-scheme:light}
 html.embedded body>header{color:#e5edf6}
 html.embedded[data-theme=light] body>header{color:#203758}
 html.embedded body>header button{color:#96baf2}
@@ -22,14 +22,47 @@ html.embedded body{background:transparent;width:100%;margin:0;display:flow-root}
 .embedded footer{display:none}.embedded main{margin:12px 0 0}.embedded h1{font-size:20px}.embedded header svg{width:34px;height:34px;padding:6px}
 .embedded body>header{color:#93a9df}.embedded body>header button{color:inherit}
 @media(min-width:850px){.embedded main{display:grid;grid-template-columns:40% 1fr}.embedded main>section:only-child{grid-column:1/-1}.embedded .days{margin:10px 0}.embedded .hero{padding:24px;gap:16px}.embedded .hero strong{font-size:20px}.embedded .event{padding:8px 0}.embedded .legend{margin:6px 0}.embedded section{padding:16px 20px}.embedded .wide{margin-top:8px}}
-</style><script>if(location.search==='?home=1')document.documentElement.classList.add('embedded')</script>
+html[data-theme=light] body{color:#1e293b}
+html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
+[data-theme=light] main,[data-theme=light] dialog{background:white;border-color:#d8e1ef;color:#1e293b}
+[data-theme=light] header svg{background:#f7f9ff;stroke:#3759b8;border-color:#c9d7fe}
+[data-theme=light] :is(button,a,input,summary){color:#3256b4}
+[data-theme=light] input{color-scheme:light}
+[data-theme=light] :is(small,time,footer,.empty,.legend button,.days button){color:#536581}
+[data-theme=light] .hero{color:white}
+[data-theme=light] .hero small{color:#edf3ff}
+[data-theme=light] .badge{color:#b12448;background:#ffedf1}
+[data-theme=light] .days .has{background:#f1f5fc;color:#203653}
+[data-theme=light] .days .active{background:#eaf0ff;border-color:#4768ce;color:#2549ab}
+[data-theme=light] .legend b,[data-theme=light] .event b{color:#1e293b}
+[data-theme=light] .event{border-color:#e1e7f1}
+[data-theme=light] .wide{background:#edf2ff}
+[data-theme=light] :is(.legend .on,.event:hover b,.days button:hover){color:#2346ab}
+[data-theme=light] .wide:hover{background:#dfe8ff}
+@media(max-width:400px){
+  html.embedded section{padding:12px 9px}
+  html.embedded .hero{padding:14px 10px;gap:10px}
+  html.embedded .hero strong{font-size:16px}
+  html.embedded .sheet{width:48px;font-size:24px}
+  .week{gap:4px}.week small{margin:0}
+  .week button{min-width:18px}.badge{white-space:nowrap}
+  section>header{flex-wrap:wrap;gap:4px}
+}
+</style><script>
+const calendarRoot=document.documentElement
+if(new URLSearchParams(location.search).get('home')==='1') calendarRoot.classList.add('embedded')
+try {
+  calendarRoot.dataset.theme=(calendarRoot.classList.contains('embedded') && parent.document.documentElement.dataset.theme)
+    || (localStorage.getItem('ehDonate.theme')==='light'?'light':'dark')
+} catch { calendarRoot.dataset.theme='dark' }
+</script>
 <header><div class="flex"><svg viewBox="0 0 24 24" stroke="#b6c9ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></svg><h1>市场关注日历</h1></div><button onclick="if(document.documentElement.classList.contains('embedded'))window.top.location.href='/calendar.html';else openDates()">打开日历 →</button></header>
 <main id="app"><section>正在读取市场日程…</section></main>
 <footer><header><a href="/flash.html">← 美股快讯</a><button onclick="choose(today)">回到今天</button><a href="/">首页 →</a></header><details><summary>数据来源与时间说明</summary>经济数据采用美国经济分析局发布日程，宏观公告采用美联储已发布新闻，均按北京时间显示。美股财报采用 SEC 8-K 业绩公告的美国申报日期。重点标记包括 GDP、个人收入与支出及美联储利率声明。仅统计本站已收录事件。</details></footer>
 <dialog id="modal"><header><b id="caption"></b><button onclick="this.closest('dialog').close()">关闭 ×</button></header><div id="body"></div></dialog>
 <script>
 const $=id=>document.getElementById(id),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),day=86400000,iso=n=>new Date(n).toISOString().slice(0,10),bj=t=>new Date(t*1000+28800000).toISOString(),today=iso(Date.now()+28800000),md=s=>s.slice(5).replace('-','/'),dow=s=>'周'+'日一二三四五六'[new Date(s).getUTCDay()],colors=['#ffac11','#447cf4','#0eb687'],cats=['宏观','经济数据','美股财报'],dot=k=>'<i style="--c:'+colors[k]+'"></i>'
-let data=[],selected=today,filter=-1,whole=false,week=[]
+let data=[],selected=today,filter=-1,whole=true,week=[]
 function translate(h){const m=h.match(/January|February|March|April|May|June|July|August|September|October|November|December/),month=m?(new Date(m[0]+' 1, 2026 UTC').getUTCMonth()+1)+'月':'',q=h.match(/([1-4]).. Quarter/),quarter=q?'第'+q[1]+'季度':''
 if(h.startsWith('Personal Income'))return '美国'+month+'PCE 与核心 PCE 物价指数、个人收入与支出'
 if(h.startsWith('GDP'))return '美国'+quarter+'GDP '+(h.includes('Third')?'第三次估计':h.includes('Second')?'第二次估计':'初值')+(h.includes('Corporate Profits')?'及企业利润':'')
@@ -37,7 +70,7 @@ if(h.startsWith('U.S. International Trade'))return '美国'+month+'商品与服�
 if(h.startsWith('U.S. International Transactions'))return '美国国际收支及国际投资头寸'
 return h}
 function choose(s){if(!s)return;selected=s;filter=-1;whole=false;draw()}
-function shift(n){choose(iso(Date.parse(selected)+day*n))}
+function shift(n){selected=iso(Date.parse(selected)+day*n);filter=-1;whole=true;draw()}
 function draw(){
 const start=Date.parse(selected)-(new Date(selected).getUTCDay()+6)%7*day,days=Array.from({length:7},(_,i)=>iso(start+i*day))
 week=data.filter(x=>days.includes(x.date))
@@ -45,8 +78,8 @@ let one=week.filter(x=>x.date===selected),hero=one.find(x=>x.title.includes('PCE
 $('app').innerHTML=(hero?`<button class="hero" onclick="detail(${hero.id})"><div class="sheet"><span>${Number(hero.date.slice(5,7))} 月</span>${hero.date.slice(-2)}</div><div><small>${one.length?(selected===today?'今日关注':'当日关注')+' · 共 '+one.length+' 项':'下一项日程'}</small><strong>${esc(hero.title)}</strong>◷　${md(hero.date)} ${dow(hero.date)}　${hero.time} <small>${hero.k===2?'美国申报日':'北京时间'}</small></div><em>›</em></button>`:'')+`<section><header><div class="flex week"><button aria-label="上一周" onclick="shift(-7)">‹</button><b>${days.includes(today)?'本周日程':'周日程'}</b><small>${md(days[0])} – ${md(days[6])}</small><button aria-label="下一周" onclick="shift(7)">›</button></div><span class="badge">◆ ${week.filter(x=>x.hot).length} 项重点</span></header>
 <div class="days">${days.map(s=>{let kinds=cats.map((_,k)=>week.some(x=>x.date===s&&x.k===k)?dot(k):'').join('');return `<button class="${kinds?'has':''} ${s===selected?'active':''}" onclick="choose('${s}')"><small>${dow(s)}</small><b>${s.slice(-2)}</b><div class="dots">${kinds}</div></button>`}).join('')}</div>
 <div class="legend">${cats.map((c,k)=>`<button class="${filter===k?'on':''}" onclick="filter=filter===${k}?-1:${k};whole=true;draw()">${dot(k)}${c} <b>${week.filter(x=>x.k===k).length}</b></button>`).join('')}</div>
-${rows.map(x=>`<button class="event" onclick="detail(${x.id})"><time>${md(x.date)} ${x.time||'美东'}</time><b>${esc(x.title)}</b><span>›</span></button>`).join('')||'<div class="empty">本时段暂无收录日程</div>'}
-<button class="wide" onclick="whole=filter>=0||!whole;filter=-1;draw()">${whole&&filter<0?'返回所选日期':'查看本周全部 '+week.length+' 项日程'}　→</button></section>`
+${rows.map(x=>`<button class="event" onclick="detail(${x.id})"><time>${md(x.date)} ${x.time||'美东'}</time><b>${esc(x.title)}</b><span>›</span></button>`).join('')||'<div class="empty">'+(filter>=0?'该周暂无'+cats[filter]+'日程':whole?'该周暂无收录日程':md(selected)+' 暂无收录日程')+'</div>'}
+<button class="wide" onclick="whole=filter>=0||!whole;filter=-1;draw()">${whole&&filter<0?'查看 '+md(selected)+' 日程':'查看'+(days.includes(today)?'本周':'该周')+'全部 '+week.length+' 项日程'}　→</button></section>`
 if(window.frameElement && document.documentElement.classList.contains('embedded'))window.frameElement.style.height=Math.ceil(document.body.getBoundingClientRect().height+4)+'px'
 }
 function show(t,h){$('caption').textContent=t;$('body').innerHTML=h;if(!$('modal').open)$('modal').showModal()}
