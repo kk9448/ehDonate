@@ -36,7 +36,7 @@
 点击下方邀请按钮注册时，系统会自动填写币安邀请码。你也可以手动输入：<br>
 **R1SE0A44**
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="../media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
 
 
 ## 1.1 捐赠需要多少钱？
