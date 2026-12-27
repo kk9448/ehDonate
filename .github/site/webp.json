@@ -66,28 +66,28 @@
   },
   "media/navigation/app.png": {
     "file": "media/navigation/app.webp",
-    "original_sha256": "c2cb354a658c311897b4889bc387b5adc0f4e4fb653f2bba37eed8a7c057ff22",
-    "webp_sha256": "7451d65637cff92c59817645d960fc563b2f161501bceaba9e360807d1af4340"
+    "original_sha256": "836875f42c545af4eb78adc7088371078d402f36efcd2a15674aa7d86e1c1feb",
+    "webp_sha256": "b6e3e75219b195434cc033629efa284292e2f70ecf24ef4d8c4cf9c2760fcb70"
   },
   "media/navigation/chat.png": {
     "file": "media/navigation/chat.webp",
-    "original_sha256": "6d6ba9c8d6508c1beaa68bf4ebef15c5185ae6f13641cb6ff6da45341d5f57cb",
-    "webp_sha256": "af5a278034838ae4da4e49afb7622bc6367fb5f06f6f6fc08dae49dc9d6f77c9"
+    "original_sha256": "aa2a60ef8912bfa4042ac96a91ba2a61f9233b4ce557c8050981bdfbf84615d8",
+    "webp_sha256": "60dd7d7f0941987bdb94d71dbadf7b8632d6c63426c191263c5cf976f1bba8b2"
   },
   "media/navigation/guide.png": {
     "file": "media/navigation/guide.webp",
-    "original_sha256": "44cde8a618fb256fe4049ef10c78bac52b303da72979bfab3d98859a589c190f",
-    "webp_sha256": "6cc728e2fb1d04d9a45fe32cc49a80ffb0849ece2c0106ac8e38c75cd8c07da2"
+    "original_sha256": "d901275583b3237e43cdc46f08753c8a99e5be1ee51a2247af61da02bf03ab57",
+    "webp_sha256": "ef68cb5dcd52665bb60ef1c87a12d9e2fb1af0cb81246c0ca12ae047fddf413e"
   },
   "media/navigation/help.png": {
     "file": "media/navigation/help.webp",
-    "original_sha256": "3406bfc5590fc27b2688e8b61a1ff113bcbe7609e483251bf56a10d56bd9da17",
-    "webp_sha256": "1aa4e45b75900b9e49520115a4842d2d103d8d530897ad78d07a0ab1f06f0e04"
+    "original_sha256": "fe3a21e3cbcc957023014182cc5d9b914c297d4bce0b339f17678da0449ffb79",
+    "webp_sha256": "0a0a0030a66e31697dd38f52461173395dfa6b86fbf44132f825de0cbbb183a4"
   },
   "media/navigation/perks.png": {
     "file": "media/navigation/perks.webp",
-    "original_sha256": "5e246c7c0c5b06af8217dd95f0983bb93bd8b300f7337ab7ea916db5c5a610ec",
-    "webp_sha256": "fd68ecfb8c28c70e30c18370d3a099d470e6f73d111fd8c89272e21eef840130"
+    "original_sha256": "bb97537697f480dbf1cbc204ab70d97a8a4426755601b27ba6da84d8645969f0",
+    "webp_sha256": "9e13f1d147931126b8ef6a6837619a5899925391481d28ba490333da61161a67"
   },
   "media/navigation/register-binance-aligned.png": {
     "file": "media/navigation/register-binance-aligned.webp",
@@ -101,8 +101,8 @@
   },
   "media/navigation/stocks.png": {
     "file": "media/navigation/stocks.webp",
-    "original_sha256": "b2b62616cea619edcaba7ba231b83051fa7f68f165c625f59bd19c7a3087fc8e",
-    "webp_sha256": "b5bc0e04de88f0b444d4549ca64997bbca65e4b234d4846adcda1232b06d5434"
+    "original_sha256": "cf09189e0c58f572bf38d09fbd6bacf756adc6840de8f3c0b7ab2c74c32e6841",
+    "webp_sha256": "e915d92509479430743dbc6d99a5d63d19964e8b35c0f28a0006e51ae7b21795"
   },
   "media/手机交易选项卡C2C.jpeg": {
     "file": "media/手机交易选项卡C2C.jpeg.webp",
@@ -151,33 +151,33 @@
   },
   "nav-card-preview/app.png": {
     "file": "nav-card-preview/app.webp",
-    "original_sha256": "c2cb354a658c311897b4889bc387b5adc0f4e4fb653f2bba37eed8a7c057ff22",
-    "webp_sha256": "7451d65637cff92c59817645d960fc563b2f161501bceaba9e360807d1af4340"
+    "original_sha256": "836875f42c545af4eb78adc7088371078d402f36efcd2a15674aa7d86e1c1feb",
+    "webp_sha256": "b6e3e75219b195434cc033629efa284292e2f70ecf24ef4d8c4cf9c2760fcb70"
   },
   "nav-card-preview/chat.png": {
     "file": "nav-card-preview/chat.webp",
-    "original_sha256": "6d6ba9c8d6508c1beaa68bf4ebef15c5185ae6f13641cb6ff6da45341d5f57cb",
-    "webp_sha256": "af5a278034838ae4da4e49afb7622bc6367fb5f06f6f6fc08dae49dc9d6f77c9"
+    "original_sha256": "aa2a60ef8912bfa4042ac96a91ba2a61f9233b4ce557c8050981bdfbf84615d8",
+    "webp_sha256": "60dd7d7f0941987bdb94d71dbadf7b8632d6c63426c191263c5cf976f1bba8b2"
   },
   "nav-card-preview/guide.png": {
     "file": "nav-card-preview/guide.webp",
-    "original_sha256": "44cde8a618fb256fe4049ef10c78bac52b303da72979bfab3d98859a589c190f",
-    "webp_sha256": "6cc728e2fb1d04d9a45fe32cc49a80ffb0849ece2c0106ac8e38c75cd8c07da2"
+    "original_sha256": "d901275583b3237e43cdc46f08753c8a99e5be1ee51a2247af61da02bf03ab57",
+    "webp_sha256": "ef68cb5dcd52665bb60ef1c87a12d9e2fb1af0cb81246c0ca12ae047fddf413e"
   },
   "nav-card-preview/help.png": {
     "file": "nav-card-preview/help.webp",
-    "original_sha256": "3406bfc5590fc27b2688e8b61a1ff113bcbe7609e483251bf56a10d56bd9da17",
-    "webp_sha256": "1aa4e45b75900b9e49520115a4842d2d103d8d530897ad78d07a0ab1f06f0e04"
+    "original_sha256": "fe3a21e3cbcc957023014182cc5d9b914c297d4bce0b339f17678da0449ffb79",
+    "webp_sha256": "0a0a0030a66e31697dd38f52461173395dfa6b86fbf44132f825de0cbbb183a4"
   },
   "nav-card-preview/perks.png": {
     "file": "nav-card-preview/perks.webp",
-    "original_sha256": "5e246c7c0c5b06af8217dd95f0983bb93bd8b300f7337ab7ea916db5c5a610ec",
-    "webp_sha256": "fd68ecfb8c28c70e30c18370d3a099d470e6f73d111fd8c89272e21eef840130"
+    "original_sha256": "bb97537697f480dbf1cbc204ab70d97a8a4426755601b27ba6da84d8645969f0",
+    "webp_sha256": "9e13f1d147931126b8ef6a6837619a5899925391481d28ba490333da61161a67"
   },
   "nav-card-preview/stocks.png": {
     "file": "nav-card-preview/stocks.webp",
-    "original_sha256": "b2b62616cea619edcaba7ba231b83051fa7f68f165c625f59bd19c7a3087fc8e",
-    "webp_sha256": "b5bc0e04de88f0b444d4549ca64997bbca65e4b234d4846adcda1232b06d5434"
+    "original_sha256": "cf09189e0c58f572bf38d09fbd6bacf756adc6840de8f3c0b7ab2c74c32e6841",
+    "webp_sha256": "e915d92509479430743dbc6d99a5d63d19964e8b35c0f28a0006e51ae7b21795"
   },
   "nav-card-preview/perks-avatar.png": {
     "file": "nav-card-preview/perks-avatar.webp",
