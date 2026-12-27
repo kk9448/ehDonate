@@ -3,15 +3,11 @@
 <a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png" width="25%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="25%" alt="捐赠用户福利"></a><br>
 <a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=63138e7" width="25%" alt="币安购买美股"></a> <a href="README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="25%" alt="代捐赠"></a>
 
-币安App下载
+App下载
 ------------
 
-| 相关内容 | 快速入口 |
-| --- | --- | 
-| 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
-| 币安邀请码 | R1SE0A44 |
-| 美股相关产品 | [币安购买美股教程](../BN购买美股教程/README.md) |
-| 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
+<a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+
 
 
 Ehv下载
