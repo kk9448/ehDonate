@@ -63,5 +63,3 @@
 4) **论坛的个人信息可以增加额外的图片**
 
 
-捐赠教程请见
-[eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
