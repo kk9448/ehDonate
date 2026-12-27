@@ -151,7 +151,7 @@ E站只接受虚拟货币捐赠，
 点击下方按钮注册时，系统会自动填写邀请码。你也可以手动输入：<br>
 **R1SE0A44**  
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
 
 
