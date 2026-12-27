@@ -319,6 +319,12 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 ![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
 
+在捐赠页面下方的输入框中输入 20，蓝框中就会显示捐赠所需的最低 BCH 数量。<br>
+扣除提现手续费后，实际到账数量必须大于或等于蓝框中显示的数量。
+
+![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
+
+
 转账后，请继续阅读[第七章：确认捐赠](#finish)。
 
 <p align="center">
@@ -334,6 +340,10 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 <details open>
 <summary><strong>👉 点击展开/收起</strong></summary>  
 
+
+![Pasted Graphic](media/Pasted%20Graphic.png)
+
+从币安提现后, 我们在这里会看见一个pending, Pending 表示交易仍在等待确认,(2/2)时候表示转账已经到账
 
 ![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
@@ -352,7 +362,7 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 <details>
 <summary><strong>⏳ 处于 Pending 状态时，多久能到账？</strong></summary>
 
-Pending 表示交易仍在等待确认。到账时间取决于交易平台的处理进度和区块链网络的确认速度。
+Pending 表示交易仍在等待确认。到账时间取决于交易平台的处理进度和区块链网络的确认速度, 一般情况下为半小时。
 
 到账后请及时完成捐赠，以免 BCH 价格波动导致余额不足。
 
