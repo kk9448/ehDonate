@@ -28,24 +28,26 @@
 
 <a id="cost"></a>  
 
-## 1.捐赠前需要准备什么？
+## 1. 捐赠前需要准备什么？
 
 捐赠前需要准备 E站账户和币安账户。  
 已有账户可跳过对应的注册步骤。  
-可通过下方邀请按钮自动填写币安邀请码，也可手动输入  
+点击下方邀请按钮注册时，系统会自动填写币安邀请码。你也可以手动输入：<br>
 **R1SE0A44**
 
 <a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a>
 
 
 
-## 1.1捐赠需要多少钱?  
+## 1.1 捐赠需要多少钱？
 
-| 方式 | 成本 |说明|
+| 捐赠方式 | 预计成本 | 说明 |
 | --- | --- | --- |
-| 自己捐赠 | 150 RMB | 实际成本 |
-| 自己捐赠 (完成新用户活动) | 80 RMB | [币安活动教程](https://github.com/kk9448/ehDonate/tree/main/BN新手任务教程) (活动奖励70 RMB)|
-| 代捐赠 | 200 RMB |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) (楼主代操作)  |  
+| 自己捐赠 | 约 150 元 | 费用随汇率和提现手续费浮动 |
+| 自己捐赠（完成新用户活动） | 约 80 元 | [币安活动教程](https://github.com/kk9448/ehDonate/tree/main/BN新手任务教程)（按获得约 70 元奖励估算） |
+| 代捐赠 | 200 元 | [代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠)（楼主代操作） |
+
+> 自己捐赠的实际成本取决于汇率、提现手续费和实际获得的活动奖励。
 
 <!--| 自己捐赠 (参加新用户活动) | 免费获得 | [币安活动教程](币安活动教程.md) |-->
 
@@ -56,36 +58,36 @@
 -->
 
 
-图文教程如果有疏漏之处,可以参考视频教程  
+如果图文教程有疏漏，可以参考视频教程。
 
 [视频教程](https://www.youtube.com/watch?v=pzJsRtCWFlI)  
 
 <a id="different"></a>  
 
-## 2.捐赠与不捐赠区别 
+## 2. 捐赠与不捐赠的区别
 
 <details open>
-<summary><strong>👉 点击展开/收起 </strong></summary>
+<summary><strong>👉 点击展开/收起</strong></summary>
 
 
-1. 里站权限可以免费获得, 但是对注册ip, 邮箱等有着严格的要求, 如果想获得里区权限,需要使用原生欧美ip注册, 等待大约2周,有一定机率可以进入里区, 比较拼人品
-2. 机场的ip一般都不符合条件
-3. 捐赠后, 无论注册ip和邮箱, 表站立刻可以浏览全部内容, 和里站完全一致
+1. 里站访问权限可以免费获得，但对注册时使用的 IP 和邮箱有严格要求。使用欧美原生 IP 注册并等待约 2 周后，有一定概率获得里站访问权限。
+2. 机场提供的 IP 通常不符合条件。
+3. 捐赠后，无论注册时使用的是哪种 IP 和邮箱，都可以立即在表站浏览与里站相同的全部内容。
 
-| 方式 | e站表站 | e站里站 |
+| 方式 | E站表站 | E站里站 |
 | --- | --- | --- |
 | 网址| https://e-hentai.org/  | https://exhentai.org/   |
 | 区别 | 访问内容有限制 | 访问内容无限制 |
 | 新注册账户 | 可以访问 | 不可以访问 |
-| 老账户 | 可以访问 | 不一定, 和注册时ip有关 |
+| 老账户 | 可以访问 | 不一定能访问，取决于注册时使用的 IP |
 | 捐赠账户 | 表站即可访问里站内容 | 里站权限维持不变 |
 
 
 
 | 对比项目 | 捐赠用户 | 普通用户 |
 | --- | --- | --- |
-| 内容访问权限| 在表站即可立即浏览eh全部内容  | 需要里站权限  |
-| 网络速度 | 访问速度表站会比里站快 | 即使有里站权限, 速度比表站慢|
+| 内容访问权限 | 可立即在表站浏览 E站的全部内容 | 需要里站访问权限 |
+| 网络速度 | 表站访问速度较快 | 即使有里站访问权限，访问里站也比访问表站慢 |
 | 浏览额度 | 单人独享浏览额度 | 多人共享浏览额度 |
 | 修改显示名 | 可以更改显示名 | 不可以更改显示名 |
 
@@ -99,19 +101,19 @@
 
 
 <a id="address"></a>  
-## 3.获取自己账户的捐赠地址 
+## 3. 获取自己账户的捐赠地址
 
 <details open>
-<summary><strong>👉 点击展开/收起 </strong></summary>  
+<summary><strong>👉 点击展开/收起</strong></summary>
 
 
-登录自己的e站账户  
+登录自己的 E站账户，依次点击以下选项：<br>
 My Home → Donation → Bitcoin Cash
-左边可以看到一串字母
+页面左侧会显示一串字母和数字：
 
 **qp0mq6efflz626m59pfq63en8eu4hq4pdukpffthcq**
 
-这就是我们的bch钱包地址, 复制下来(请关闭自动翻译，会导致复制出错), 我们之后要用  
+这是 BCH 捐赠地址。请先关闭浏览器的自动翻译功能，以免复制出错，然后复制自己账户的地址，留待后续使用。
 
 > 🚨 **注意**
 >
@@ -132,20 +134,20 @@ My Home → Donation → Bitcoin Cash
 
 <a id="binance"></a>  
 
-## 4.注册币安与下载 🔶
+## 4. 注册币安账户并下载 App 🔶
 
 <details open>
 <summary><strong>👉 点击展开/收起</strong></summary>
 
-因为e站只接受虚拟货币的捐赠  
-不接受支付宝, 微信, 银行卡等方式付款  
-所以需要注册币安购买捐赠所需要的BCH代币  
+E站只接受虚拟货币捐赠，
+不支持支付宝、微信或银行卡付款。<br>
+因此，本教程将介绍如何注册币安账户并购买捐赠所需的 BCH。
 
 币安（Binance）是一家全球性的数字资产交易平台。
-除了数字货币交易外,  
+除了交易数字货币，
 大陆地区的用户还可以交易与**美股、纳斯达克指数、标普 500 指数**相关的金融产品。
 
-通过下方按钮注册，系统将自动填写邀请码，也可手动输入  
+点击下方按钮注册时，系统会自动填写邀请码。你也可以手动输入：<br>
 **R1SE0A44**  
 
 <a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
@@ -169,92 +171,90 @@ My Home → Donation → Bitcoin Cash
 
 <a id="mobile"></a>  
 
-## 5.手机版教程 📱
+## 5. 手机版教程 📱
 
 
 <details open>
 <summary><strong>👉 点击展开/收起手机版图文教程</strong></summary>
 
 ### 第一步：切换至专业版
-注册账户后,左上角进入账户管理, 下方切换为专业版
+注册账户后，点击左上角的账户图标进入账户管理页面，在页面下方切换至专业版。
 
 <img src="https://sinner.ehentai.info/repo-media/media/1552690628.png" width="400px">
 
 ### 第二步：购买 USDT
-交易选项卡中, 选择c2c
+在“交易”选项卡中选择“C2C”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E6%89%8B%E6%9C%BA%E4%BA%A4%E6%98%93%E9%80%89%E9%A1%B9%E5%8D%A1C2C.jpeg" width="400px">
 
-就可以使用银行卡,微信,支付宝,购买usdt了  
-选择快捷区, 输入150
+你可以使用银行卡、微信或支付宝购买 USDT。
+选择“快捷区”，输入 150。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E8%B4%AD%E4%B9%B0usdt.jpeg" width="400px">
 
-所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, **1 USDT就相当于1美元**)进行交易的
-注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了
+USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但实际价格可能会有波动。<br>
+本教程将使用 USDT 购买 BCH。
+注册账户并完成身份认证后，即可使用银行卡、支付宝或微信购买 USDT。
 
-输入要购买的金额150, 选择CNY, 点击购买, 之后跟着平台提示进行操作即可, 平台作为担保, 将购买的金额转到卖方指定的账户即可
+输入购买金额 150，选择 CNY，点击“购买”。平台提供交易担保，请按平台提示将款项转至卖方指定的账户。
 
 ### 第三步：购买 BCH
-首页中选择最上方的搜索框, 输入bch
+点击首页顶部的搜索框，输入 BCH。
 
 <img src="https://sinner.ehentai.info/repo-media/media/3153137878.jpeg" width="400px">
 
-选择bch/usdt交易对
+选择 BCH/USDT 交易对。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch_usdt%E4%BA%A4%E6%98%93%E5%AF%B9.jpeg" width="400px">
 
-点击买入
+点击“买入”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BB%E4%B9%B0%E5%85%A5.jpeg" width="400px">
 
-选择市单价, 输入20,点击买入bch
+选择“市价单”，输入 20，点击“买入 BCH”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520.jpeg" width="400px">
 
-如果想把bch换成usdt, 则
+如需将 BCH 换成 USDT，请按下图操作。
 
 <img src="https://sinner.ehentai.info/repo-media/media/2740250428.png" width="400px">
 
 ### 第四步：提现 BCH
-因为捐赠需要的是bch, 如果需要捐赠  
-我们需要把usdt换成bch(买入bch)  
-如果想提现成RMB,   
-则需要把多余的bch换成usdt(卖出bch)
+买入 BCH 后，将其提现至你自己的 E站捐赠地址。
 
-之后在底部选择资金, 在上方选择现货选项卡, 点击bch
+点击底部的“资金”，再选择顶部的“现货”选项卡，点击 BCH。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BBbch.jpeg" width="400px">
 
 
-选择提现
+选择“提现”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E6%8F%90%E7%8E%B0.jpeg" width="400px">
 
-选择通过区块链转账
+选择“通过区块链转账”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E9%80%9A%E8%BF%87%E5%8C%BA%E5%9D%97%E9%93%BE%E8%BD%AC%E8%B4%A6.jpeg" width="400px">
 
-然后进入e站, My Home → Donation → Bitcoin Cash  
-红色方块中的一串数字, 就是自己eh账户的bch地址,复制下来, 之后要填写到币安的提现地址之中.
+进入 E站，依次点击 My Home → Donation → Bitcoin Cash。<br>
+红框中的一串字母和数字就是你账户的 BCH 捐赠地址。请复制该地址，稍后将其填入币安的提现地址栏。
 
 ![media/eh\_home.jpeg](https://sinner.ehentai.info/repo-media/media/eh_home.jpeg)
 
-提现地址填写我们上一步中获取的, 自己eh账户的bch地址, 复制粘贴到币安的提现地址  
-主网络选择bch,输入需要提现的数量,点击提现
+将上一步复制的 BCH 捐赠地址粘贴到币安的提现地址栏。<br>
+主网络选择 BCH，输入提现数量，点击“提现”。
 
 <img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch%E7%BD%91%E7%BB%9C.jpeg" width="400px">
 
 
 
-在捐赠页面下方的框里输入20, 蓝色方块里显示的就是你最少需要的bch数量  
-在提现时, 扣去手续费后, 提现的数量必须大于等于蓝色方块里的数量
+在捐赠页面下方的输入框中输入 20，蓝框中就会显示捐赠所需的最低 BCH 数量。<br>
+扣除提现手续费后，实际到账数量必须大于或等于蓝框中显示的数量。
 
 ![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
 
 
-到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
+到账后，在页面下方输入 20 USD，再点击“Apply Donation”即可完成捐赠。页面下方会显示你的捐赠级别，之后你就可以在表站搜索到里站的内容。
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
@@ -265,58 +265,59 @@ My Home → Donation → Bitcoin Cash
 
 <a id="desktop"></a>  
 
-## 6.网页版教程 💻
+## 6. 网页版教程 💻
 
 <details>
 <summary><strong>👉 点击展开/收起电脑版图文教程</strong></summary>
 
-切换语言为简体中文
+将语言切换为简体中文。
 
 ![切换语言.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%87%E6%8D%A2%E8%AF%AD%E8%A8%80.jpeg)
 
-左上角,选择一键买币
+在左上角选择“一键买币”。
 
 <figure><img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E4%B8%80%E9%94%AE%E4%B9%B0%E5%B8%81.jpeg" alt=""><figcaption></figcaption></figure>
 
-所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, **1 USDT就相当于1美元**)进行交易的
-注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了
+USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但实际价格可能会有波动。<br>
+本教程将使用 USDT 购买 BCH。
+注册账户并完成身份认证后，即可使用银行卡、支付宝或微信购买 USDT。
 
-输入要购买的金额150, 选择CNY, 点击购买, 之后跟着平台提示进行操作即可
+输入购买金额 150，选择 CNY，点击“购买”，然后按平台提示操作。
 
 <figure><img src="https://sinner.ehentai.info/repo-media/media/%E5%BF%AB%E6%8D%B7%E5%8C%BA%E8%B4%AD%E4%B9%B0usdt.jpeg" alt=""><figcaption></figcaption></figure>
 
-购买完成后, usdt会出现在我们的资金账户中
+购买完成后，USDT 会转入你的资金账户。
 
 ![进入资金账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BF%9B%E5%85%A5%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7.jpeg)
 
-进入资金账户后, 点击划转
+进入资金账户，点击“划转”。
 
 ![从资金账户划转到现货账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E4%BB%8E%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7%E5%88%92%E8%BD%AC%E5%88%B0%E7%8E%B0%E8%B4%A7%E8%B4%A6%E6%88%B7.jpeg)
 
-选择从资金账户划转到现货账户, 选择USDT, 输入数量,点击确认
+选择从资金账户划转至现货账户，币种选择 USDT，输入数量后点击“确认”。
 
 ![划转usdt.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%92%E8%BD%ACusdt.jpeg)
 
-选择交易,现货交易
+依次选择“交易”→“现货交易”。
 
 ![现货交易.jpeg](https://sinner.ehentai.info/repo-media/media/%E7%8E%B0%E8%B4%A7%E4%BA%A4%E6%98%93.jpeg)
 
-首页中选择最上方的搜索框, 输入bch, 选择bch/usdt交易对
+点击首页顶部的搜索框，输入 BCH，选择 BCH/USDT 交易对。
 
 ![输入bch电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A5bch%E7%94%B5%E8%84%91%E7%89%88.jpeg)
 
-选择市价, 输入20, 点击买入bch
+选择“市价单”，输入 20，点击“买入 BCH”。
 
 
 ![输入20点击确定电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520%E7%82%B9%E5%87%BB%E7%A1%AE%E5%AE%9A%E7%94%B5%E8%84%91%E7%89%88.jpeg)
 
 
-回到现货账户, 点击提现
+返回现货账户，点击“提现”。
 
 ![提现bch1.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch1.jpeg)
 
-选择bch, 把开头获得的地址粘贴进去, 转账网络选择bch, 点击全部  
-需要注意的是,我们要保证减去手续费后, 大于下图中篮框里的值
+选择 BCH，粘贴之前复制的捐赠地址，将转账网络设为 BCH，然后点击“全部”。<br>
+请确保扣除手续费后的实际到账数量大于下图蓝框中的数值。
 
 ![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
 
@@ -337,7 +338,7 @@ My Home → Donation → Bitcoin Cash
 
 ![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
-到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
+到账后，在页面下方输入 20 USD，再点击“Apply Donation”即可完成捐赠。页面下方会显示你的捐赠级别，之后你就可以在表站搜索到里站的内容。
 
 
 <p align="center">
@@ -347,67 +348,67 @@ My Home → Donation → Bitcoin Cash
 
 <a id="faq"></a>
 
-## 8.常见问题❓
+## 8. 常见问题❓
 
 <details>
-<summary><strong>⏳ Pending 多长时间到账？</strong></summary>
+<summary><strong>⏳ 处于 Pending 状态时，多久能到账？</strong></summary>
 
-## Pending 多长时间到账？
-Pending 时间一般为 30 分钟至 1 小时，到账后请及时捐赠，以防 BCH 价格出现波动。
+## 处于 Pending 状态时，多久能到账？
+Pending 状态一般会持续 30 分钟至 1 小时。到账后请及时完成捐赠，以免 BCH 价格波动影响捐赠。
 
 </details>
 
 
 <details>
-<summary><strong>💰 为什么推荐使用BCH捐赠 </strong></summary>
+<summary><strong>💰 为什么推荐使用 BCH 捐赠？</strong></summary>
 
-## 为什么推荐使用BCH捐赠
-e站目前只接受2钟虚拟货币的捐赠, 不接受支付宝, 微信, 银行卡等方式
+## 为什么推荐使用 BCH 捐赠？
+E站目前只接受两种虚拟货币捐赠，不支持支付宝、微信或银行卡付款。
 
-1. 比特币(BTC)
-2. 比特现金(BCH)
+1. 比特币（BTC）
+2. 比特币现金（BCH）
 
-**推荐使用比特现金(BCH)** 支付, 因为比特现金的矿工费远低于比特币  
-tips: 矿工费: 因为所有的虚拟货币要记录在链上, 所以每笔链上交易都要付给矿工矿工费
+**推荐使用比特币现金（BCH）捐赠**，因为 BCH 的矿工费远低于 BTC 的矿工费。<br>
+提示：矿工费是用户为将交易记录到区块链上而支付给矿工的费用。
 
-举例:  
-以币安交易所为例
+以币安交易所为例，
+下面比较两种货币的提现手续费。
 
-**比特现金(BCH)**  
-提现手续费为0.001BCH, 以700美元/BCH计价, 手续费为0.7美金，比特币(BTC) 提现手续费为0.0005BTC, 以40000美元/BTC计价, 提现手续费为20美金
+**比特币现金（BCH）**
+BCH 的提现手续费为 0.001 BCH。按每枚 700 美元计算，手续费为 0.7 美元。比特币（BTC）的提现手续费为 0.0005 BTC。按每枚 40000 美元计算，手续费为 20 美元。
 
 </details>
 
 
 <details>
-<summary><strong>⭐ 如何使用15美元完成20美元捐赠</strong></summary>
+<summary><strong>⭐ 如何用 15 美元完成 20 美元的捐赠？</strong></summary>
 
-## 如何使用15美元完成20美元捐赠
-*   首先, e站对于所有对捐赠, 都有10%的额外奖励(bonus), 举例来说
+## 如何用 15 美元完成 20 美元的捐赠？
+*   E站对所有捐赠都提供 10% 的额外奖励（Bonus）。例如：
 
     ```
-     如果现价BCH的价格为1000美元/BCH, 那么e站将会按照1100美元/BCH计算
+     如果 BCH 的现价为每枚 1000 美元，E站就会按每枚 1100 美元计算。
     ```
 
-如果要捐赠20美元
+如果要捐赠 20 美元，计算过程如下：
 
 1.1x = 20  
 x = 18.2
 
-也就是说, 只需要捐赠18.2美元, 就想当与捐赠20美元 
+也就是说，捐赠 18.2 美元就相当于捐赠 20 美元。
 
 ### 利用虚拟币的涨跌
 
-*   e站对与虚拟货币的计价方式, 并不是实时的价格, 而是以过去一段时间的平均值进行计算的, 而虚拟货币交易所, 是以实时的价格来计算的, 虚拟货币有一个特点, 就是经常涨跌, 我们就是要利用虚拟货币的涨跌, 来降低我们的成本
+*   E站采用过去一段时间的平均价格计算虚拟货币的价值，而交易所采用实时价格。虚拟货币价格波动频繁，可以利用两者之间的价差降低捐赠成本。
 
-    举例说明
+    举例说明：
 
-    假如目前BCH的价格为1000美元, 则e站会按1100美元/BCH来计算, 如果某天BCH出现20%的跌幅(几乎每个月都会有), 在交易所的买入价则为800美元, 但是由于这20%的跌幅是在很短的时间内完成的, e站是以过去一段时间的平均值来计算, 所以在e站的价格依然是1100美元
+    假设 BCH 的现价为每枚 1000 美元，E站会按每枚 1100 美元计算。如果 BCH 在短时间内下跌 20%（这种跌幅几乎每个月都会出现），交易所的买入价就会降至每枚 800 美元。由于 E站采用过去一段时间的平均价格，仍按每枚 1100 美元计算。
 
     x \* 11 / 8 = 20  
-    x = 14.55美元
+    x = 14.55 美元
 
-    在快速下跌20%的情况下, 成本约为15美元
+    在 BCH 价格快速下跌 20% 的情况下，捐赠成本约为 15 美元。
 
 </details>
 
