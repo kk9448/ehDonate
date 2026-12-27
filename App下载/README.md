@@ -6,7 +6,7 @@
 App下载
 ------------
 
-<a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+<a href="https://www.binance.com/zh-CN/download"><img src="../media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
 
 
