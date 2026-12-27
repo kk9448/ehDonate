@@ -41,3 +41,31 @@ jobs:
           git -C "$RUNNER_TEMP/publish" add -A site
           git -C "$RUNNER_TEMP/publish" commit -m "Publish website from ${GITHUB_SHA}" || git -C "$RUNNER_TEMP/publish" diff --cached --quiet
           git -C "$RUNNER_TEMP/publish" push origin website-build
+      - name: Notify Vultr and verify active revision
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 6
+        env:
+          NOTIFY_KEY: ${{ secrets.EHDONATE_NOTIFY_KEY }}
+          NOTIFY_HOST: ${{ secrets.EHDONATE_NOTIFY_HOST }}
+          HOST_KEY: ${{ secrets.EHDONATE_NOTIFY_HOST_KEY }}
+        run: |
+          set -euo pipefail
+          umask 077
+          work=$(mktemp -d)
+          trap 'rm -f "$work/key" "$work/known_hosts"; rmdir "$work"' EXIT
+          printf '%s\n' "$NOTIFY_KEY" > "$work/key"
+          printf '%s\n' "$HOST_KEY" > "$work/known_hosts"
+          unset NOTIFY_KEY HOST_KEY
+          for attempt in 1 2 3; do
+            if result=$(ssh -T -o BatchMode=yes -o ConnectTimeout=12 -o IdentitiesOnly=yes \
+                -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$work/known_hosts" \
+                -i "$work/key" "ehnotify@$NOTIFY_HOST" notify); then
+              echo "$result"
+              if grep -Fxq -e "Active $GITHUB_SHA" -e "Deployed $GITHUB_SHA" <<< "$result"; then
+                exit 0
+              fi
+            fi
+            sleep $((attempt * 5))
+          done
+          echo "::error::Vultr did not confirm the expected revision. Scheduled sync remains enabled."
+          exit 1

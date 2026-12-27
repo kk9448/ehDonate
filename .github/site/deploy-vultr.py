@@ -1,5 +1,6 @@
 """Install the public website-build branch on Vultr. Run periodically as root."""
 import fcntl
+import sys
 import hashlib
 import json
 import os
@@ -12,9 +13,9 @@ import tempfile
 
 ROOT = Path("/www/wwwroot/ehdonate-release.GazjdflU")
 STATE = Path("/var/lib/ehdonate-sync")
-MANIFEST_URL = "https://raw.githubusercontent.com/kk9448/ehDonate/website-build/site/build.json"
-ARCHIVE_URL = "https://codeload.github.com/kk9448/ehDonate/tar.gz/refs/heads/website-build"
-SITE_URL = "https://test.ehentai.info/"
+MANIFEST_URL = "https://raw.githubusercontent.com/kk9448/ehDonate/{commit}/site/build.json"
+ARCHIVE_URL = "https://codeload.github.com/kk9448/ehDonate/tar.gz/{commit}"
+SITE_URL = "https://sinner.ehentai.info/"
 REVISION = re.compile(r"^[a-f0-9]{40}$")
 DIGEST = re.compile(r"^[a-f0-9]{64}$")
 
@@ -96,32 +97,47 @@ def remove_previous_generated_files(stage):
         old_manifest.unlink()
 
 
+def published_commit():
+    # Resolve the branch independently. The notification cannot supply a URL or choose a revision.
+    data = subprocess.check_output([
+        "git", "ls-remote", "--exit-code", "https://github.com/kk9448/ehDonate.git",
+        "refs/heads/website-build"], timeout=30)
+    sha, ref = data.decode("ascii").strip().split()
+    if not REVISION.fullmatch(sha) or ref != "refs/heads/website-build":
+        raise ValueError("Invalid published revision")
+    return sha
+
+
 def deploy():
     if not (ROOT / "index.html").is_file() or not (ROOT / "course.html").is_file():
         raise RuntimeError("Expected existing static website not found")
     with tempfile.TemporaryDirectory(prefix="ehdonate-sync-", dir=str(ROOT.parent)) as working:
         work = Path(working)
         manifest_path = work / "build.json"
-        download(MANIFEST_URL, manifest_path)
+        commit = published_commit()
+        download(MANIFEST_URL.format(commit=commit), manifest_path)
         manifest = load_manifest(manifest_path)
         current = ROOT / "build.json"
         if current.exists() and load_manifest(current)["revision"] == manifest["revision"]:
+            print("Active " + manifest["revision"])
             return
         archive = work / "site.tar.gz"
-        download(ARCHIVE_URL, archive)
+        download(ARCHIVE_URL.format(commit=commit), archive)
         stage = work / "stage"
         shutil.copytree(str(ROOT), str(stage), symlinks=True)
         remove_previous_generated_files(stage)
         extract_site(archive, stage, manifest)
         shutil.copyfile(str(manifest_path), str(stage / "build.json"))
 
+        if published_commit() != commit:
+            raise RuntimeError("Build superseded during download")
         previous = work / "previous"
         os.rename(str(ROOT), str(previous))
         try:
             os.rename(str(stage), str(ROOT))
             response = subprocess.check_output([
                 "curl", "--fail", "--silent", "--show-error", "--max-time", "15",
-                "--noproxy", "*", "--resolve", "test.ehentai.info:443:127.0.0.1", SITE_URL])
+                "--noproxy", "*", "--resolve", "sinner.ehentai.info:443:127.0.0.1", SITE_URL])
             if hashlib.sha256(response).hexdigest() != manifest["files"]["index.html"]:
                 raise RuntimeError("Deployed homepage verification failed")
         except BaseException:
@@ -140,8 +156,11 @@ def deploy():
 if __name__ == "__main__":
     STATE.mkdir(mode=0o700, parents=True, exist_ok=True)
     with (STATE / "deploy.lock").open("a") as lock:
+        flags = fcntl.LOCK_EX
+        if sys.argv[1:] != ["--notify"]:
+            flags |= fcntl.LOCK_NB
         try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            fcntl.flock(lock, flags)
         except BlockingIOError:
             raise SystemExit(0)
         deploy()
