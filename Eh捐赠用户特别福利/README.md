@@ -5,24 +5,14 @@
 
 ### 相关页面链接
 
-<table>
-<tr>
-<td align="center"><a href="https://github.com/kk9448/ehDonate/tree/main"><strong>🎬 E站捐赠教程</strong><br><sub>手机与电脑图文指引</sub></a></td>
-<td align="center"><a href="https://t.me/carbon_research"><strong>💬 Telegram 交流群</strong><br><sub>加入群聊，交流答疑</sub></a></td>
-<td align="center"><a href="../Eh捐赠用户特别福利/README.md"><strong>⭐ 捐赠用户福利</strong><br><sub>查看专属权益</sub></a></td>
-</tr>
-<tr>
-<td align="center"><a href="../BN购买美股教程/README.md"><strong>📈 币安购买美股</strong><br><sub>以英伟达为例</sub></a></td>
-<td align="center"><a href="../App下载/README.md"><strong>📱 Ehv 最新版下载</strong><br><sub>查看版本与安装说明</sub></a></td>
-<td align="center"><a href="../Eh代捐赠/README.md"><strong>🤝 代捐赠</strong><br><sub>了解代捐赠流程</sub></a></td>
-</tr>
-</table>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="25%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png" width="25%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="25%" alt="代捐赠"></a>
 
 
 相对于非捐赠用户, 捐赠用户有一些额外福利
 各个等级区别如下
 
-![Donate_Bonus](../media/Donate_Bonus.png)
+![Donate_Bonus](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)
 
 
 主要有4种级别铜星,银星, 金星, 和猫娘

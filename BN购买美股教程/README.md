@@ -25,7 +25,7 @@
 **R1SE0A44**  
 也欢迎加入群组讨论
 
-[<img src="invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44)<br>[<img src="invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
+[<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/invite/register.png" alt="注册币安" width="206">](https://www.bsmkweb.net/join?ref=R1SE0A44)<br>[<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
 
 
 
@@ -35,13 +35,13 @@
 
 打开币安 App，点击底部的「交易」，再选择顶部的「股票」。
 
-<img src="media/IMG_2352.PNG" alt="币安交易页面的股票入口" width="340">
+<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2352.PNG" alt="币安交易页面的股票入口" width="340">
 
 ### 02　搜索 NVDA
 
 输入股票代码 NVDA，核对名称为 NVIDIA，确认当前在股票栏目。
 
-<img src="media/IMG_2351.PNG" alt="搜索英伟达股票代码 NVDA" width="340">
+<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2351.PNG" alt="搜索英伟达股票代码 NVDA" width="340">
 
 
 ## 常见问题

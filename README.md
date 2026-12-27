@@ -9,9 +9,8 @@
 
 ### 相关页面链接
 
-| 🎬 [E站捐赠教程](https://github.com/kk9448/ehDonate/tree/main) | 💬 [Telegram 交流群](https://t.me/carbon_research) | ⭐ [捐赠用户福利](../Eh捐赠用户特别福利/README.md) |
-| :---: | :---: | :---: |
-| 📈 [币安购买美股](../BN购买美股教程/README.md) | 📱 [Ehv 最新版下载](../App下载/README.md) | 🤝 [代捐赠](../Eh代捐赠/README.md) |
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="30%" alt="捐赠用户福利"></a><br>
+<a href="BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png" width="30%" alt="Ehv 最新版下载"></a> <a href="Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="30%" alt="代捐赠"></a>
 
 
 ## 🧭 本教程快速导航
@@ -36,7 +35,7 @@
 可通过下方邀请按钮自动填写币安邀请码，也可手动输入  
 **R1SE0A44**
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-eh-aligned.png" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a>
 
 
 
@@ -114,7 +113,7 @@ My Home → Donation → Bitcoin Cash
 > - ⚠️ 复制前请关闭浏览器自动翻译功能。
 
 
-<div data-full-width="false"><figure><img src="media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="https://sinner.ehentai.info/repo-media/media/eh_home.jpeg" alt=""><figcaption><p>获取自己的bch地址</p></figcaption></figure></div>
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
@@ -164,17 +163,17 @@ My Home → Donation → Bitcoin Cash
 ### 第一步：切换至专业版
 注册账户后,左上角进入账户管理, 下方切换为专业版
 
-<img src="media/1552690628.png" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/1552690628.png" width="400px">
 
 ### 第二步：购买 USDT
 交易选项卡中, 选择c2c
 
-<img src="media/手机交易选项卡C2C.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E6%89%8B%E6%9C%BA%E4%BA%A4%E6%98%93%E9%80%89%E9%A1%B9%E5%8D%A1C2C.jpeg" width="400px">
 
 就可以使用银行卡,微信,支付宝,购买usdt了  
 选择快捷区, 输入150
 
-<img src="media/购买usdt.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E8%B4%AD%E4%B9%B0usdt.jpeg" width="400px">
 
 所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, **1 USDT就相当于1美元**)进行交易的
 注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了
@@ -184,23 +183,23 @@ My Home → Donation → Bitcoin Cash
 ### 第三步：购买 BCH
 首页中选择最上方的搜索框, 输入bch
 
-<img src="media/3153137878.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/3153137878.jpeg" width="400px">
 
 选择bch/usdt交易对
 
-<img src="media/选择bch_usdt交易对.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch_usdt%E4%BA%A4%E6%98%93%E5%AF%B9.jpeg" width="400px">
 
 点击买入
 
-<img src="media/点击买入.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BB%E4%B9%B0%E5%85%A5.jpeg" width="400px">
 
 选择市单价, 输入20,点击买入bch
 
-<img src="media/输入20.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520.jpeg" width="400px">
 
 如果想把bch换成usdt, 则
 
-<img src="media/2740250428.png" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/2740250428.png" width="400px">
 
 ### 第四步：提现 BCH
 因为捐赠需要的是bch, 如果需要捐赠  
@@ -210,33 +209,33 @@ My Home → Donation → Bitcoin Cash
 
 之后在底部选择资金, 在上方选择现货选项卡, 点击bch
 
-<img src="media/点击bch.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E7%82%B9%E5%87%BBbch.jpeg" width="400px">
 
 
 选择提现
 
-<img src="media/选择提现.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E6%8F%90%E7%8E%B0.jpeg" width="400px">
 
 选择通过区块链转账
 
-<img src="media/选择通过区块链转账.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E9%80%9A%E8%BF%87%E5%8C%BA%E5%9D%97%E9%93%BE%E8%BD%AC%E8%B4%A6.jpeg" width="400px">
 
 然后进入e站, My Home → Donation → Bitcoin Cash  
 红色方块中的一串数字, 就是自己eh账户的bch地址,复制下来, 之后要填写到币安的提现地址之中.
 
-![media/eh\_home.jpeg](media/eh_home.jpeg)
+![media/eh\_home.jpeg](https://sinner.ehentai.info/repo-media/media/eh_home.jpeg)
 
 提现地址填写我们上一步中获取的, 自己eh账户的bch地址, 复制粘贴到币安的提现地址  
 主网络选择bch,输入需要提现的数量,点击提现
 
-<img src="media/选择bch网络.jpeg" width="400px">
+<img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9bch%E7%BD%91%E7%BB%9C.jpeg" width="400px">
 
 
 
 在捐赠页面下方的框里输入20, 蓝色方块里显示的就是你最少需要的bch数量  
 在提现时, 扣去手续费后, 提现的数量必须大于等于蓝色方块里的数量
 
-![media/捐赠数量.jpeg](media/捐赠数量.jpeg)
+![media/捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
 
 
@@ -258,53 +257,53 @@ My Home → Donation → Bitcoin Cash
 
 切换语言为简体中文
 
-![切换语言.jpeg](media/切换语言.jpeg)
+![切换语言.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%87%E6%8D%A2%E8%AF%AD%E8%A8%80.jpeg)
 
 左上角,选择一键买币
 
-<figure><img src="media/选择一键买币.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://sinner.ehentai.info/repo-media/media/%E9%80%89%E6%8B%A9%E4%B8%80%E9%94%AE%E4%B9%B0%E5%B8%81.jpeg" alt=""><figcaption></figcaption></figure>
 
 所有的数字货币交易, 都是以美元稳定币USDT(与美元1:1, **1 USDT就相当于1美元**)进行交易的
 注册账户, 完成身份认证后就可以使用银行卡, 支付宝和微信购买USDT了
 
 输入要购买的金额150, 选择CNY, 点击购买, 之后跟着平台提示进行操作即可
 
-<figure><img src="media/快捷区购买usdt.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://sinner.ehentai.info/repo-media/media/%E5%BF%AB%E6%8D%B7%E5%8C%BA%E8%B4%AD%E4%B9%B0usdt.jpeg" alt=""><figcaption></figcaption></figure>
 
 购买完成后, usdt会出现在我们的资金账户中
 
-![进入资金账户.jpeg](media/进入资金账户.jpeg)
+![进入资金账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BF%9B%E5%85%A5%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7.jpeg)
 
 进入资金账户后, 点击划转
 
-![从资金账户划转到现货账户.jpeg](media/从资金账户划转到现货账户.jpeg)
+![从资金账户划转到现货账户.jpeg](https://sinner.ehentai.info/repo-media/media/%E4%BB%8E%E8%B5%84%E9%87%91%E8%B4%A6%E6%88%B7%E5%88%92%E8%BD%AC%E5%88%B0%E7%8E%B0%E8%B4%A7%E8%B4%A6%E6%88%B7.jpeg)
 
 选择从资金账户划转到现货账户, 选择USDT, 输入数量,点击确认
 
-![划转usdt.jpeg](media/划转usdt.jpeg)
+![划转usdt.jpeg](https://sinner.ehentai.info/repo-media/media/%E5%88%92%E8%BD%ACusdt.jpeg)
 
 选择交易,现货交易
 
-![现货交易.jpeg](media/现货交易.jpeg)
+![现货交易.jpeg](https://sinner.ehentai.info/repo-media/media/%E7%8E%B0%E8%B4%A7%E4%BA%A4%E6%98%93.jpeg)
 
 首页中选择最上方的搜索框, 输入bch, 选择bch/usdt交易对
 
-![输入bch电脑版.jpeg](media/输入bch电脑版.jpeg)
+![输入bch电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A5bch%E7%94%B5%E8%84%91%E7%89%88.jpeg)
 
 选择市价, 输入20, 点击买入bch
 
 
-![输入20点击确定电脑版.jpeg](media/输入20点击确定电脑版.jpeg)
+![输入20点击确定电脑版.jpeg](https://sinner.ehentai.info/repo-media/media/%E8%BE%93%E5%85%A520%E7%82%B9%E5%87%BB%E7%A1%AE%E5%AE%9A%E7%94%B5%E8%84%91%E7%89%88.jpeg)
 
 
 回到现货账户, 点击提现
 
-![提现bch1.jpeg](media/提现bch1.jpeg)
+![提现bch1.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch1.jpeg)
 
 选择bch, 把开头获得的地址粘贴进去, 转账网络选择bch, 点击全部  
 需要注意的是,我们要保证减去手续费后, 大于下图中篮框里的值
 
-![提现bch2.jpeg](media/提现bch2.jpeg)
+![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
 
 
 <p align="center">
@@ -321,7 +320,7 @@ My Home → Donation → Bitcoin Cash
 <summary><strong>👉 点击展开/收起</strong></summary>  
 
 
-![捐赠数量.jpeg](media/捐赠数量.jpeg)
+![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
 到账后, 底下输入20USD, 再点击Apply Donation捐赠就完成了, 底下会显示你的捐赠级别, 之后就可以在表站搜索到里站的内容
 
