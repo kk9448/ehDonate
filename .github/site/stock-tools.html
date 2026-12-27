@@ -4,6 +4,7 @@
   const zoom = document.querySelector('#stock-zoom');
   zoom.addEventListener('click', () => zoom.close());
   for (const image of document.querySelectorAll('#readme img[src]')) {
+    if (image.closest('a')) continue;
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'stock-shot';
