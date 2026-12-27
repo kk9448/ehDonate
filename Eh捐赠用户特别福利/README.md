@@ -5,14 +5,14 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="../media/navigation/guide.webp?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.webp?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="../media/navigation/perks.webp?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
-<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.webp?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.webp?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.webp?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
 
 相对于非捐赠用户, 捐赠用户有一些额外福利
 各个等级区别如下
 
-![Donate_Bonus](../media/github/media/Donate_Bonus.png.webp)
+![Donate_Bonus](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)
 
 
 主要有4种级别铜星,银星, 金星, 和猫娘

@@ -2,8 +2,8 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="../media/navigation/guide.webp?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.webp?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="../media/navigation/perks.webp?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
-<a href="../BN购买美股教程/README.md"><img src="../media/navigation/stocks.webp?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="../media/navigation/app.webp?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="../media/navigation/help.webp?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
+<a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
 **不够买一整股，也能买英伟达吗？**
 
@@ -30,7 +30,7 @@
 **R1SE0A44**  
 也欢迎加入群组讨论
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="../media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="../media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="../media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
 
 
 
@@ -40,13 +40,13 @@
 
 打开币安 App，点击底部的「交易」，再选择顶部的「股票」。
 
-<img src="../media/github/BN购买美股教程/media/IMG_2352.PNG.webp" alt="币安交易页面的股票入口" width="340">
+<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2352.PNG" alt="币安交易页面的股票入口" width="340">
 
 ### 2.搜索 NVDA
 
 输入股票代码 NVDA，核对名称为 NVIDIA，确认当前在股票栏目。
 
-<img src="../media/github/BN购买美股教程/media/IMG_2351.PNG.webp" alt="搜索英伟达股票代码 NVDA" width="340">
+<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/media/IMG_2351.PNG" alt="搜索英伟达股票代码 NVDA" width="340">
 
 
 ## 常见问题
