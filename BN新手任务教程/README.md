@@ -1,16 +1,16 @@
-# 币安开户奖励
+# 币安新用户活动
 
 ### 相关页面链接
 
 <a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png" width="30%" alt="Telegram 交流群"></a> <a href="../Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="30%" alt="捐赠用户福利"></a><br>
 <a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png" width="30%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png" width="30%" alt="Ehv 最新版下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="30%" alt="代捐赠"></a>
 
-新开户的用户完成新手任务后, 会有开户奖励
-一般来说,只要完成新手任务,都会有随机8美元左右的奖励
+新注册用户完成新手任务后, 会有开户奖励
+只要完成首次合约交易,会有8美元的现金奖励
 奖励会在完成任务后, 2个工作日内, 发放到账户
 如果未收到奖励, 请tg私聊 @carbon_x 领取
 
-### 新手任务: 首次完成合约交
+### 新手任务: 首次完成合约交易
 
 1. 从现货账户划转10 usdt 到 u本位合约账户
 
