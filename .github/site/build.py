@@ -202,7 +202,7 @@ for current, (filename, label) in pages.items():
             body.insert(0, heading)
     if filename == 'us-stocks.html':
         widget = Path(__file__).with_name('stock-tools.html').read_text()
-        body.find('table').insert_before(BeautifulSoup(widget.split('<script>')[0], 'html.parser'))
+        body.append(BeautifulSoup(widget.split('<script>')[0], 'html.parser'))
     used = Counter()
     for heading in body.find_all(['h1', 'h2', 'h3', 'h4']):
         name = heading.get_text(' ', strip=True)
