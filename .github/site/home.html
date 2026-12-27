@@ -140,6 +140,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides .series{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr);gap:12px}
 #guides .card{display:grid;grid-template-columns:30% 1fr;grid-template-rows:1fr 1fr;gap:4px 18px;padding:12px;align-items:center}
 #guides .cover{grid-row:1/3;aspect-ratio:1.65;width:100%;max-height:132px}
+#guides .cover::after{content:none}
 #guides .meta{align-self:end;margin:0}#guides small{align-self:start;font-size:14px}
 .quick-links .list{grid-template-columns:repeat(5,1fr)}.quick-links .row{justify-content:center;border:0;padding:15px 6px}.quick-links .row+.row{border-left:1px solid var(--line)}
 @media(max-width:900px){.guide-calendar{grid-template-columns:1fr}.quick-links .list{grid-template-columns:1fr 1fr}.quick-links .row{justify-content:start;padding:12px}.quick-links .row+.row{border-left:0}.quick-links .row:nth-child(n+3){border-top:1px solid var(--line)}}
