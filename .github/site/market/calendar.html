@@ -43,7 +43,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 [data-theme=light] .days .has{background:#f1f5fc;color:#203653}
 [data-theme=light] .days .active{background:#eaf0ff;border-color:#4768ce;color:#2549ab}
 [data-theme=light] .legend b,[data-theme=light] .event b{color:#1e293b}
-[data-theme=light] .event{border-color:#e1e7f1}
+[data-theme=light] :is(.event,.empty){border-color:#e1e7f1}
 [data-theme=light] .wide{background:#edf2ff}
 [data-theme=light] :is(.legend .on,.event:hover b,.days button:hover){color:#2346ab}
 [data-theme=light] .wide:hover{background:#dfe8ff}
@@ -61,7 +61,8 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 .hero strong, #app .event b {white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero em, #app .event time, #app .event span {flex:none}
 #app .event, #app .empty {min-height:48px;padding-block:8px}
-#app .empty {display:grid;place-items:center;border-top:1px solid transparent}
+#app .empty {display:grid;place-items:center}
+.empty {border-top:1px solid #36404f}
 #app .event time {white-space:nowrap}
 .days {display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
 </style><script>
