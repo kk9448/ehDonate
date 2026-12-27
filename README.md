@@ -44,7 +44,7 @@
 | 方式 | 成本 |说明|
 | --- | --- | --- |
 | 自己捐赠 | 150 RMB | 不完成新手任务 |
-| 自己捐赠 (参加新用户活动) | 约80 RMB | [币安活动教程](币安活动教程.md) |
+| 自己捐赠 (参加新用户活动) | 80 RMB | [币安活动教程](币安活动教程.md) |
 | 代捐赠 | 200 RMB |[代捐赠](https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠) (楼主代操作)  |  
 
 <!--| 自己捐赠 (参加新用户活动) | 免费获得 | [币安活动教程](币安活动教程.md) |-->
@@ -142,12 +142,22 @@ My Home → Donation → Bitcoin Cash
 除了数字货币交易外，大陆地区的用户还可以交易与
 **美股、纳斯达克指数、标普 500 指数**相关的金融产品。
 
-| 相关内容 | 快速入口 |
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a>
+<a href="BN购买美股教程/README.md"><img src="media/navigation/bn-stocks.png" width="204" alt="币安购买美股"></a>
+<a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+
+**币安邀请码**
+
+```
+R1SE0A44
+```
+
+<!--| 相关内容 | 快速入口 |
 | --- | --- | 
 | 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
 | 美股相关产品 | [币安购买美股教程](BN购买美股教程/README.md) |
-| 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|
+| 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|-->
 
 <p align="center">
   <a href="#top">⬆️ 返回顶部</a>
