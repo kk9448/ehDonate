@@ -101,8 +101,8 @@
   },
   "media/navigation/stocks.png": {
     "file": "media/navigation/stocks.webp",
-    "original_sha256": "8b083681f085ff0105448ef82eee215321a09386e3eb3108fbb706d199fa9b46",
-    "webp_sha256": "6040349308d6922128ee02a4d0e12d34ecb92fa3774c739f67f5dc13ed7207c4"
+    "original_sha256": "b2b62616cea619edcaba7ba231b83051fa7f68f165c625f59bd19c7a3087fc8e",
+    "webp_sha256": "b5bc0e04de88f0b444d4549ca64997bbca65e4b234d4846adcda1232b06d5434"
   },
   "media/手机交易选项卡C2C.jpeg": {
     "file": "media/手机交易选项卡C2C.jpeg.webp",
@@ -176,7 +176,7 @@
   },
   "nav-card-preview/stocks.png": {
     "file": "nav-card-preview/stocks.webp",
-    "original_sha256": "8b083681f085ff0105448ef82eee215321a09386e3eb3108fbb706d199fa9b46",
-    "webp_sha256": "6040349308d6922128ee02a4d0e12d34ecb92fa3774c739f67f5dc13ed7207c4"
+    "original_sha256": "b2b62616cea619edcaba7ba231b83051fa7f68f165c625f59bd19c7a3087fc8e",
+    "webp_sha256": "b5bc0e04de88f0b444d4549ca64997bbca65e4b234d4846adcda1232b06d5434"
   }
 }
