@@ -30,7 +30,7 @@
 **R1SE0A44**  
 也欢迎加入群组讨论
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br>[<img src="https://sinner.ehentai.info/repo-media/BN%E8%B4%AD%E4%B9%B0%E7%BE%8E%E8%82%A1%E6%95%99%E7%A8%8B/invite/vip.png" alt="Telegram 交流群" width="206">](https://t.me/carbon_research)
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="https://sinner.ehentai.info/repo-media/media/navigation/register-binance-aligned.png" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="../media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
 
 
 
