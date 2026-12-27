@@ -315,7 +315,6 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 ![提现bch1.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch1.jpeg)
 
 选择 BCH，粘贴之前复制的捐赠地址，将转账网络设为 BCH，然后点击“全部”。<br>
-请确保扣除手续费后的实际到账数量大于下图蓝框中的数值。
 
 ![提现bch2.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8F%90%E7%8E%B0bch2.jpeg)
 
@@ -343,11 +342,17 @@ USDT 是一种与美元挂钩的稳定币，通常 **1 USDT ≈ 1 美元**，但
 
 ![Pasted Graphic](media/Pasted%20Graphic.png)
 
-从币安提现后, 我们在这里会看见一个Pending, PPending 表示交易仍在等待区块链确认。通常会在 1 小时内完成确认，部分情况下可能需要更长时间。 (2/2)时候表示转账已经到账
+### 第一步：等待转账到账
+从币安提现后, 我们在这里会看见一个Pending, Pending 表示交易仍在等待区块链确认。通常会在 1 小时内完成确认，部分情况下可能需要更长时间。 (2/2)的时候表示转账已经到账
 
 ![捐赠数量.jpeg](https://sinner.ehentai.info/repo-media/media/%E6%8D%90%E8%B5%A0%E6%95%B0%E9%87%8F.jpeg)
 
-到账后，在页面下方输入 20 USD，再点击“Apply Donation”即可完成捐赠。页面下方会显示你的捐赠级别，之后你就可以在表站搜索到里站的内容。
+### 第二步：完成捐赠
+
+1. 在页面下方输入捐赠金额 20 USD。
+2. 点击 Apply Donation。
+3. 查看页面显示的捐赠级别。
+🎉 恭喜你，已完成 E站捐赠！
 
 
 <p align="center">
