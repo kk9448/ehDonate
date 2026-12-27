@@ -71,8 +71,8 @@
   },
   "media/navigation/chat.png": {
     "file": "media/navigation/chat.webp",
-    "original_sha256": "918104fca7e5996a73a9861630e150b7a3529d90d64c4ab39f925e8e825cc3fd",
-    "webp_sha256": "0254baf7897c01eb9020ccbe659635d04d38c3b577d3f3f1537f8447e0c0bf8a"
+    "original_sha256": "6d6ba9c8d6508c1beaa68bf4ebef15c5185ae6f13641cb6ff6da45341d5f57cb",
+    "webp_sha256": "af5a278034838ae4da4e49afb7622bc6367fb5f06f6f6fc08dae49dc9d6f77c9"
   },
   "media/navigation/guide.png": {
     "file": "media/navigation/guide.webp",
@@ -156,8 +156,8 @@
   },
   "nav-card-preview/chat.png": {
     "file": "nav-card-preview/chat.webp",
-    "original_sha256": "918104fca7e5996a73a9861630e150b7a3529d90d64c4ab39f925e8e825cc3fd",
-    "webp_sha256": "0254baf7897c01eb9020ccbe659635d04d38c3b577d3f3f1537f8447e0c0bf8a"
+    "original_sha256": "6d6ba9c8d6508c1beaa68bf4ebef15c5185ae6f13641cb6ff6da45341d5f57cb",
+    "webp_sha256": "af5a278034838ae4da4e49afb7622bc6367fb5f06f6f6fc08dae49dc9d6f77c9"
   },
   "nav-card-preview/guide.png": {
     "file": "nav-card-preview/guide.webp",
