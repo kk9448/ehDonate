@@ -145,9 +145,7 @@ My Home → Donation → Bitcoin Cash
 可通过下方邀请按钮自动填写币安邀请码，也可手动输入  
 **R1SE0A44**  
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a>
-<a href="BN购买美股教程/README.md"><img src="media/navigation/bn-stocks.png" width="204" alt="币安购买美股"></a>
-<a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/bn-register.png" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/en/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
 
 
