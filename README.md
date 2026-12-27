@@ -9,7 +9,7 @@
 
 ### 相关页面链接
 
-<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png?v=44cde8a618" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png?v=6d6ba9c8d6" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png" width="30%" alt="捐赠用户福利"></a><br>
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://sinner.ehentai.info/repo-media/media/navigation/guide.png?v=44cde8a618" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://sinner.ehentai.info/repo-media/media/navigation/chat.png?v=6d6ba9c8d6" width="30%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/perks.png?v=5e246c7c0c" width="30%" alt="捐赠用户福利"></a><br>
 <a href="BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=bnapp1" width="30%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=ehviewer1" width="30%" alt="EhViewer下载"></a> <a href="Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png" width="30%" alt="代捐赠"></a>
 
 
