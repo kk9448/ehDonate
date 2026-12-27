@@ -204,14 +204,14 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   border-radius: 16px;
   border-left: 5px solid #ffda59;
 }
-.readme p:has(> a > img[src*="/invite/register."]) {
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 6px;
 }
-.readme p:has(> a > img[src*="/invite/register."]) > br { display: none; }
-.readme p:has(> a > img[src*="/invite/register."]) img { margin: 0; }
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) > br { display: none; }
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) img { margin: 0; }
 .stock-shot { cursor:zoom-in; display:block; padding:0; background:none; border:0; max-width:100% }
 #stock-zoom { width:min(94vw,660px); max-height:90vh; padding:0; border:0; background:var(--page); cursor:zoom-out }
 #stock-zoom::backdrop { background:#000b }
