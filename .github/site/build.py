@@ -29,10 +29,10 @@ pages = {
     '币安活动教程.md': ('binance-promotion.html', '币安活动教程'),
     'App下载/安卓手机下载币安App教程.md': ('binance-android.html', '安卓手机下载币安 App'),
     'App下载/苹果手机下载币安App教程.md': ('binance-ios.html', '苹果手机下载币安 App'),
-    'BN新手任务教程(撸毛)/README.md': ('binance-new-user.html', '币安开户奖励'),
-    'BN新手任务教程(撸毛)/合约交易教程.md': ('futures-tutorial.html', '合约交易教程'),
-    'BN新手任务教程(撸毛)/完成100美元的现货交易教程.md': ('spot-trading.html', '完成 100 美元的现货交易教程'),
-    'BN新手任务教程(撸毛)/首次充值140RMB(20美元).md': ('first-deposit.html', '首次充值 20 美元教程'),
+    'BN新手任务教程/README.md': ('binance-new-user.html', '币安开户奖励'),
+    'BN新手任务教程/合约交易教程.md': ('futures-tutorial.html', '合约交易教程'),
+    'BN新手任务教程/完成100美元的现货交易教程.md': ('spot-trading.html', '完成 100 美元的现货交易教程'),
+    'BN新手任务教程/首次充值140RMB(20美元).md': ('first-deposit.html', '首次充值 20 美元教程'),
 }
 documents = sorted(p.relative_to(source).as_posix() for p in source.rglob("*.md")
                    if not any(part.startswith(".") for part in p.relative_to(source).parts))
