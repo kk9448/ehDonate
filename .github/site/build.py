@@ -356,8 +356,8 @@ site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
 tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
 shell_css = """
-html:not(.embedded){container-type:inline-size;color-scheme:dark}
-html[data-theme=light]:not(.embedded){color-scheme:light}
+html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
+html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
 html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
 html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 .embedded #site-shell{display:none}
@@ -409,8 +409,6 @@ def with_navigation(name, html):
         css += 'html body{width:min(94%,max(960px,90%),1340px);max-width:none;padding-inline:0}'
     if name == 'flash.html':
         css += """
-html[data-theme=light]{background:#f2f5fb}
-html[data-theme=dark]{background:#121a27}
 [data-theme=dark] body{color:#e5edf6;--line:#334155;--blue:#72cdf7}
 [data-theme=dark] :is(section,article,.box,#tabs){background:#1b2738;color:#e5edf6;border-color:#334155}
 [data-theme=dark] :is(.soft,small,time){color:#b4c3d7}
