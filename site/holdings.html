@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="source-revision" content="d1515d4c7c184970b7dd5fdc77bf0d736f441930">
+<meta name="source-revision" content="03a9715f66df3fb0c993caa1414be9e4c0d34db4">
 <title>名人持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
@@ -22,8 +22,80 @@ footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,84
 @media(max-width:1180px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:790px){#grid{grid-template-columns:1fr}.tools{width:100%;flex-wrap:nowrap}input{flex:1;width:0}.bar{margin-top:18px}.who{gap:7px}.avatar{width:36px;height:36px}.money b,h2{font-size:16px}.legend div{font-size:13px}.chart{padding:15px 0;margin:14px 0}small{font-size:12px}}
 </style><style>.market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}.market-links a:hover{background:#638ffe33}@media(max-width:600px){.market-links{gap:6px}.market-links a{padding:6px 8px;font-size:13px}}</style></head>
-<body><main>
-<nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav><div class="market-links"><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div>
+<body><style>
+html:not(.embedded){container-type:inline-size;color-scheme:dark}
+html[data-theme=light]:not(.embedded){color-scheme:light}
+html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
+html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
+.embedded #site-shell{display:none}
+#site-shell{width:100cqw;margin-inline:calc(50% - 50cqw);font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#72cdf7;--line:#334155;--head:#1b2738;--ink:#b4c3d7;--logo:#f8fafc}
+[data-theme=light] #site-shell{--blue:#3857ae;--line:#dae1ee;--head:white;--ink:#51617a;--logo:#182336}
+#site-shell :where(header,nav,a,button,img,svg,span,.market-links){all:revert;box-sizing:border-box}
+#site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
+#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,1340px);margin:auto}
+#site-shell a{color:inherit;text-decoration:none;cursor:pointer}
+#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell img{width:34px;height:34px;border-radius:10px}
+#site-shell nav a:hover{color:var(--blue)}
+#site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+#site-shell .theme-toggle:hover{color:var(--blue);border-color:currentColor}
+#site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
+[data-theme=light] #site-shell .moon{display:block}
+#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,1340px);margin-inline:auto}
+@media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:440px){#site-shell nav a[href="/#guides"]{display:none}#site-shell nav{gap:9px}}
+@media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
+#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
+[data-theme=light] body{color:#202838;--line:#dae1ee;--soft:#51617a;--blue:#3857ae}
+[data-theme=light] body :is(article,aside,dialog,.row,.card,button,input,select,th,td:first-child,.hero,.rank.active,#tabs button.active){background:#fff;color:#202838;border-color:#dae1ee}
+[data-theme=light] body :is(a,em,.hero strong,.hero b){color:#3857ae}
+[data-theme=light] body :is(p,small,footer,.muted){color:#51617a}
+[data-theme=light] body #tabs button.active{background:#edf2ff;border-color:#3857ae}
+</style><div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/holdings.html">名人持仓</a><a href="/#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
+</svg>
+<span>白天模式</span>
+</button>
+</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
+  } catch { /* Storage can be disabled. Keep the current theme. */ }
+}
+restoreTheme();
+
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
+}})()</script><main>
+
 <div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
 <div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
 <div id="grid"></div><p id="status" role="status">正在读取持仓…</p>

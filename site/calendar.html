@@ -77,7 +77,73 @@ try {
     || (localStorage.getItem('ehDonate.theme')==='light'?'light':'dark')
 } catch { calendarRoot.dataset.theme='dark' }
 </script>
-<header><div class="flex"><svg viewBox="0 0 24 24" stroke="#b6c9ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></svg><h1>市场关注日历</h1></div><button onclick="if(document.documentElement.classList.contains('embedded'))window.top.location.href='/calendar.html';else openDates()">打开日历 →</button></header>
+<style>
+html:not(.embedded){container-type:inline-size;color-scheme:dark}
+html[data-theme=light]:not(.embedded){color-scheme:light}
+html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
+html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
+.embedded #site-shell{display:none}
+#site-shell{width:100cqw;margin-inline:calc(50% - 50cqw);font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#72cdf7;--line:#334155;--head:#1b2738;--ink:#b4c3d7;--logo:#f8fafc}
+[data-theme=light] #site-shell{--blue:#3857ae;--line:#dae1ee;--head:white;--ink:#51617a;--logo:#182336}
+#site-shell :where(header,nav,a,button,img,svg,span,.market-links){all:revert;box-sizing:border-box}
+#site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
+#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,1340px);margin:auto}
+#site-shell a{color:inherit;text-decoration:none;cursor:pointer}
+#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell img{width:34px;height:34px;border-radius:10px}
+#site-shell nav a:hover{color:var(--blue)}
+#site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+#site-shell .theme-toggle:hover{color:var(--blue);border-color:currentColor}
+#site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
+[data-theme=light] #site-shell .moon{display:block}
+#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,1340px);margin-inline:auto}
+@media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:440px){#site-shell nav a[href="/#guides"]{display:none}#site-shell nav{gap:9px}}
+@media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
+#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}</style><div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/holdings.html">名人持仓</a><a href="/#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.5 7.5 0 0 0 10 10Z"/>
+</svg>
+<span>白天模式</span>
+</button>
+</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
+  } catch { /* Storage can be disabled. Keep the current theme. */ }
+}
+restoreTheme();
+
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
+}})()</script><header><div class="flex"><svg viewBox="0 0 24 24" stroke="#b6c9ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></svg><h1>市场关注日历</h1></div><button onclick="if(document.documentElement.classList.contains('embedded'))window.top.location.href='/calendar.html';else openDates()">打开日历 →</button></header>
 <main id="app"><section>正在读取市场日程…</section></main>
 <footer><header><a href="/flash.html">← 美股快讯</a><button onclick="choose(today)">回到今天</button><a href="/">首页 →</a></header><details><summary>数据来源与时间说明</summary>经济数据来自美国经济分析局、劳工统计局及美联储，另收录美联储公告和纽交所休市安排。发布时间按北京时间显示，休市按交易所当地日期显示。美股财报采用 SEC 8-K 业绩公告的美国申报日期。重点包括通胀、就业、GDP、利率决议、会议纪要和休市。仅统计本站已收录事件。</details></footer>
 <dialog id="modal"><header><b id="caption"></b><button onclick="this.closest('dialog').close()">关闭 ×</button></header><div id="body"></div></dialog>
