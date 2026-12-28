@@ -351,7 +351,7 @@ document.addEventListener('keydown', (event) => {{
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = home.replace('<div class="market-links">', '<div class="market-links"><a href="/">首页</a>', 1)
 site_header = re.search(r'<header><nav>.*?</nav></header>', home, re.S)[0]
-site_header = site_header.replace('#guides', '/#guides').replace('{{theme_button}}', theme_button)
+site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
 tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
@@ -378,7 +378,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,max(960px,90%),1340px);margin-inline:auto}
 @media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
 @media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
-@media(max-width:440px){#site-shell nav a[href="/#guides"]{display:none}#site-shell nav{gap:9px}}
+@media(max-width:440px){#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
 """
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
