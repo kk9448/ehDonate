@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="4e9654be5c6e8ba1f0bb79d17d4282b3af2e8ce5">
+<meta name="source-revision" content="af09a9df24e45d63b591e5540c3ea229aa06cd80">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -148,9 +148,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides .card{display:grid;grid-template-columns:30% 1fr;grid-template-rows:1fr 1fr;gap:4px 18px;padding:12px;align-items:center}
 #guides .cover{grid-row:1/3;aspect-ratio:1.65;width:100%;max-height:132px}
 #guides .meta{align-self:end;margin:0}#guides small{align-self:start;font-size:14px}
-.quick-links .list{grid-template-columns:repeat(5,1fr)}.quick-links .row{justify-content:center;border:0;padding:15px 6px}.quick-links .row+.row{border-left:1px solid var(--line)}
-@media(max-width:900px){.guide-calendar{grid-template-columns:1fr}.quick-links .list{grid-template-columns:1fr 1fr}.quick-links .row{justify-content:start;padding:12px}.quick-links .row+.row{border-left:0}.quick-links .row:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:550px){#guides .cover{aspect-ratio:1.25}#guides .card{gap:3px 12px}#guides small{font-size:12px}.quick-links .row{font-size:13px;gap:5px}}
+
+@media(max-width:900px){.guide-calendar{grid-template-columns:1fr}}
+@media(max-width:550px){#guides .cover{aspect-ratio:1.25}#guides .card{gap:3px 12px}#guides small{font-size:12px}}
 </style><style>
 .list.mag7-panel{padding:10px 18px 14px;font-size:16px}
 .mag7-panel a{grid-template-columns:36px minmax(0,1fr) 86px 70px;padding:9px 0}
@@ -248,7 +248,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>EhViewer下载</strong></div><small>另含币安客户端下载</small></a>
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="/us-stocks.html"><div class="cover lilac"><img class="tile" style="padding:0;border:0;object-fit:cover;aspect-ratio:1;height:auto" alt="" src="/repo-media/optimized/610c9a30f34012f14fc1.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>币安购买美股</strong></div><small>英伟达买入图解与费用试算</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=4e9654be5c6e8ba1f0bb79d17d4282b3af2e8ce5" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=af09a9df24e45d63b591e5540c3ea229aa06cd80" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
@@ -257,15 +257,7 @@ syncTheme();new MutationObserver(syncTheme).observe(document.documentElement,{at
 
 })}
 </script>
-</div><div class="quick-links">
-<section><h2><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>快捷入口</h2>
-<div class="list">
-<a class="row" href="/proxy-donation.html"><svg viewBox="0 0 24 24"><path d="M12 2 22 12 12 22 2 12Z"/></svg>代捐赠</a>
-<a class="row" href="/binance-promotion.html"><svg viewBox="0 0 24 24"><path d="M2 8h20v4H2zM4 12v9h16v-9M12 21V8C0 8 8-4 12 8c4-12 12 0 0 0"/></svg>币安活动</a>
-<a class="row" href="/binance-new-user.html"><svg viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M2 21a8 8 0 0 1 15-4m2-6v6m-3-3h6"/></svg>币安开户奖励</a>
-<a class="row" href="/spot-trading.html"><svg viewBox="0 0 24 24"><path d="M3 8h18l-5-5m5 13H3l5 5"/></svg>现货交易教程</a>
-<a class="row" href="/futures-tutorial.html"><svg viewBox="0 0 24 24"><path d="M5 3v18M2 7h6v8H2zM18 3v18m-3-11h6v7h-6z"/></svg>合约交易教程</a>
-</div></section></div>
+</div>
 <div class="library"><section><h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>学习系列<button data-read="courses">全部系列 →</button></h2><div class="series"><button class="card" data-read="book0"><span class="book" aria-hidden="true"><b>纳指与标普<br>从入门到持有<em>指数构成 · 产品 · 费用</em></b><svg viewBox="0 0 100 105"><g transform="rotate(9 55 52)"><rect x="15" y="9" width="66" height="79" rx="5" fill="#172943" stroke="#c3a267"/><path d="M21 12v73M30 55l11-15 7 6 18-23m-9 1 9-1-1 9" stroke="#f5d18b"/><path d="M31 64h31m-31 7h20" stroke="white"/></g><rect x="41" y="67" width="48" height="24" rx="5" fill="#ffffffe0" stroke="#c79845"/><path d="M52 83v-5m10 5V73m10 10v-8" stroke="#39547e" stroke-width="5"/></svg></span><span class="meta"><strong>纳指与标普</strong></span><small>指数构成 · 产品 · 费用</small></button>
 <button class="card" data-read="book1"><span class="book" aria-hidden="true"><b>第一次买美股<br>从哪里开始？<em>账户 · 订单 · 成交</em></b><svg viewBox="0 0 100 105"><g fill="url(#metal)" stroke="#ab9266" stroke-width="1"><path d="M6 32 51 6 96 32zM11 35h80v6H11zM11 79h80v6H11zM6 86h90v6H6z"/><rect x="17" y="41" width="11" height="38"/><rect x="36" y="41" width="11" height="38"/><rect x="55" y="41" width="11" height="38"/><rect x="74" y="41" width="11" height="38"/></g><circle cx="51" cy="23" r="5" fill="#c19a5a"/></svg></span><span class="meta"><strong>美股从 0 到 1</strong></span><small>账户 · 订单 · 成交</small></button>
 <button class="card" data-read="book2"><span class="book" aria-hidden="true"><b>加密货币<br>从 0 到 1<em>钱包 · 网络 · 转账</em></b><svg viewBox="0 0 100 105"><g transform="rotate(13 52 45)"><circle cx="52" cy="45" r="37" fill="url(#metal)" stroke="#c49a54" stroke-width="3"/><circle cx="52" cy="45" r="30" fill="#fff9" stroke="#d5ad64"/><text x="52" y="62" text-anchor="middle" font-size="48" font-weight="900" fill="#d39327">₿</text></g><path d="m76 47-17 28 17 10 17-10z" fill="#7d90b8"/><path d="m76 47 17 28-17 10z" fill="#354971"/><path d="m59 79 17 10 17-10-17 20z" fill="#ac8656"/></svg></span><span class="meta"><strong>加密从 0 到 1</strong></span><small>钱包 · 网络 · 转账</small></button>
