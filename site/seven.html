@@ -76,7 +76,44 @@ window.addEventListener('pageshow', event => {
   if (event.persisted) syncTheme();
 });
 updateThemeButton();
-}})()</script>
+}})()</script><style>
+.security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
+.security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo.fund{width:42px;height:42px;font-size:13px}
+td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
+.legend .security-logo{margin-right:4px}
+.brand .security-logo{width:36px;height:36px}
+@media(max-width:800px){#tabs .security-logo{width:24px;height:24px}.security-logo.fund{width:34px;height:34px}}
+</style>
+<script>
+const marketLogo=(()=>{
+  const local=new Set(["9984.T", "AAPL", "ADPT", "AEP", "AMAT", "AMD", "AMZN", "AON", "APD", "ASML", "ATAT", "AVBP", "AVGO", "AXP", "BABA", "BAC", "BN", "BRK-A", "BRK-B", "BTDR", "CAT", "CB", "CBRS", "CLSK", "CNI", "COF", "COIN", "CORT", "COST", "CPAY", "CRCL", "CRH", "CROX", "CRSP", "CTKB", "CVX", "DE", "DHR", "DIS", "ECL", "ELV", "ETR", "EWBC", "EWY", "EWZ", "EXEL", "FDX", "FERG", "FLEX", "FOXA", "FRMI", "FTV", "FUTU", "GEV", "GOOG", "GOOGL", "GPC", "HHH", "HOOD", "INSM", "INTC", "IREN", "IVV", "JPM", "KEYS", "KO", "KOF", "LEGN", "LRCX", "LYV", "MA", "MCK", "MCO", "META", "MRVL", "MSCI", "MSFT", "MU", "NEM", "NFLX", "NSC", "NTES", "NTRA", "NVDA", "ORCL", "OXY", "PDD", "PG", "PLTR", "PS", "QQQ", "QSR", "RVMD", "SE", "SHAZ", "SHW", "SMH", "SPCX", "SPY", "STX", "TCOM", "TEM", "TME", "TMO", "TSLA", "TSM", "TWST", "TXG", "U", "UBER", "UNH", "UNM", "UNP", "UTHR", "V", "VIPS", "VOO", "VRSN", "VST", "WBD", "WCC", "WCN", "WM", "WMT", "XYZ", "YMM", "YPF", "ark-invest.com", "bridgewater.com", "citadel.com", "coatue.com", "gatesfoundation.org", "hillhouseinvestment.com", "himalaya", "lonepinecapital.com", "mlp.com", "rentec.com", "sorosfundmgmt.com", "tigerglobal.com", "vikingglobal.com"])
+  const funds=new Map(Object.entries({
+    '伯克希尔·哈撒韦':'BRK-B','喜马拉雅资本':'himalaya','ARK Invest':'ark-invest.com',
+    '桥水基金':'bridgewater.com','索罗斯基金':'sorosfundmgmt.com','Pershing Square':'PS',
+    'Tiger Global':'tigerglobal.com','Citadel':'citadel.com','盖茨基金':'gatesfoundation.org',
+    '高瓴资本':'hillhouseinvestment.com','Coatue':'coatue.com','Lone Pine':'lonepinecapital.com',
+    '文艺复兴科技':'rentec.com','千禧管理':'mlp.com','Viking Global':'vikingglobal.com'
+  }))
+  // Private managers without a verified mark use a distinct monogram.
+  const initials=new Map([
+    ['H&H International',['H&H','#223e69']],['Duquesne',['DU','#00655a']],
+    ['Appaloosa',['AP','#723552']],['Third Point',['TP','#354ea1']],
+    ['Baupost Group',['BG','#565331']],['景林资产',['景林','#216a46']],
+    ['Situational Awareness',['SA','#243544']],['Scion Asset Management',['SAM','#672e40']]
+  ])
+  return (value,fund=false)=>{
+    const name=String(value)
+    const code=fund?funds.get(name):name.replace(/^BRK\.([AB])$/, 'BRK-$1')
+    const [text,color]=(fund && initials.get(name)) || [name.slice(0,2),'#354868']
+    const src=local.has(code)?'/repo-media/logos/'+code+'.png':
+      (!fund && /^[A-Z][A-Z0-9.-]{0,9}$/.test(code)?'https://images.financialmodelingprep.com/symbol/'+code+'.png':'')
+    const image=src?'<img alt="" loading="lazy" referrerpolicy="no-referrer" src="'+src+'" onerror="this.remove()">':''
+    return '<span class="security-logo'+(fund?' fund':'')+'" aria-hidden="true" style="background:'+color+';color:white">'+text.replace(/[<>&]/g,c=>'&#'+c.charCodeAt(0)+';')+image+'</span>'
+  }
+})()
+</script>
+
 <div class="flex"><h1>七巨头</h1><button id="share">⇧　分享</button></div><div id="tabs"></div><main><article id="profile">正在读取季度申报…</article><aside id="ranks"></aside></main><article id="matrix" hidden></article><footer><a href="/">← ehDonate 首页</a>　持仓来自本站收录的 13F 申报，按季末美元市值统计。股数变化未调整拆股等公司行动。未列示不代表没有其他形式的投资。</footer>
 <script>
 const $=id=>document.getElementById(id),companies=[
@@ -89,7 +126,7 @@ const $=id=>document.getElementById(id),companies=[
 ['特斯拉','TSLA','Tesla','电动汽车、储能与自动驾驶','T','#c63442'],
 ['伯克希尔','BRK.B','Berkshire Hathaway','保险、实业与股权投资','BR','#475584'],
 ['软银','9984.T','SoftBank Group','日本上市公司 · 科技投资与愿景基金','99','#526383']]
-const icon=c=>'<i style="--bg:'+c[5]+'">'+c[4]+'</i>',cash=n=>'$'+(n/1e8).toFixed(2)+' 亿',pct=n=>n.toFixed(2)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
+const icon=c=>marketLogo(c[1]),cash=n=>'$'+(n/1e8).toFixed(2)+' 亿',pct=n=>n.toFixed(2)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
 let cards,date,stats
 function render(){
 if(!stats)return

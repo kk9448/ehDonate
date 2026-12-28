@@ -79,14 +79,51 @@ window.addEventListener('pageshow', event => {
   if (event.persisted) syncTheme();
 });
 updateThemeButton();
-}})()</script><header class="top"><nav id="tabs"></nav><div class="flex"><button class="box" id="calendar">事件日历</button></div></header>
+}})()</script><style>
+.security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
+.security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo.fund{width:42px;height:42px;font-size:13px}
+td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
+.legend .security-logo{margin-right:4px}
+.brand .security-logo{width:36px;height:36px}
+@media(max-width:800px){#tabs .security-logo{width:24px;height:24px}.security-logo.fund{width:34px;height:34px}}
+</style>
+<script>
+const marketLogo=(()=>{
+  const local=new Set(["9984.T", "AAPL", "ADPT", "AEP", "AMAT", "AMD", "AMZN", "AON", "APD", "ASML", "ATAT", "AVBP", "AVGO", "AXP", "BABA", "BAC", "BN", "BRK-A", "BRK-B", "BTDR", "CAT", "CB", "CBRS", "CLSK", "CNI", "COF", "COIN", "CORT", "COST", "CPAY", "CRCL", "CRH", "CROX", "CRSP", "CTKB", "CVX", "DE", "DHR", "DIS", "ECL", "ELV", "ETR", "EWBC", "EWY", "EWZ", "EXEL", "FDX", "FERG", "FLEX", "FOXA", "FRMI", "FTV", "FUTU", "GEV", "GOOG", "GOOGL", "GPC", "HHH", "HOOD", "INSM", "INTC", "IREN", "IVV", "JPM", "KEYS", "KO", "KOF", "LEGN", "LRCX", "LYV", "MA", "MCK", "MCO", "META", "MRVL", "MSCI", "MSFT", "MU", "NEM", "NFLX", "NSC", "NTES", "NTRA", "NVDA", "ORCL", "OXY", "PDD", "PG", "PLTR", "PS", "QQQ", "QSR", "RVMD", "SE", "SHAZ", "SHW", "SMH", "SPCX", "SPY", "STX", "TCOM", "TEM", "TME", "TMO", "TSLA", "TSM", "TWST", "TXG", "U", "UBER", "UNH", "UNM", "UNP", "UTHR", "V", "VIPS", "VOO", "VRSN", "VST", "WBD", "WCC", "WCN", "WM", "WMT", "XYZ", "YMM", "YPF", "ark-invest.com", "bridgewater.com", "citadel.com", "coatue.com", "gatesfoundation.org", "hillhouseinvestment.com", "himalaya", "lonepinecapital.com", "mlp.com", "rentec.com", "sorosfundmgmt.com", "tigerglobal.com", "vikingglobal.com"])
+  const funds=new Map(Object.entries({
+    '伯克希尔·哈撒韦':'BRK-B','喜马拉雅资本':'himalaya','ARK Invest':'ark-invest.com',
+    '桥水基金':'bridgewater.com','索罗斯基金':'sorosfundmgmt.com','Pershing Square':'PS',
+    'Tiger Global':'tigerglobal.com','Citadel':'citadel.com','盖茨基金':'gatesfoundation.org',
+    '高瓴资本':'hillhouseinvestment.com','Coatue':'coatue.com','Lone Pine':'lonepinecapital.com',
+    '文艺复兴科技':'rentec.com','千禧管理':'mlp.com','Viking Global':'vikingglobal.com'
+  }))
+  // Private managers without a verified mark use a distinct monogram.
+  const initials=new Map([
+    ['H&H International',['H&H','#223e69']],['Duquesne',['DU','#00655a']],
+    ['Appaloosa',['AP','#723552']],['Third Point',['TP','#354ea1']],
+    ['Baupost Group',['BG','#565331']],['景林资产',['景林','#216a46']],
+    ['Situational Awareness',['SA','#243544']],['Scion Asset Management',['SAM','#672e40']]
+  ])
+  return (value,fund=false)=>{
+    const name=String(value)
+    const code=fund?funds.get(name):name.replace(/^BRK\.([AB])$/, 'BRK-$1')
+    const [text,color]=(fund && initials.get(name)) || [name.slice(0,2),'#354868']
+    const src=local.has(code)?'/repo-media/logos/'+code+'.png':
+      (!fund && /^[A-Z][A-Z0-9.-]{0,9}$/.test(code)?'https://images.financialmodelingprep.com/symbol/'+code+'.png':'')
+    const image=src?'<img alt="" loading="lazy" referrerpolicy="no-referrer" src="'+src+'" onerror="this.remove()">':''
+    return '<span class="security-logo'+(fund?' fund':'')+'" aria-hidden="true" style="background:'+color+';color:white">'+text.replace(/[<>&]/g,c=>'&#'+c.charCodeAt(0)+';')+image+'</span>'
+  }
+})()
+</script>
+<header class="top"><nav id="tabs"></nav><div class="flex"><button class="box" id="calendar">事件日历</button></div></header>
 <main><section class="left"><header><h2>频道</h2><small>内容分类</small></header><hr><div id="channels"></div><hr><header><h2>重点公司</h2><button class="blue" onclick="go(4)">全部 →</button></header><div id="companies"></div><div class="extra"><hr><small>研究与实操</small><p><a href="/nasdaq.html">ETF 与指数　→</a></p><p><a href="/institutions.html">机构持仓　→</a></p><a href="/seven.html">七巨头　→</a></div></section>
 <article><header class="lead"><div class="flex"><h1 id="title">美股快讯</h1><small class="blue" id="tag">新闻</small><small id="count"></small></div><button class="soft" id="search">搜索</button></header><small id="updated"></small><input id="query" type="search" placeholder="搜索标题、公司、代码或来源" hidden><div id="feed">正在加载快讯…</div><button id="more" class="blue"></button></article>
 <div class="side"><section><header><h2>事件日历</h2><button class="blue" onclick="calendarOpen()">全部 →</button></header><div id="events"></div></section><section><header><h2>科技财报</h2><button class="blue" onclick="go(2)">全部 →</button></header><div id="reports"></div><small>SEC 业绩公告 · 美国申报日</small></section></div></main>
 <footer>新闻时间为北京时间。日历来自美国经济分析局。</footer>
 <script>
 const $=x=>document.getElementById(x),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),names={NVDA:'英伟达',MSFT:'微软',AVGO:'博通',MU:'美光科技',AAPL:'苹果',AMZN:'亚马逊',GOOGL:'谷歌',META:'Meta',TSLA:'特斯拉',SPY:'标普 ETF',QQQ:'QQQ','^DJI':'道琼斯'},paths=['M4 3h16v18H4zM8 8h8M8 12h8M8 16h5','M2 9l10-6 10 6H2M5 11v7m7-7v7m7-7v7M2 21h20','M3 21h18M6 17V9m6 8V3m6 14v-6','M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zM12 9v3M6 15v-3h12v3','M3 21h18M5 21V3h10v18m0-12h5v12M8 7h3m-3 4h3m-3 4h3','M1 12Q12 -3 23 12Q12 27 1 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0','M3 5h18v16H3zM3 10h18M8 2v5m8-5v5M8 14h2m4 0h2m-8 4h2','M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6']
-const ico=i=>'<svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',logo=t=>t==='MSFT'?'<i class="ms"></i>':'<i style="background:'+({NVDA:'#78ad00',AVGO:'#cf0038',MU:'#151929',AMZN:'#ff7200',META:'#1674ee',TSLA:'#ce3042',GOOGL:'#4285f4',AAPL:'#303542',QQQ:'#182864','^DJI':'#0781be'}[t]||'#4564c1')+';color:white">'+({META:'∞',AMZN:'a',AVGO:'∿',GOOGL:'G','^DJI':'DJI',QQQ:'QQQ'}[t]||t.slice(0,2))+'</i>'
+const ico=i=>'<svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',logo=marketLogo
 const dt=t=>new Date(t*1000+28800000).toISOString().slice(5,16).replace('-','/').replace('T',' '),openLink=(url,title)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(title)+'</a>'
 let d,mode=0,symbol='',limit=20,watch=JSON.parse(localStorage.getItem('flashwatch')||'[]')
 const tabs=['快讯','宏观','财报','赛道','公司','观察'],labels=['美股快讯','宏观与美联储','科技财报','半导体赛道','公司与产业','我的观察']

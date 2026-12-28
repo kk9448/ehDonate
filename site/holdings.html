@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="source-revision" content="2d7c0cc5e2d2bfca5a67d06e0f38ecb03336b623">
+<meta name="source-revision" content="e9b2c959c469dafb19d6240d9939f7e6f7319485">
 <title>名人持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
@@ -94,7 +94,44 @@ window.addEventListener('pageshow', event => {
   if (event.persisted) syncTheme();
 });
 updateThemeButton();
-}})()</script><main>
+}})()</script><style>
+.security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
+.security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo.fund{width:42px;height:42px;font-size:13px}
+td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
+.legend .security-logo{margin-right:4px}
+.brand .security-logo{width:36px;height:36px}
+@media(max-width:800px){#tabs .security-logo{width:24px;height:24px}.security-logo.fund{width:34px;height:34px}}
+</style>
+<script>
+const marketLogo=(()=>{
+  const local=new Set(["9984.T", "AAPL", "ADPT", "AEP", "AMAT", "AMD", "AMZN", "AON", "APD", "ASML", "ATAT", "AVBP", "AVGO", "AXP", "BABA", "BAC", "BN", "BRK-A", "BRK-B", "BTDR", "CAT", "CB", "CBRS", "CLSK", "CNI", "COF", "COIN", "CORT", "COST", "CPAY", "CRCL", "CRH", "CROX", "CRSP", "CTKB", "CVX", "DE", "DHR", "DIS", "ECL", "ELV", "ETR", "EWBC", "EWY", "EWZ", "EXEL", "FDX", "FERG", "FLEX", "FOXA", "FRMI", "FTV", "FUTU", "GEV", "GOOG", "GOOGL", "GPC", "HHH", "HOOD", "INSM", "INTC", "IREN", "IVV", "JPM", "KEYS", "KO", "KOF", "LEGN", "LRCX", "LYV", "MA", "MCK", "MCO", "META", "MRVL", "MSCI", "MSFT", "MU", "NEM", "NFLX", "NSC", "NTES", "NTRA", "NVDA", "ORCL", "OXY", "PDD", "PG", "PLTR", "PS", "QQQ", "QSR", "RVMD", "SE", "SHAZ", "SHW", "SMH", "SPCX", "SPY", "STX", "TCOM", "TEM", "TME", "TMO", "TSLA", "TSM", "TWST", "TXG", "U", "UBER", "UNH", "UNM", "UNP", "UTHR", "V", "VIPS", "VOO", "VRSN", "VST", "WBD", "WCC", "WCN", "WM", "WMT", "XYZ", "YMM", "YPF", "ark-invest.com", "bridgewater.com", "citadel.com", "coatue.com", "gatesfoundation.org", "hillhouseinvestment.com", "himalaya", "lonepinecapital.com", "mlp.com", "rentec.com", "sorosfundmgmt.com", "tigerglobal.com", "vikingglobal.com"])
+  const funds=new Map(Object.entries({
+    '伯克希尔·哈撒韦':'BRK-B','喜马拉雅资本':'himalaya','ARK Invest':'ark-invest.com',
+    '桥水基金':'bridgewater.com','索罗斯基金':'sorosfundmgmt.com','Pershing Square':'PS',
+    'Tiger Global':'tigerglobal.com','Citadel':'citadel.com','盖茨基金':'gatesfoundation.org',
+    '高瓴资本':'hillhouseinvestment.com','Coatue':'coatue.com','Lone Pine':'lonepinecapital.com',
+    '文艺复兴科技':'rentec.com','千禧管理':'mlp.com','Viking Global':'vikingglobal.com'
+  }))
+  // Private managers without a verified mark use a distinct monogram.
+  const initials=new Map([
+    ['H&H International',['H&H','#223e69']],['Duquesne',['DU','#00655a']],
+    ['Appaloosa',['AP','#723552']],['Third Point',['TP','#354ea1']],
+    ['Baupost Group',['BG','#565331']],['景林资产',['景林','#216a46']],
+    ['Situational Awareness',['SA','#243544']],['Scion Asset Management',['SAM','#672e40']]
+  ])
+  return (value,fund=false)=>{
+    const name=String(value)
+    const code=fund?funds.get(name):name.replace(/^BRK\.([AB])$/, 'BRK-$1')
+    const [text,color]=(fund && initials.get(name)) || [name.slice(0,2),'#354868']
+    const src=local.has(code)?'/repo-media/logos/'+code+'.png':
+      (!fund && /^[A-Z][A-Z0-9.-]{0,9}$/.test(code)?'https://images.financialmodelingprep.com/symbol/'+code+'.png':'')
+    const image=src?'<img alt="" loading="lazy" referrerpolicy="no-referrer" src="'+src+'" onerror="this.remove()">':''
+    return '<span class="security-logo'+(fund?' fund':'')+'" aria-hidden="true" style="background:'+color+';color:white">'+text.replace(/[<>&]/g,c=>'&#'+c.charCodeAt(0)+';')+image+'</span>'
+  }
+})()
+</script>
+<main>
 
 <div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
 <div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
@@ -129,16 +166,16 @@ function render(){
    const start=sum
    sum+=weight(r)
    stops.push(colors[i]+' '+start+'% '+sum+'%')
-   return '<div><span><i style="background:'+colors[i]+'"></i>'+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
+   return '<div><span><i style="background:'+colors[i]+'"></i>'+marketLogo(r[0])+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
   }).join('')
   const article=document.createElement('article')
-  article.innerHTML=`<div class="who"><div class="avatar">${esc(person.split('·').pop()[0])}</div><div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
+  article.innerHTML=`<div class="who">${marketLogo(fund,true)}<div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
   <div class="chart"><div class="ring" style="background:conic-gradient(${stops.join(',')},#364560 0)"><div>${sum.toFixed(1)}%<small>前五占比</small></div></div><div class="legend">${list}</div></div>
   <div class="foot">${summary}<button>持仓详情 →</button></div><br><small>截至 ${esc(now.end)} · 申报 ${esc(now.filed)}</small>`
   article.querySelector('button').onclick=()=>{
    $('#detail h2').textContent=fund+' · '+now.end
    $('#detail p').textContent='对比 '+prev.end+'，退出仅表示本期未列示。'
-   $('tbody').innerHTML=all.map(r=>`<tr><td>${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
+   $('tbody').innerHTML=all.map(r=>`<tr><td>${marketLogo(r[0])}${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
    $('#detail').showModal()
    $('.scroll').scrollTop=0
   }
