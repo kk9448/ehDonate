@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁把增长变成了利润？九家科技巨头的财报答卷｜美股财报</title>
+<link rel="icon" href="/favicon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(94%,max(960px,90%),1340px);font:15px/1.65 system-ui,sans-serif;color:#e5edf6;--line:#334155;--soft:#b4c3d7;--blue:#93bcff;--panel:#1b2738;--tint:#233550;--up:#60dfbc;--down:#ff989d;font-variant-numeric:tabular-nums}
+html[data-theme=light] body{--panel:white;--tint:#edf3ff;--up:#087459;--down:#bb324a}
+a{color:var(--blue);text-decoration:none}
+#site-shell .market-links a[href="/earnings.html"]{background:#638ffe28;border-color:var(--blue)}
+main{padding-bottom:40px}
+.intro,article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px;padding:clamp(20px,3vw,40px);background:linear-gradient(115deg,var(--panel),var(--tint))}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(25px,2.55vw,37px);line-height:1.35;margin:12px 0}
+h1 span{display:block;font-size:.76em}
+.kicker,figcaption{color:var(--blue);font-weight:650}
+p,small,footer{color:var(--soft)}
+figure{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:4em 1fr 4em;align-items:center;gap:10px}
+.bar div{background:var(--line);border-radius:6px}
+.bar i{display:block;height:12px;border-radius:6px;background:#6489ed}
+.bar b{text-align:right}
+.controls,.company,.links{display:flex;align-items:center;gap:10px}
+.controls,.links{justify-content:space-between;flex-wrap:wrap}
+.controls{margin:24px 0 14px}
+h2{font-size:21px}
+select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+#reports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+article{display:flex;flex-direction:column;gap:15px;scroll-margin:16px}
+.company strong{font-size:18px}
+.company small{margin-left:auto;font-size:13px}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 0;border-block:1px solid var(--line)}
+.metrics b{display:block;font-size:21px}
+.metrics span{font-size:14px;color:var(--up)}
+.metrics .negative{color:var(--down)}
+h3{font-size:18px;line-height:1.5;margin-bottom:6px}
+.links{margin-top:auto;font-size:14px}
+.links a:hover{text-decoration:underline}
+footer{margin-top:20px;font-size:14px}
+@media(max-width:1120px){#reports{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.intro,#reports{grid-template-columns:1fr}.intro{gap:20px}article{padding:16px}.controls h2{font-size:18px}select{font-size:13px}}
+@media(max-width:400px){.company{gap:6px}.company strong{font-size:16px}.company small{font-size:12px}.metrics b{font-size:19px}}
+</style></head><body>
+<main>
+<section class="intro"><div>
+<div class="kicker">美股财报　/　2026 年第四季度发布</div>
+<h1>谁把增长变成了利润？<span>九家科技巨头的财报答卷</span></h1>
+<p>每卖出 100 美元的产品或服务，美光留下约 83 美元营业利润，英伟达约 67 美元。另一边，Meta 营收增长 26%，营业利润却下降 37%。从存储芯片到社交广告，差距是怎么拉开的？</p>
+</div><figure><figcaption>本期营业利润率前四名</figcaption><div id="chart"></div></figure></section>
+<div class="controls"><h2>九家公司逐家看</h2><select id="order" aria-label="财报排序"><option value="date">按报告期末排序</option><option value="growth">营收增速从高到低</option><option value="margin">营业利润率从高到低</option><option value="profit">营业利润从高到低</option></select></div>
+<div id="reports"></div>
+<footer>数据截至 2026 年 12 月 28 日，选取本季度发布的最新单季财报。卡片日期为报告期末，各公司财年不同。金额单位为亿美元，采用美国通用会计准则（GAAP）。同比与上年同期比较，营业利润率为营业利润除以营收。苹果、博通的第四财季数据以全年减去前三季累计值计算。点击“财报原文”可查看 SEC 申报附件。</footer>
+</main>
+<script>
+// SEC company facts in USD millions: ticker, period end, sales and operating income (current, prior year), filing.
+const facts=[["MU", "2026-12-03", 63613, 13643, 52763, 6136, "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.html"],
+["AVGO", "2026-11-01", 35442, 18015, 19436, 7508, "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.html"],
+["NVDA", "2026-10-25", 115844, 57006, 77520, 36010, "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html"],
+["AAPL", "2026-09-26", 114477, 102466, 35631, 32427, "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.html"],
+["AMZN", "2026-09-30", 201944, 180169, 28076, 17422, "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/0001018724-26-000038-index.html"],
+["MSFT", "2026-09-30", 92279, 77673, 45915, 37961, "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/0001193125-26-436122-index.html"],
+["GOOGL", "2026-09-30", 127577, 102346, 40576, 31228, "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.html"],
+["TSLA", "2026-09-30", 28046, 28095, 718, 1624, "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/0001628280-26-066738-index.html"],
+["META", "2026-09-30", 64601, 51242, 12988, 20535, "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.html"]]
+const reviews={
+ MU:['美光科技','营收翻了两番多，利润率还能走多高？','毛利率从上年同期的 56.0% 升至 86.7%，营业利润率也从 45.0% 升至 82.9%。下一季要看的是，存储产品售价能否继续跑赢单位成本。'],
+ AVGO:['博通','营收接近翻倍，营业利润增长更快','新增的 174 亿美元营收带来了约 119 亿美元新增营业利润。营业利润率从 41.7% 升至 54.8%。接下来值得拆开看半导体和软件各自贡献了多少增长。'],
+ NVDA:['英伟达','营收翻倍后，每百美元多赚近 4 美元','毛利率从 73.4% 升至 74.8%，营业利润率从 63.2% 提升至 66.9%。收入扩大后，研发和销售等费用占营收的比重下降，进一步放大了利润增长。'],
+ AAPL:['苹果','营收增长两位数，利润率略有回落','每 100 美元营收带来的营业利润从 31.6 美元降至 31.1 美元。营业利润仍增加约 32 亿美元，但增速落后营收。下一季可对照服务收入占比和产品毛利率。'],
+ AMZN:['亚马逊','营业利润大涨六成，净利润为何反而下降？','AWS 销售额增长 39.3%，公司营业利润率从 9.7% 升至 13.9%。去年同期的 Anthropic 投资贡献了 95 亿美元税前收益，抬高了净利润的比较基数。','https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx'],
+ MSFT:['微软','毛利率下滑，营业利润率却接近五成','毛利率从 69.0% 降至 67.8%，但毛利与营业利润之间的费用只增加约 10 亿美元，同期营收增加约 146 亿美元。费用增幅较小，抵消了毛利率下滑。'],
+ GOOGL:['谷歌','主业多赚 93 亿美元，净利润为何少了 85 亿？','营业利润率从 30.5% 升至 31.8%。公司在电话会上解释，其他收支净额为负 82 亿美元，主要来自 SpaceX 投资的未实现亏损。这部分波动计入净利润，不计入营业利润。','https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx'],
+ META:['Meta','一笔 99 亿美元的诉讼费用改变了利润走势','营业利润率从 40.1% 降至 20.1%。仅把本季诉讼费用加回作对照，营业利润约为 229 亿美元，高于上年同期的 205 亿美元。这项测算有助于区分诉讼影响与日常经营变化。','https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/'],
+ TSLA:['特斯拉','毛利增加，为什么营业利润少了一半？','毛利同比增加约 4.4 亿美元，但毛利与营业利润之间的费用增加约 13.5 亿美元。营收几乎持平时，新增毛利不足以覆盖这部分支出，营业利润率降至 2.6%。']
+}
+const reports=facts.map(([code,date,sales,last,profit,prior,url])=>({code,date,sales,profit,url,growth:sales/last-1,change:profit/prior-1,margin:profit/sales}))
+const pct=n=>(100*n).toFixed(1)+'%'
+const metrics=(label,value,change)=>`<div><small>${label}（亿美元）</small><b>${(value/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="${change<0?'negative':''}">同比 ${change>0?'+':''}${pct(change)}</span></div>`
+document.querySelector('#chart').innerHTML=[...reports].sort((a,b)=>b.margin-a.margin).slice(0,4).map(r=>`<a class="bar" href="#${r.code}">${reviews[r.code][0]}<div><i style="width:${pct(r.margin)}"></i></div><b>${pct(r.margin)}</b></a>`).join('')
+const order=document.querySelector('#order')
+function render(){
+ const key=order.value
+ document.querySelector('#reports').innerHTML=[...reports].sort((a,b)=>key==='date'?b.date.localeCompare(a.date):b[key]-a[key]).map(r=>{
+ const [name,title,analysis,source]=reviews[r.code]
+ return `<article id="${r.code}"><div class="company">${marketLogo(r.code)}<strong>${name}</strong>${r.code}<small>${r.date}</small></div>
+ <div class="metrics">${metrics('营收',r.sales,r.growth)}${metrics('营业利润',r.profit,r.change)}</div>
+ <div><h3>${title}</h3><p>${analysis}</p></div>
+ <div class="links"><small>营业利润率 ${pct(r.margin)}</small>${source?`<a href="${source}" target="_blank" rel="noopener">公司说明 ↗</a>`:''}<a href="${r.url}" target="_blank" rel="noopener">财报原文 ↗</a></div></article>`
+ }).join('')
+}
+order.onchange=render
+render()
+</script></body></html>

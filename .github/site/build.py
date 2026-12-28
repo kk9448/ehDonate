@@ -394,7 +394,9 @@ def with_navigation(name, html):
         return html.replace('</style>', 'body{max-width:720px;width:94%;padding-inline:0}</style>', 1)
     if name not in market_names:
         return html
-    if name in ('holdings.html', 'institutions.html'):
+    if name == 'earnings.html':
+        marker = '<main>'
+    elif name in ('holdings.html', 'institutions.html'):
         html, count = re.subn(r'<nav>.*?</nav><div class="market-links">.*?</div>', '', html, count=1)
         assert count == 1
         marker = '<main>'
