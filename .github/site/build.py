@@ -400,6 +400,8 @@ def with_navigation(name, html):
     css = shell_css
     if name == 'flash.html':
         css += """
+html[data-theme=light]{background:#f2f5fb}
+html[data-theme=dark]{background:#121a27}
 [data-theme=dark] body{color:#e5edf6;--line:#334155;--blue:#72cdf7}
 [data-theme=dark] :is(section,article,.ticker,dialog,.box,dialog header,#tabs){background:#1b2738;color:#e5edf6;border-color:#334155}
 [data-theme=dark] :is(#track,.soft,small,time){color:#b4c3d7}
@@ -446,6 +448,7 @@ for issue in missing:
 if missing:
     raise SystemExit(1)
 
+shutil.copyfile(Path(__file__).with_name('flash-zh.json'), output / 'repo-media/flash-zh.json')
 manifest = {
     "revision": revision,
     "files": {p.relative_to(output).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
