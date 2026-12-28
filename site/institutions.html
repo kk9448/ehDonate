@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="source-revision" content="0f7fdc491f1b4a0f44ae3d243a6fa3875acbb84f">
+<meta name="source-revision" content="db01db1777ea701636f353946695b141c31619f3">
 <title>机构持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
@@ -163,7 +163,7 @@ function mode(){
  $('#compare').href=common?'#funds':'/common.html'
  $('#compare').textContent=common?'返回机构持仓 →':'比较共同重仓 →'
  $('#sort').innerHTML=(common?['持有机构数','合计市值','股票代码']:['默认顺序','市值从高到低','持仓数从多到少','市值环比降序','前五集中度降序']).map(x=>'<option>'+x+'</option>').join('')
- $('#search').value=common?'':new URLSearchParams(location.search).get('cusip')||''
+ $('#search').value=common?'':new URLSearchParams(location.search).get('fund')||new URLSearchParams(location.search).get('cusip')||''
  render()
 }
 function render(){
