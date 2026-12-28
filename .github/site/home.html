@@ -155,7 +155,17 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @container(max-width:635px){.mag7-panel a{grid-template-columns:32px 1fr 80px 65px;gap:4px;font-size:15px;padding:8px 0}.mag7-panel small{font-size:11px}}
 @container(max-width:525px){.mag7-panel a{grid-template-columns:24px 1fr 63px 52px;font-size:13px;gap:2px}.mag7-panel small{font-size:10px}}
 }
-@media(min-width:1038px) and (max-width:1216px){.mag7-panel a{min-height:51.25px}}</style></head>
+@media(min-width:1038px) and (max-width:1216px){.mag7-panel a{min-height:51.25px}}
+.briefs h2 a{margin-left:auto;gap:8px}
+.briefs .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.briefs .card{display:flex;gap:15px;align-items:center}
+.briefs .card svg{flex:none;width:24%;height:auto;color:#3965c8;background:#edf3ff;border-radius:12px;fill:#4776e347}
+.briefs .card:nth-child(2) svg{background:#e3f6f3;color:#118e84}
+.briefs .card:nth-child(3) svg{background:#f2eefe;color:#7954c9;fill:#9168e669}
+.briefs h3{font-size:17px;margin:0 0 6px}
+.briefs p{font-size:14px;line-height:1.65;margin:0}
+@media(max-width:1100px){.briefs .grid{grid-template-columns:1fr}.briefs .card svg{max-width:96px}}
+</style></head>
 <body>
 <header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/holdings.html">名人持仓</a><a href="#guides">教程</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a>{{theme_button}}
 </nav></header>
@@ -243,6 +253,13 @@ syncTheme();new MutationObserver(syncTheme).observe(document.documentElement,{at
 })}
 </script>
 </div>
+<section class="briefs">
+<h2><svg viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v14h16v-8M8 16l1-4L19 2l3 3-10 10Z"/></svg>市场短文<a class="meta" href="/nasdaq.html">全部短文</a></h2>
+<div class="grid">
+<a class="card" href="/nasdaq-3.html"><svg viewBox="0 0 100 80" aria-hidden="true"><circle cx="39" cy="40" r="26"/><circle cx="62" cy="40" r="26"/></svg><div><h3>纳指和标普，持仓重叠多少？</h3><p>把两只基金的持仓放在一起，看看同一家公司占了多少权重。</p></div></a>
+<a class="card" href="/nasdaq-7.html"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M10 16H90" stroke-dasharray="4 6"/><path d="M10 16L30 34L37 29L54 65L70 42L78 46L92 28" fill="none" stroke-width="5"/></svg><div><h3>跌了三成，涨三成能回本吗？</h3><p>从一笔 100 元的投资出发，算一算下跌后需要多大的涨幅才能回到起点。</p></div></a>
+<a class="card" href="/nasdaq-5.html"><svg viewBox="0 0 100 80" aria-hidden="true"><rect x="16" y="33" width="14" height="32" rx="3"/><rect x="42" y="15" width="14" height="50" rx="3"/><rect x="68" y="24" width="14" height="41" rx="3"/></svg><div><h3>选 ETF，除了费率还看什么？</h3><p>用一次买卖拆开交易成本，看看报价中的买卖价差会如何影响实际支出。</p></div></a>
+</div></section>
 <div class="library"><section><h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>学习系列<button data-read="courses">全部系列 →</button></h2><div class="series"><button class="card" data-read="book0"><span class="book" aria-hidden="true"><b>纳指与标普<br>从入门到持有<em>指数构成 · 产品 · 费用</em></b><svg viewBox="0 0 100 105"><g transform="rotate(9 55 52)"><rect x="15" y="9" width="66" height="79" rx="5" fill="#172943" stroke="#c3a267"/><path d="M21 12v73M30 55l11-15 7 6 18-23m-9 1 9-1-1 9" stroke="#f5d18b"/><path d="M31 64h31m-31 7h20" stroke="white"/></g><rect x="41" y="67" width="48" height="24" rx="5" fill="#ffffffe0" stroke="#c79845"/><path d="M52 83v-5m10 5V73m10 10v-8" stroke="#39547e" stroke-width="5"/></svg></span><span class="meta"><strong>纳指与标普</strong></span><small>指数构成 · 产品 · 费用</small></button>
 <button class="card" data-read="book1"><span class="book" aria-hidden="true"><b>第一次买美股<br>从哪里开始？<em>账户 · 订单 · 成交</em></b><svg viewBox="0 0 100 105"><g fill="url(#metal)" stroke="#ab9266" stroke-width="1"><path d="M6 32 51 6 96 32zM11 35h80v6H11zM11 79h80v6H11zM6 86h90v6H6z"/><rect x="17" y="41" width="11" height="38"/><rect x="36" y="41" width="11" height="38"/><rect x="55" y="41" width="11" height="38"/><rect x="74" y="41" width="11" height="38"/></g><circle cx="51" cy="23" r="5" fill="#c19a5a"/></svg></span><span class="meta"><strong>美股从 0 到 1</strong></span><small>账户 · 订单 · 成交</small></button>
 <button class="card" data-read="book2"><span class="book" aria-hidden="true"><b>加密货币<br>从 0 到 1<em>钱包 · 网络 · 转账</em></b><svg viewBox="0 0 100 105"><g transform="rotate(13 52 45)"><circle cx="52" cy="45" r="37" fill="url(#metal)" stroke="#c49a54" stroke-width="3"/><circle cx="52" cy="45" r="30" fill="#fff9" stroke="#d5ad64"/><text x="52" y="62" text-anchor="middle" font-size="48" font-weight="900" fill="#d39327">₿</text></g><path d="m76 47-17 28 17 10 17-10z" fill="#7d90b8"/><path d="m76 47 17 28-17 10z" fill="#354971"/><path d="m59 79 17 10 17-10-17 20z" fill="#ac8656"/></svg></span><span class="meta"><strong>加密从 0 到 1</strong></span><small>钱包 · 网络 · 转账</small></button>
