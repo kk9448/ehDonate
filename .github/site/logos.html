@@ -1,0 +1,37 @@
+<style>
+.security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
+.security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo.fund{width:42px;height:42px;font-size:13px}
+td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
+.legend .security-logo{margin-right:4px}
+.brand .security-logo{width:36px;height:36px}
+@media(max-width:800px){#tabs .security-logo{width:24px;height:24px}.security-logo.fund{width:34px;height:34px}}
+</style>
+<script>
+const marketLogo=(()=>{
+  const local=new Set({{logos}})
+  const funds=new Map(Object.entries({
+    '伯克希尔·哈撒韦':'BRK-B','喜马拉雅资本':'himalaya','ARK Invest':'ark-invest.com',
+    '桥水基金':'bridgewater.com','索罗斯基金':'sorosfundmgmt.com','Pershing Square':'PS',
+    'Tiger Global':'tigerglobal.com','Citadel':'citadel.com','盖茨基金':'gatesfoundation.org',
+    '高瓴资本':'hillhouseinvestment.com','Coatue':'coatue.com','Lone Pine':'lonepinecapital.com',
+    '文艺复兴科技':'rentec.com','千禧管理':'mlp.com','Viking Global':'vikingglobal.com'
+  }))
+  // Private managers without a verified mark use a distinct monogram.
+  const initials=new Map([
+    ['H&H International',['H&H','#223e69']],['Duquesne',['DU','#00655a']],
+    ['Appaloosa',['AP','#723552']],['Third Point',['TP','#354ea1']],
+    ['Baupost Group',['BG','#565331']],['景林资产',['景林','#216a46']],
+    ['Situational Awareness',['SA','#243544']],['Scion Asset Management',['SAM','#672e40']]
+  ])
+  return (value,fund=false)=>{
+    const name=String(value)
+    const code=fund?funds.get(name):name.replace(/^BRK\.([AB])$/, 'BRK-$1')
+    const [text,color]=(fund && initials.get(name)) || [name.slice(0,2),'#354868']
+    const src=local.has(code)?'/repo-media/logos/'+code+'.png':
+      (!fund && /^[A-Z][A-Z0-9.-]{0,9}$/.test(code)?'https://images.financialmodelingprep.com/symbol/'+code+'.png':'')
+    const image=src?'<img alt="" loading="lazy" referrerpolicy="no-referrer" src="'+src+'" onerror="this.remove()">':''
+    return '<span class="security-logo'+(fund?' fund':'')+'" aria-hidden="true" style="background:'+color+';color:white">'+text.replace(/[<>&]/g,c=>'&#'+c.charCodeAt(0)+';')+image+'</span>'
+  }
+})()
+</script>

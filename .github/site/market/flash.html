@@ -13,7 +13,7 @@
 <footer>新闻时间为北京时间。日历来自美国经济分析局。</footer>
 <script>
 const $=x=>document.getElementById(x),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),names={NVDA:'英伟达',MSFT:'微软',AVGO:'博通',MU:'美光科技',AAPL:'苹果',AMZN:'亚马逊',GOOGL:'谷歌',META:'Meta',TSLA:'特斯拉',SPY:'标普 ETF',QQQ:'QQQ','^DJI':'道琼斯'},paths=['M4 3h16v18H4zM8 8h8M8 12h8M8 16h5','M2 9l10-6 10 6H2M5 11v7m7-7v7m7-7v7M2 21h20','M3 21h18M6 17V9m6 8V3m6 14v-6','M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zM12 9v3M6 15v-3h12v3','M3 21h18M5 21V3h10v18m0-12h5v12M8 7h3m-3 4h3m-3 4h3','M1 12Q12 -3 23 12Q12 27 1 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0','M3 5h18v16H3zM3 10h18M8 2v5m8-5v5M8 14h2m4 0h2m-8 4h2','M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6']
-const ico=i=>'<svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',logo=t=>t==='MSFT'?'<i class="ms"></i>':'<i style="background:'+({NVDA:'#78ad00',AVGO:'#cf0038',MU:'#151929',AMZN:'#ff7200',META:'#1674ee',TSLA:'#ce3042',GOOGL:'#4285f4',AAPL:'#303542',QQQ:'#182864','^DJI':'#0781be'}[t]||'#4564c1')+';color:white">'+({META:'∞',AMZN:'a',AVGO:'∿',GOOGL:'G','^DJI':'DJI',QQQ:'QQQ'}[t]||t.slice(0,2))+'</i>'
+const ico=i=>'<svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',logo=marketLogo
 const dt=t=>new Date(t*1000+28800000).toISOString().slice(5,16).replace('-','/').replace('T',' '),openLink=(url,title)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(title)+'</a>'
 let d,mode=0,symbol='',limit=20,watch=JSON.parse(localStorage.getItem('flashwatch')||'[]')
 const tabs=['快讯','宏观','财报','赛道','公司','观察'],labels=['美股快讯','宏观与美联储','科技财报','半导体赛道','公司与产业','我的观察']

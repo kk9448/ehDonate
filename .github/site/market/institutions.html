@@ -75,7 +75,7 @@ function render(){
  const count=a=>Object.keys(a.w).length
  const rows=[...m.values()].filter(a=>count(a)>1&&[label(a.r),...a.r.slice(0,3),...Object.keys(a.w).map(i=>cards[i].person+cards[i].fund+en[i])].join(' ').toLowerCase().includes(query)).sort((a,b)=>k===2?a.r[0].localeCompare(b.r[0]):(!k&&count(b)-count(a))||b.v-a.v)
  $('#count').textContent=rows.length+' 只证券'
- grid.innerHTML=rows.length?`<table><thead><tr><th>共同持有证券</th><th>机构数</th>${cards.map(c=>'<th>'+esc(c.fund)+' 仓位</th>').join('')}<th>合计市值</th></tr></thead><tbody>${rows.map(a=>'<tr><td>'+esc(a.r[0])+' · '+esc(label(a.r))+'</td><td>'+count(a)+'</td>'+cards.map((c,i)=>'<td>'+(a.w[i]!=null?a.w[i].toFixed(2)+'%':'—')+'</td>').join('')+'<td>'+cash(a.v)+'</td></tr>').join('')}</tbody></table>`:'没有匹配的共同持仓'
+ grid.innerHTML=rows.length?`<table><thead><tr><th>共同持有证券</th><th>机构数</th>${cards.map(c=>'<th>'+esc(c.fund)+' 仓位</th>').join('')}<th>合计市值</th></tr></thead><tbody>${rows.map(a=>'<tr><td>'+marketLogo(a.r[0])+esc(a.r[0])+' · '+esc(label(a.r))+'</td><td>'+count(a)+'</td>'+cards.map((c,i)=>'<td>'+(a.w[i]!=null?a.w[i].toFixed(2)+'%':'—')+'</td>').join('')+'<td>'+cash(a.v)+'</td></tr>').join('')}</tbody></table>`:'没有匹配的共同持仓'
  return
  }
  const score=c=>[0,totalOf(c.now),c.now.rows.length,totalOf(c.now)/totalOf(c.prev),totalOf({rows:c.now.rows.slice(0,5)})/totalOf(c.now)][k]
@@ -94,16 +94,16 @@ function render(){
   const weight=r=>100*r[3]/total
   const article=document.createElement('article')
   article.style.setProperty('--accent',['#91a9ff','#b49aff','#48c9c7'][idx%3])
-  article.innerHTML=`<div class="who"><div class="bank"><svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round"><path d="M2 9L12 3L22 9ZM5 11V19M12 11V19M19 11V19M2 21H22"/></svg></div><div><h2>${esc(idx===0?'伯克希尔':fund)}</h2><small>${esc(en[idx]||fund)}</small></div><span class="tag">${style}</span></div>
+  article.innerHTML=`<div class="who">${marketLogo(fund,true)}<div><h2>${esc(idx===0?'伯克希尔':fund)}</h2><small>${esc(en[idx]||fund)}</small></div><span class="tag">${style}</span></div>
   <div class="stats"><div><small>13F 股票 / ETF</small><b>${cash(total)}</b></div><div><small>持仓数</small><b>${now.rows.length} <small>项</small></b></div><div><small>市值环比</small><b>${pct(100*(total/totalOf(prev)-1))}</b></div></div>
   <div class="line"><b>前五重仓</b><div><small>仓位 / 申报价值</small></div><span><small>股数变化</small></span></div>
-  ${now.rows.slice(0,5).map(r=>`<div class="line"><div class="who"><b class="stock">${esc(r[0].slice(0,2))}</b><div><b>${esc(r[0].replace('BRK-B','BRK.B'))}</b><small>${esc(label(r))}</small></div></div><div><b>${weight(r).toFixed(2)}%</b><small>${cash(r[3])}</small><i><u style="width:${100*r[3]/now.rows[0][3]}%"></u></i></div><span class="${diff(r)>0?'up':diff(r)<0?'down':''}">${!old.has(r[2])?'新建':diff(r)?pct(100*diff(r)/old.get(r[2])):'不变'}</span></div>`).join('')}
+  ${now.rows.slice(0,5).map(r=>`<div class="line"><div class="who">${marketLogo(r[0])}<div><b>${esc(r[0].replace('BRK-B','BRK.B'))}</b><small>${esc(label(r))}</small></div></div><div><b>${weight(r).toFixed(2)}%</b><small>${cash(r[3])}</small><i><u style="width:${100*r[3]/now.rows[0][3]}%"></u></i></div><span class="${diff(r)>0?'up':diff(r)<0?'down':''}">${!old.has(r[2])?'新建':diff(r)?pct(100*diff(r)/old.get(r[2])):'不变'}</span></div>`).join('')}
   <small>季度调仓　</small>${summary.replace('新列','新建').replace('增加','增持').replace('减少','减持').replace(/ · 持平.*/,'').replace('退出','清仓')}
   <div class="foot"><b>◉　${esc(person)}</b><button>完整持仓 →</button></div>`
   article.querySelector('button').onclick=()=>{
    $('#detail h2').textContent=fund+' · '+now.end
    $('#detail p').textContent='对比 '+prev.end+'，退出仅表示本期未列示。'
-   $('#detail tbody').innerHTML=all.map(r=>`<tr><td>${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
+   $('#detail tbody').innerHTML=all.map(r=>`<tr><td>${marketLogo(r[0])}${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
    $('#detail').showModal()
    $('.scroll').scrollTop=0
   }
@@ -125,7 +125,7 @@ function render(){
  if(![c.fund,c.en,c.person].join(' ').toLowerCase().includes(query))continue
  const el=document.createElement('article')
  el.style.setProperty('--accent','#8494b3')
- el.innerHTML='<div class="who"><h2>'+esc(c.fund)+'</h2><span class="tag">'+esc(c.style)+'</span></div><small>'+esc(c.person)+'</small><div class="stats"><b>本季缺少报告</b></div><p>截至 '+date+' 未收录本季 13F 报告。缺报不代表清仓，未计入共同持仓比较。</p>'
+ el.innerHTML='<div class="who">'+marketLogo(c.fund,true)+'<h2>'+esc(c.fund)+'</h2><span class="tag">'+esc(c.style)+'</span></div><small>'+esc(c.person)+'</small><div class="stats"><b>本季缺少报告</b></div><p>截至 '+date+' 未收录本季 13F 报告。缺报不代表清仓，未计入共同持仓比较。</p>'
  grid.append(el)
  }
  $('#count').textContent=grid.children.length+' 家';if(!grid.children.length)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'

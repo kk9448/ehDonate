@@ -17,7 +17,7 @@ const $=id=>document.getElementById(id),companies=[
 ['特斯拉','TSLA','Tesla','电动汽车、储能与自动驾驶','T','#c63442'],
 ['伯克希尔','BRK.B','Berkshire Hathaway','保险、实业与股权投资','BR','#475584'],
 ['软银','9984.T','SoftBank Group','日本上市公司 · 科技投资与愿景基金','99','#526383']]
-const icon=c=>'<i style="--bg:'+c[5]+'">'+c[4]+'</i>',cash=n=>'$'+(n/1e8).toFixed(2)+' 亿',pct=n=>n.toFixed(2)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
+const icon=c=>marketLogo(c[1]),cash=n=>'$'+(n/1e8).toFixed(2)+' 亿',pct=n=>n.toFixed(2)+'%',esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;')
 let cards,date,stats
 function render(){
 if(!stats)return

@@ -57,16 +57,16 @@ function render(){
    const start=sum
    sum+=weight(r)
    stops.push(colors[i]+' '+start+'% '+sum+'%')
-   return '<div><span><i style="background:'+colors[i]+'"></i>'+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
+   return '<div><span><i style="background:'+colors[i]+'"></i>'+marketLogo(r[0])+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
   }).join('')
   const article=document.createElement('article')
-  article.innerHTML=`<div class="who"><div class="avatar">${esc(person.split('·').pop()[0])}</div><div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
+  article.innerHTML=`<div class="who">${marketLogo(fund,true)}<div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
   <div class="chart"><div class="ring" style="background:conic-gradient(${stops.join(',')},#364560 0)"><div>${sum.toFixed(1)}%<small>前五占比</small></div></div><div class="legend">${list}</div></div>
   <div class="foot">${summary}<button>持仓详情 →</button></div><br><small>截至 ${esc(now.end)} · 申报 ${esc(now.filed)}</small>`
   article.querySelector('button').onclick=()=>{
    $('#detail h2').textContent=fund+' · '+now.end
    $('#detail p').textContent='对比 '+prev.end+'，退出仅表示本期未列示。'
-   $('tbody').innerHTML=all.map(r=>`<tr><td>${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
+   $('tbody').innerHTML=all.map(r=>`<tr><td>${marketLogo(r[0])}${esc(label(r))}<small>${esc(r[0])} · ${esc(r[1])}</small></td><td>${num(r[3])}</td><td>${weight(r).toFixed(2)}%</td><td>${num(r[4])}</td><td class="${diff(r)>0?'up':diff(r)<0?'down':''}">${kind(r)} ${num(Math.abs(diff(r)))}</td></tr>`).join('')
    $('#detail').showModal()
    $('.scroll').scrollTop=0
   }

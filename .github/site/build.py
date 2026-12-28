@@ -382,6 +382,10 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
 """
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
+logo_dir = Path(__file__).with_name('logos')
+shutil.copytree(logo_dir, output / 'repo-media/logos')
+logo_html = Path(__file__).with_name('logos.html').read_text().replace(
+    '{{logos}}', json.dumps(sorted(p.stem for p in logo_dir.glob('*.png'))))
 # Keep the original content widths for calendars and reading pages.
 def with_navigation(name, html):
     if re.fullmatch(r'nasdaq-\d+\.html', name):
@@ -424,6 +428,8 @@ html[data-theme=dark]{background:#121a27}
     script = theme_init.removeprefix('<script>').removesuffix('</script>')
     shell = (f'<style>{css}</style><div id="site-shell">{site_header}{site_tabs}</div>'
              f'<script>(()=>{{if(!document.documentElement.classList.contains("embedded")){{\n{script}\n{theme_events}\n}}}})()</script>')
+    if 'marketLogo' in html:
+        shell += logo_html
     if marker not in html:
         raise ValueError(f'Missing navigation insertion point in {name}')
     return html.replace(marker, shell + ('' if marker.startswith('<nav') else marker), 1)
