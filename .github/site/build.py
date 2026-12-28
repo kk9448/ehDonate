@@ -384,6 +384,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
 logo_dir = Path(__file__).with_name('logos')
 shutil.copytree(logo_dir, output / 'repo-media/logos')
+shutil.copytree(Path(__file__).with_name('portraits'), output / 'repo-media/portraits')
 logo_html = Path(__file__).with_name('logos.html').read_text().replace(
     '{{logos}}', json.dumps(sorted(p.stem for p in logo_dir.glob('*.png'))))
 # Keep the original content widths for calendars and reading pages.

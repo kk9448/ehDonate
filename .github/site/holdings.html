@@ -12,21 +12,46 @@ p,small,footer,.foot{color:var(--soft)}small,.foot,footer{font-size:13px}
 button,input{font:inherit;border:1px solid var(--line);background:#19263c;border-radius:10px;color:inherit;padding:10px 14px;min-width:0}button{cursor:pointer;background:#365ddd;border-color:#567afa}button:hover{background:#4970ef}button:disabled{opacity:.55}input{width:260px}input::placeholder{color:var(--soft)}
 #grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 article,dialog{background:#19253b;color:inherit;border:1px solid var(--line);border-radius:19px;padding:clamp(14px,1.5vw,24px)}
-article:hover{border-color:var(--blue)}.avatar{border-radius:50%;display:grid;place-items:center;width:48px;height:48px;background:linear-gradient(145deg,#617cde,#2c458b);font-size:22px;font-family:serif}
-article:nth-child(2) .avatar{background:linear-gradient(135deg,#cd925a,#99573e)}article:nth-child(3) .avatar{background:linear-gradient(135deg,#44a499,#20616e)}
+article:hover{border-color:var(--blue)}#grid .portrait{width:48px;height:48px}
+.portrait{display:block;width:44px;height:44px;flex:none;border-radius:50%;background-repeat:no-repeat;background-color:#fff}
+.buffett{background-image:url(/repo-media/portraits/buffett.jpg);background-size:300%;background-position:50% 25%}
+.duan{background-image:url(/repo-media/portraits/duan.jpg);background-size:295%;background-position:35% 4%}
+.li{background-image:url(/repo-media/portraits/li.jpg);background-size:128%;background-position:55% 0}
+#more{margin-top:32px}
+#more h2{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+#more small{font-weight:400;font-size:14px}
+#people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.investor{background:#19253b;color:inherit;border:1px solid var(--line);border-radius:18px;padding:17px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.investor:hover,.investor:focus-visible{border-color:var(--blue);text-decoration:none}
+.investor .who{margin-bottom:auto;padding-bottom:10px}
+.investor .who div{overflow-wrap:anywhere}
+.investor small{display:block}
+.investor .who::after{content:'→';margin-left:auto;color:var(--blue)}
+.metric{display:flex;gap:8px;align-items:baseline;justify-content:space-between;font-variant-numeric:tabular-nums}
+.metric b{text-align:right;overflow-wrap:anywhere}
+.metric em{font-style:normal;color:var(--blue)}
+.metric small{white-space:nowrap}
+.metric b small{display:inline}
+html[data-theme=light] body #people .investor{background:white;color:#202838}
+html[data-theme=light] .ring div{background:white}
+@media(max-width:1270px){#people{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:960px){#people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#people{grid-template-columns:1fr;gap:12px}#grid .portrait{width:36px;height:36px}}
 h2{font-size:19px}.money{margin-left:auto;text-align:right}.money b{display:block;font-size:18px}
 .chart{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:6%;padding:26px 0;margin:20px 0;border-block:1px solid var(--line)}
 .ring{aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.ring div{display:grid;align-content:center;text-align:center;width:69%;aspect-ratio:1;background:#19253b;border-radius:50%;font-size:clamp(16px,1.6vw,26px);font-weight:700}.ring small{font-weight:400}
 .legend div{gap:5px;margin:8px 0;font-size:14px}.legend i{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:6px}.legend b{margin-left:auto}.foot{flex-wrap:wrap}.foot button{padding:0;background:none;border:0;color:var(--blue);font-weight:650;font-size:15px}
 footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,840px);max-height:86vh}dialog::backdrop{background:#030919bd}dialog .bar{margin:0 0 12px}.scroll{overflow:auto;max-height:60vh}table{border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:10px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{position:sticky;top:0;background:#22324c}td small{display:block}.up{color:#59d9bc}.down{color:#ff9696}
 @media(max-width:1180px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:790px){#grid{grid-template-columns:1fr}.tools{width:100%;flex-wrap:nowrap}input{flex:1;width:0}.bar{margin-top:18px}.who{gap:7px}.avatar{width:36px;height:36px}.money b,h2{font-size:16px}.legend div{font-size:13px}.chart{padding:15px 0;margin:14px 0}small{font-size:12px}}
+@media(max-width:790px){#grid{grid-template-columns:1fr}.tools{width:100%;flex-wrap:nowrap}input{flex:1;width:0}.bar{margin-top:18px}.who{gap:7px}.money b,h2{font-size:16px}.legend div{font-size:13px}.chart{padding:15px 0;margin:14px 0}small{font-size:12px}}
 </style><style>.market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}.market-links a:hover{background:#638ffe33}@media(max-width:600px){.market-links{gap:6px}.market-links a{padding:6px 8px;font-size:13px}}</style></head>
 <body><main>
 <nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav><div class="market-links"><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">科技巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div>
 <div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
 <div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
-<div id="grid"></div><p id="status" role="status">正在读取持仓…</p>
+<div id="grid"></div>
+<section id="more" hidden><h2>更多投资人 <small id="period"></small></h2><div id="people"></div></section>
+<p id="status" role="status">正在读取持仓…</p>
 <footer>来源为 <a href="https://13f.info/">13f.info</a> 汇总的 <a href="https://www.sec.gov/about/forms/form13f.pdf">SEC Form 13F</a>。金额按季末美元市值计算，源表以千美元为单位。排除期权和本金类记录，按 CUSIP 区分不同股类。灰色表示其余持仓。<br>
 增减按相邻季度申报股数比较，未调整拆股、合并等公司行动，不能据此推断实际交易。披露通常可滞后 45 天，不包括完整资产及空头。<br>
 服务器每日检查，页面每 15 分钟读取最新快照。若数据源异常或发现需复核的修订，保留上次成功结果。</footer>
@@ -37,7 +62,50 @@ const $=s=>document.querySelector(s), colors=['#4079f7','#9b71e6','#f47572','#ef
 const names={AAPL:'苹果',AXP:'美国运通',KO:'可口可乐',GOOGL:'谷歌 A',GOOG:'谷歌 C',BAC:'美国银行','BRK-B':'伯克希尔 B',PDD:'拼多多',TSLA:'特斯拉',OXY:'西方石油',EWBC:'华美银行'}
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const num=n=>n.toLocaleString('en-US'), label=r=>names[r[0]]||r[0]
-let cards=[]
+const portraits=new Map([['沃伦·巴菲特','buffett'],['段永平','duan'],['李录','li']])
+const funds=new Map([
+ ['ARK Invest','wood'],
+ ['Duquesne','druckenmiller'],
+ ['桥水基金','dalio'],
+ ['索罗斯基金','soros'],
+ ['Pershing Square','ackman'],
+ ['Scion Asset Management','burry'],
+ ['Appaloosa','tepper'],
+ ['Tiger Global','coleman'],
+ ['Third Point','loeb'],
+ ['Baupost Group','klarman'],
+ ['Citadel','griffin'],
+ ['盖茨基金','gates'],
+ ['高瓴资本','zhang'],
+ ['景林资产','jiang'],
+ ['Coatue','laffont'],
+ ['Lone Pine','mandel']
+])
+let cards=[],extra=[]
+function renderInvestors(query){
+ const end=cards[0]?.now.end
+ const people=$('#people')
+ people.replaceChildren()
+ $('#period').textContent='按关联机构查阅 · 截至 '+end
+ funds.forEach((portrait,fund)=>{
+  const c=extra.find(x=>x.fund===fund)
+  if(!c)return
+  const rows=c.now?.end===end?c.now.rows:[]
+  if(query&&![c.person,fund,c.en].join(' ').toLowerCase().includes(query)&&
+    !rows.some(r=>[label(r),...r.slice(0,3)].join(' ').toLowerCase().includes(query)))return
+  const total=rows.reduce((sum,r)=>sum+r[3],0)
+  const first=rows[0]
+  const link=document.createElement('a')
+  link.className='investor'
+  link.href='/institutions.html?fund='+encodeURIComponent(fund)
+  link.innerHTML=`<div class="who"><img class="portrait" alt="" src="/repo-media/portraits/${portrait}.png"><div><b>${esc(c.person)}</b><small>${esc(fund)}</small></div></div>
+   <div class="metric"><small>${first?'首位持仓':'报告状态'}</small><b>${first?esc(first[0].replace('BRK-B','BRK.B'))+'　<em>'+(100*first[3]/total).toFixed(2)+'%</em>':'本期缺少申报'}</b></div>
+   <div class="metric"><small>申报市值</small><b>${first?'$'+(total/1e8).toLocaleString('en-US',{maximumFractionDigits:2})+'亿　<small>'+rows.length+' 项</small>':'—'}</b></div>`
+  people.append(link)
+ })
+ $('#more').hidden=!people.children.length
+}
+
 function render(){
  const query=$('#search').value.trim().toLowerCase()
  const grid=$('#grid')
@@ -60,7 +128,7 @@ function render(){
    return '<div><span><i style="background:'+colors[i]+'"></i>'+marketLogo(r[0])+esc(label(r))+'</span><b>'+weight(r).toFixed(2)+'%</b></div>'
   }).join('')
   const article=document.createElement('article')
-  article.innerHTML=`<div class="who">${marketLogo(fund,true)}<div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
+  article.innerHTML=`<div class="who"><span class="portrait ${portraits.get(person)||''}"></span><div><h2>${esc(person)}</h2><small>${esc(fund)}</small></div><div class="money"><b>$${(total/1e8).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})} 亿</b><small>${now.rows.length} 项持仓</small></div></div>
   <div class="chart"><div class="ring" style="background:conic-gradient(${stops.join(',')},#364560 0)"><div>${sum.toFixed(1)}%<small>前五占比</small></div></div><div class="legend">${list}</div></div>
   <div class="foot">${summary}<button>持仓详情 →</button></div><br><small>截至 ${esc(now.end)} · 申报 ${esc(now.filed)}</small>`
   article.querySelector('button').onclick=()=>{
@@ -83,7 +151,8 @@ function render(){
   article.append(links)
   grid.append(article)
  }
- if(!grid.children.length)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
+ renderInvestors(query)
+ if(!grid.children.length&&$('#more').hidden)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
 }
 async function update(){
  const button=$('#refresh')
@@ -91,10 +160,12 @@ async function update(){
  button.disabled=true
  button.textContent='检查中…'
  try{
-  const data=await (await fetch('/holdings.json',{cache:'no-store'})).json()
+  const read=async url=>(await fetch(url,{cache:'no-store'})).json()
+  const [data,extended]=await Promise.all([read('/holdings.json'),read('/institution-data.json').catch(()=>null)])
+  if(extended?.cards)extra=extended.cards
   cards=data.cards
   render()
-  $('#status').textContent='数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · 本次读取 '+new Date().toLocaleTimeString()
+  $('#status').textContent=(extended?.cards?'':'更多投资人数据暂时无法更新。')+'数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · 本次读取 '+new Date().toLocaleTimeString()
  }catch{$('#status').textContent='无法读取最新快照，请稍后刷新。'}
  finally{button.disabled=false;button.textContent='↻ 刷新数据'}
 }
