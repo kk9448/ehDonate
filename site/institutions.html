@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="source-revision" content="5856074cf32a9347aa885bcce7d3b87e76e6bf56">
+<meta name="source-revision" content="4854356c29c49bec47645e5f543d4c720e4aba9e">
 <title>机构持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
@@ -26,8 +26,8 @@ nav{height:56px}h1{font-size:24px}.bar{margin:14px 0 22px}.tools{margin:18px 0;f
 @media(max-width:790px){#search{flex:1 0 100%}.tools{gap:7px;font-size:13px}.stats b{font-size:15px}.line{font-size:13px}.tag{font-size:11px}.who h2{font-size:15px}article{padding:13px}.stats div+div{padding-left:6px}.line>span{font-size:12px}.line small{font-size:11px}}
 </style><style>article{min-width:0}.who>div:not(.bank):not(.stock){min-width:0;overflow-wrap:anywhere}.line .who small,.line .who b:not(.stock){display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.line{grid-template-columns:minmax(0,1fr) 31% 22%}.line>span{overflow-wrap:anywhere}.stats b{font-size:clamp(13px,1.15vw,17px)}#grid.common{max-height:72vh}#grid.common th{position:sticky;top:0;background:#243450;z-index:2}#grid.common td:first-child,#grid.common th:first-child{position:sticky;left:0;background:#1e2e48;max-width:200px;overflow:hidden;text-overflow:ellipsis}#grid.common th:first-child{z-index:3}#grid.common td:first-child{z-index:1}.who h2{line-height:1.35}</style></head>
 <body><style>
-html:not(.embedded){container-type:inline-size;color-scheme:dark}
-html[data-theme=light]:not(.embedded){color-scheme:light}
+html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
+html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
 html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
 html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 .embedded #site-shell{display:none}
@@ -63,7 +63,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 </svg>
 <span>白天模式</span>
 </button>
-</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">科技巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
 
 const themeKey = 'ehDonate.theme';
 const root = document.documentElement;
@@ -100,6 +100,7 @@ updateThemeButton();
 }})()</script><style>
 .security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
 .security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo img[src$="/AMZN.png"]{background:#232f3e;padding:10%}
 .security-logo.fund{width:42px;height:42px;font-size:13px}
 td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
 .legend .security-logo{margin-right:4px}

@@ -7,8 +7,8 @@
 #updated{display:block;margin:10px 0}
 </style>
 <style>
-html:not(.embedded){container-type:inline-size;color-scheme:dark}
-html[data-theme=light]:not(.embedded){color-scheme:light}
+html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
+html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
 html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
 html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 .embedded #site-shell{display:none}
@@ -32,8 +32,6 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 @media(max-width:440px){#site-shell nav a[href="/#guides"]{display:none}#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
 #site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
-html[data-theme=light]{background:#f2f5fb}
-html[data-theme=dark]{background:#121a27}
 [data-theme=dark] body{color:#e5edf6;--line:#334155;--blue:#72cdf7}
 [data-theme=dark] :is(section,article,.box,#tabs){background:#1b2738;color:#e5edf6;border-color:#334155}
 [data-theme=dark] :is(.soft,small,time){color:#b4c3d7}
@@ -45,7 +43,7 @@ html[data-theme=dark]{background:#121a27}
 </svg>
 <span>白天模式</span>
 </button>
-</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">七巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+</nav></header><div class="market-links"><a href="/">首页</a><a href="/flash.html">美股快讯</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">科技巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
 
 const themeKey = 'ehDonate.theme';
 const root = document.documentElement;
@@ -82,6 +80,7 @@ updateThemeButton();
 }})()</script><style>
 .security-logo{display:inline-grid;place-items:center;flex:none;vertical-align:middle;position:relative;width:30px;height:30px;border-radius:24%;overflow:hidden;background:#fff;color:#354868;font:bold 11px system-ui;box-shadow:inset 0 0 0 1px #8193ac40}
 .security-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;padding:2px;border-radius:inherit}
+.security-logo img[src$="/AMZN.png"]{background:#232f3e;padding:10%}
 .security-logo.fund{width:42px;height:42px;font-size:13px}
 td .security-logo,.legend .security-logo{width:21px;height:21px;margin-right:6px;font-size:9px}
 .legend .security-logo{margin-right:4px}
@@ -117,7 +116,7 @@ const marketLogo=(()=>{
 })()
 </script>
 <header class="top"><nav id="tabs"></nav><div class="flex"><button class="box" id="calendar">事件日历</button></div></header>
-<main><section class="left"><header><h2>频道</h2><small>内容分类</small></header><hr><div id="channels"></div><hr><header><h2>重点公司</h2><button class="blue" onclick="go(4)">全部 →</button></header><div id="companies"></div><div class="extra"><hr><small>研究与实操</small><p><a href="/nasdaq.html">ETF 与指数　→</a></p><p><a href="/institutions.html">机构持仓　→</a></p><a href="/seven.html">七巨头　→</a></div></section>
+<main><section class="left"><header><h2>频道</h2><small>内容分类</small></header><hr><div id="channels"></div><hr><header><h2>重点公司</h2><button class="blue" onclick="go(4)">全部 →</button></header><div id="companies"></div><div class="extra"><hr><small>研究与实操</small><p><a href="/nasdaq.html">ETF 与指数　→</a></p><p><a href="/institutions.html">机构持仓　→</a></p><a href="/seven.html">科技巨头　→</a></div></section>
 <article><header class="lead"><div class="flex"><h1 id="title">美股快讯</h1><small class="blue" id="tag">新闻</small><small id="count"></small></div><button class="soft" id="search">搜索</button></header><small id="updated"></small><input id="query" type="search" placeholder="搜索标题、公司、代码或来源" hidden><div id="feed">正在加载快讯…</div><button id="more" class="blue"></button></article>
 <div class="side"><section><header><h2>事件日历</h2><button class="blue" onclick="calendarOpen()">全部 →</button></header><div id="events"></div></section><section><header><h2>科技财报</h2><button class="blue" onclick="go(2)">全部 →</button></header><div id="reports"></div><small>SEC 业绩公告 · 美国申报日</small></section></div></main>
 <footer>新闻时间为北京时间。日历来自美国经济分析局。</footer>
