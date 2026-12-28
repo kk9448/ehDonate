@@ -391,7 +391,7 @@ def with_navigation(name, html):
         assert count == 1
         marker = '<main>'
     elif name == 'flash.html':
-        marker = '<div class="ticker">'
+        marker = '<header class="top">'
         html = html.replace('<a class="blue" href="/">返回首页 →</a>', '')
     elif name == 'calendar.html':
         marker = '<header>'
@@ -403,8 +403,8 @@ def with_navigation(name, html):
 html[data-theme=light]{background:#f2f5fb}
 html[data-theme=dark]{background:#121a27}
 [data-theme=dark] body{color:#e5edf6;--line:#334155;--blue:#72cdf7}
-[data-theme=dark] :is(section,article,.ticker,dialog,.box,dialog header,#tabs){background:#1b2738;color:#e5edf6;border-color:#334155}
-[data-theme=dark] :is(#track,.soft,small,time){color:#b4c3d7}
+[data-theme=dark] :is(section,article,.box,#tabs){background:#1b2738;color:#e5edf6;border-color:#334155}
+[data-theme=dark] :is(.soft,small,time){color:#b4c3d7}
 [data-theme=dark] #tabs .on{background:#3857ae}
 """
     elif name != 'calendar.html':
