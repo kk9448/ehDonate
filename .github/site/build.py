@@ -365,7 +365,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 [data-theme=light] #site-shell{--blue:#3857ae;--line:#dae1ee;--head:white;--ink:#51617a;--logo:#182336}
 #site-shell :where(header,nav,a,button,img,svg,span,.market-links){all:revert;box-sizing:border-box}
 #site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
-#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,1340px);margin:auto}
+#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,1440px);margin:auto}
 #site-shell a{color:inherit;text-decoration:none;cursor:pointer}
 #site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
 #site-shell img{width:34px;height:34px;border-radius:10px}
@@ -375,7 +375,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
 [data-theme=light] #site-shell .moon{display:block}
-#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,1340px);margin-inline:auto}
+#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,1440px);margin-inline:auto}
 @media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
 @media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
 @media(max-width:440px){#site-shell nav a[href="/#guides"]{display:none}#site-shell nav{gap:9px}}
@@ -384,6 +384,9 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
 # Keep the original content widths for calendars and reading pages.
 def with_navigation(name, html):
+    if re.fullmatch(r'nasdaq-\d+\.html', name):
+        # Chapter navigation follows the narrower reading column.
+        return html.replace('</style>', 'body{max-width:720px;width:94%;padding-inline:0}</style>', 1)
     if name not in market_names:
         return html
     if name in ('holdings.html', 'institutions.html'):
@@ -398,6 +401,8 @@ def with_navigation(name, html):
     else:
         marker = re.search(r'<nav[^>]*>.*?</nav>', html)[0]
     css = shell_css
+    if name == 'nasdaq.html':
+        css += 'html body{width:min(94%,1440px);max-width:none;padding-inline:0}'
     if name == 'flash.html':
         css += """
 html[data-theme=light]{background:#f2f5fb}
