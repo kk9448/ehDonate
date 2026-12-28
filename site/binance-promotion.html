@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="177a6bf870084c99652ddd5c205c009dbe0c9812">
+<meta name="source-revision" content="2d7c0cc5e2d2bfca5a67d06e0f38ecb03336b623">
 <title>币安活动教程｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -134,7 +134,7 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  padding: 12px clamp(20px, 4vw, 56px);
+  padding: 12px max(clamp(24px, 4.5vw, 64px), (100% - 820px) / 2);
   gap: 16px;
   background: var(--page);
   border-bottom: 1px solid var(--line);
@@ -197,7 +197,7 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   .theme-toggle { width: 38px; padding: 0; flex-shrink: 0; }
   .theme-toggle span { display: none; }
   .site-body { margin-left: 0; }
-  .site-header { gap: 10px; min-height: 60px; padding: 10px 16px; justify-content: flex-start; }
+  .site-header { gap: 10px; min-height: 60px; padding: 10px 20px; justify-content: flex-start; }
   .mobile-brand { display: flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 800; font-size: 19px; color: var(--ink); margin-right: auto; }
   .mobile-brand .brand-icon { flex: 0 0 25px; width: 25px; height: 25px; border-radius: 6px; }
   .menu-toggle { display: grid; place-items: center; width: 38px; height: 38px; background: var(--sidebar); border: 0; border-radius: 6px; color: var(--brand); cursor: pointer; font-size: 22px; }
@@ -205,7 +205,7 @@ a[href="/donor-benefits.html"] .menu-icon { font-size: 18px; }
   .site-sidebar.is-open { display: block; }
   .sidebar-brand { display: none; }
   .sidebar-nav { padding-top: 12px; }
-  .site-content { padding-inline: 20px; }
+  .site-content, .site-footer { padding-inline: 20px; }
   .readme { padding: 26px 0 50px; }
   .readme h1 { font-size: clamp(30px, 8vw, 43px); }
 }
