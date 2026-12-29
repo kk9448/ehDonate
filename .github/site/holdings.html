@@ -155,18 +155,28 @@ function render(){
  if(!grid.children.length&&$('#more').hidden)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
 }
 {{holdings_cache}}
+const preview = {{holdings_preview}}
+function showSnapshot({data,ext} = {data:preview}){
+ if(cards!==data.cards){
+  cards=data.cards
+  extra=ext?.cards || []
+  render()
+ }else if(ext){
+  extra=ext.cards
+  renderInvestors($('#search').value.trim().toLowerCase())
+ }
+ $('#status').textContent='当前快照：'+data.cards[0].now.end+' 季度持仓 · 正在后台更新…'
+}
 async function update(force = false){
  const button=$('#refresh')
  if(button.disabled)return
  button.disabled=true
  button.textContent=force?'刷新中…':'加载中…'
  try{
-  const {data,ext,stale}=await holdingsSnapshot(force)
-  extra=ext?.cards || []
-  cards=data.cards
-  render()
+  const {data,ext,stale}=await holdingsSnapshot(force,showSnapshot)
+  showSnapshot({data,ext})
   $('#status').textContent=(!ext?'部分投资人数据暂时不可用。':stale?'刷新失败，显示上次保存的数据。':'')+'数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间）'
- }catch{$('#status').textContent='无法读取最新快照，请稍后刷新。'}
+ }catch{$('#status').textContent='更新失败，当前显示已保存的季度持仓。'}
  finally{button.disabled=false;button.textContent='↻ 刷新数据'}
 }
 $('#status').style.marginTop='20px'

@@ -452,7 +452,10 @@ def with_navigation(name, html):
         raise ValueError(f'Missing navigation insertion point in {name}')
     return html.replace(marker, shell + tabs + ('' if marker.startswith('<nav') else marker), 1)
 
+# Keep the first three cards available even before the live JSON requests finish.
+preview = json.loads(Path(__file__).with_name('holdings-preview.json').read_text())
 holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
+holdings = holdings.replace('{{holdings_preview}}', json.dumps(preview, ensure_ascii=False).replace('<', r'<'))
 (output / "holdings.html").write_text(with_navigation("holdings.html", holdings), encoding="utf-8")
 published.add("holdings.html")
 # Include market and learning pages in every release. Live JSON stays on the server.
