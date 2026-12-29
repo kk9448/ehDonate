@@ -147,7 +147,6 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .market-row .company{padding:10px 13px;gap:7px;white-space:nowrap}
 .market-row .company :last-child{margin-left:3px}
 .mag7-panel a{grid-template-columns:28px minmax(0,1fr) 84px 60px;gap:4px;min-height:54px;white-space:nowrap}
-.mag7-panel .index-icon{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;color:white;font:700 12px system-ui}
 #mag7-quotes{column-gap:16px}
 @container(min-width:690px) and (max-width:763px){
  #mag7-quotes{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}
@@ -156,7 +155,6 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 }
 @container(min-width:764px){
  #mag7-quotes{grid-template-columns:repeat(3,minmax(0,1fr))}
- .mag7-panel a:nth-child(3n){border-left:1px solid var(--line);padding-left:12px}
 }
 @container(min-width:880px){
  .mag7-panel a{grid-template-columns:32px minmax(0,1fr) 90px 65px;gap:6px;font-size:15px}
@@ -210,23 +208,23 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
  const host = document.getElementById('mag7-quotes');
  const stamp = document.getElementById('mag7-time');
  const indices = [
-   ['DJI','道琼斯','TVC-DJI','#2857a7','道'],
-   ['INX','标普500','SP-SPX','#bd3749','标'],
-   ['IXIC','纳斯达克','NASDAQ-IXIC','#007e92','纳'],
-   ['SOX','半导体','NASDAQ-SOX','#6754bd','芯']
+   ['DJI','道琼斯','PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjMTNBM0Q3IiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTYuMjc4IDEyYzEuMzY2IDAgMi4yNzQtLjcgMi4yNzQtMS43MzZ2LS4wMDhjMC0uNzg4LS41NjctMS4yODYtMS40MzUtMS4zNjd2LS4wMjRjLjY4NS0uMTQgMS4yMi0uNjEgMS4yMi0xLjMzNHYtLjAwOEM4LjMzNyA2LjYxMSA3LjUyNyA2IDYuMjY2IDZjLTEuMjI4IDAtMi4wNTEuNjYtMi4xMzIgMS42NjRsLS4wMDQuMDQ4aDEuMTIzbC4wMDQtLjAzNmMuMDQ4LS40NS40MzctLjc0NCAxLjAwOS0uNzQ0LjU3NiAwIC45MTIuMjgyLjkxMi43NTJ2LjAwOGMwIC40Ny0uMzk3Ljc5Mi0xLjAxLjc5MmgtLjY1MnYuODY0aC42NjljLjcwNSAwIDEuMTIzLjMwNSAxLjEyMy44NnYuMDA4YzAgLjQ3NC0uNDA2LjgwNy0xLjAzNC44MDctLjYzMiAwLTEuMDQ2LS4zMDktMS4wOTgtLjcyM2wtLjAwOS0uMDQ0SDRsLjAwNC4wNTJjLjA4MSAxIC45NDkgMS42OTIgMi4yNzQgMS42OTJaTTExLjYxNyAxMkMxMy4xIDEyIDE0IDEwLjg0NyAxNCA5LjAwMnYtLjAwOEMxNCA3LjE0OSAxMy4xIDYgMTEuNjE3IDZjLTEuNDg0IDAtMi4zODQgMS4xNS0yLjM4NCAyLjk5NHYuMDA4YzAgMS44NDUuOSAyLjk5OCAyLjM4MyAyLjk5OFptMC0uOTczYy0uNzMgMC0xLjE0OC0uNzUxLTEuMTQ4LTIuMDI1di0uMDA4YzAtMS4yNzQuNDE4LTIuMDIxIDEuMTQ4LTIuMDIxczEuMTQ3Ljc0NyAxLjE0NyAyLjAyMXYuMDA4YzAgMS4yNzQtLjQxOCAyLjAyNS0xLjE0NyAyLjAyNVoiIGZpbGw9IiNmZmYiLz48L3N2Zz4=','TVC-DJI'],
+   ['INX','标普500','PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjQzQxNjJFIiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTQuMTQ3IDEyYzEuMzA4IDAgMi4yMTUtLjgyNCAyLjIxNS0yLjAzOHYtLjAwOGMwLTEuMDkzLS43ODgtMS44ODQtMS44OC0xLjg4NC0uNTc5IDAtMS4wNTIuMjM3LTEuMjkyLjYyN2gtLjAyNGwuMTQyLTEuNjMyaDIuNzA3VjYuMUgyLjM2MmwtLjI2NCAzLjQwNGgxLjAzM2MuMDctLjEyLjE2NS0uMjMzLjI3Ni0uMzIxLjE5Ny0uMTU3LjQ0OS0uMjQ1Ljc0OC0uMjQ1LjYyMyAwIDEuMDY4LjQzIDEuMDcyIDEuMDR2LjAwOWMwIC42MTgtLjQ0NSAxLjA1My0xLjA3NiAxLjA1My0uNTU1IDAtLjk2MS0uMzM4LTEuMDQ4LS43NzZsLS4wMDQtLjAyOEgybC4wMDQuMDZDMi4wNyAxMS4yNjUgMi44OTggMTIgNC4xNDcgMTJaTTguODg2IDEyYzEuNDI2IDAgMi4yOTMtMS4xNTMgMi4yOTMtMi45OTh2LS4wMDhDMTEuMTc5IDcuMTQ5IDEwLjMxMiA2IDguODg2IDZjLTEuNDMgMC0yLjI5NyAxLjE1LTIuMjk3IDIuOTk0di4wMDhjMCAxLjg0NS44NjYgMi45OTggMi4yOTcgMi45OThabTAtLjk3M2MtLjY5OCAwLTEuMDkyLS43NTEtMS4wOTItMi4wMjV2LS4wMDhjMC0xLjI3NC4zOTQtMi4wMjEgMS4wOTItMi4wMjEuNjkzIDAgMS4wOTEuNzQ3IDEuMDkxIDIuMDIxdi4wMDhjMCAxLjI3NC0uMzk4IDIuMDI1LTEuMDkxIDIuMDI1Wk0xMy43MDcgMTJDMTUuMTMzIDEyIDE2IDEwLjg0NyAxNiA5LjAwMnYtLjAwOEMxNiA3LjE0OSAxNS4xMzMgNiAxMy43MDcgNmMtMS40MyAwLTIuMjk3IDEuMTUtMi4yOTcgMi45OTR2LjAwOGMwIDEuODQ1Ljg2NyAyLjk5OCAyLjI5NyAyLjk5OFptMC0uOTczYy0uNjk4IDAtMS4wOTItLjc1MS0xLjA5Mi0yLjAyNXYtLjAwOGMwLTEuMjc0LjM5NC0yLjAyMSAxLjA5Mi0yLjAyMS42OTMgMCAxLjA5MS43NDcgMS4wOTEgMi4wMjF2LjAwOGMwIDEuMjc0LS4zOTggMi4wMjUtMS4wOTEgMi4wMjVaIiBmaWxsPSIjZmZmIi8+PC9zdmc+','SP-SPX'],
+   ['IXIC','纳斯达克','PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjMDA5MEJBIiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMS42MDUgNUgxNGwtMi4yMjUgNS43MzJhLjQyNi40MjYgMCAwIDEtLjQwMS4yNjRIOS4wMjJ2LS4wMDNhLjQyMi40MjIgMCAwIDAgLjM1Ny0uMjZMMTEuNjA1IDVaTTguODMgMTAuOTA5YS40MDUuNDA1IDAgMCAxLS4zNy0uMjI5bC0uNDgtMS4yMzMuODE3LTIuMTAyYS40MTIuNDEyIDAgMCAxIC4zODItLjI1MmMuMTY3IDAgLjMxMS4wOTUuMzcyLjIzMWwuNDc3IDEuMjI5LS44MTYgMi4xMDNhLjQxMi40MTIgMCAwIDEtLjM4Mi4yNTJabS4xNzQtMy45MDV2LjAwMmEuNDI0LjQyNCAwIDAgMC0uMzgzLjI2Mkw2LjM5NiAxM0g0bDIuMjI1LTUuNzMyYS40MjYuNDI2IDAgMCAxIC40MDItLjI2NGgyLjM3N1oiIGZpbGw9IiNmZmYiLz48L3N2Zz4=','NASDAQ-IXIC'],
+   ['SOX','半导体','PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjRkREODM1IiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMS42MDUgNUgxNGwtMi4yMjUgNS43MzJhLjQyNi40MjYgMCAwIDEtLjQwMi4yNjRIOS4wMjF2LS4wMDNhLjQyMi40MjIgMCAwIDAgLjM1OC0uMjZMMTEuNjA1IDVaTTguODMgMTAuOTA5YS40MDUuNDA1IDAgMCAxLS4zNy0uMjI5bC0uNDgtMS4yMzMuODE2LTIuMTAyYS40MTIuNDEyIDAgMCAxIC4zODItLjI1MmMuMTY4IDAgLjMxMi4wOTUuMzczLjIzMWwuNDc3IDEuMjI5LS44MTYgMi4xMDNhLjQxMi40MTIgMCAwIDEtLjM4Mi4yNTJabS4xNzQtMy45MDV2LjAwMmEuNDI0LjQyNCAwIDAgMC0uMzgzLjI2Mkw2LjM5NiAxM0g0bDIuMjI1LTUuNzMyYS40MjYuNDI2IDAgMCAxIC40MDItLjI2NGgyLjM3N1oiIGZpbGw9IiNmZmYiLz48L3N2Zz4=','NASDAQ-SOX']
  ];
  const quotes = {"AAPL": [343.76, 345.67, -1.91, -0.55, "2026-12-28"], "MSFT": [463.73, 466.63, -2.9, -0.62, "2026-12-28"], "NVDA": [141.85, 141.83, 0.02, 0.01, "2026-12-28"], "GOOGL": [290.16, 292.91, -2.75, -0.94, "2026-12-28"], "AMZN": [274.04, 274.21, -0.17, -0.06, "2026-12-28"], "META": [729.11, 736.89, -7.78, -1.06, "2026-12-28"], "TSLA": [385.83, 393.52, -7.69, -1.95, "2026-12-28"], "SPCX": [154.47, 155.15, -0.68, -0.44, "2026-12-28"], "DJI": [50481.92, 50539.15, -57.23, -0.11, "2026-12-28"], "INX": [7418.97, 7430.93, -11.96, -0.16, "2026-12-28"], "IXIC": [25090.63, 25187.15, -96.52, -0.38, "2026-12-28"], "SOX": [9825.07, 9743.25, 81.82, 0.84, "2026-12-28"]};
  const updated = new Set();
  const signed = n => (n>0?'+':'') + n.toFixed(2);
- const items = indices.flatMap((index,i)=>[...stocks.slice(i*2,i*2+2),index]);
+ const items = indices.flatMap((index,i)=>[index,...stocks.slice(i*2,i*2+2)]);
  function display(){
-   const rows = items.map(([symbol,name,asset,color,icon]) => {
+   const rows = items.map(([symbol,name,asset,market]) => {
      const [price,previous,change,percent,date] = quotes[symbol];
      const link = document.createElement('a');
-     link.href = 'https://www.tradingview.com/symbols/'+(icon?asset:'NASDAQ-'+symbol)+'/';
+     link.href = 'https://www.tradingview.com/symbols/'+(market || 'NASDAQ-'+symbol)+'/';
      const label = symbol==='SOX'?'费城半导体指数':symbol==='IXIC'?'纳斯达克综合指数':name;
      link.title = label+' · '+date+(updated.has(symbol)?'':' · 快照');
-     const mark = icon ? `<b class="index-icon" style="background:${color}" aria-hidden="true">${icon}</b>` : `<img alt="" src="data:image/svg+xml;base64,${asset}">`;
+     const mark = `<img alt="" src="data:image/svg+xml;base64,${asset}">`;
      link.innerHTML = `${mark}<span>${symbol==='INX'?'SPX':symbol}<small>${name}</small></span><span>${price.toFixed(2)}<small>昨收 ${previous.toFixed(2)}</small></span><span class="${change>0?'gain':change<0?'loss':''}">${signed(percent)}%<small>${signed(change)}</small></span>`;
      return link;
    });
