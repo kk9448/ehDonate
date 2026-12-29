@@ -30,19 +30,32 @@ figure h2{margin:0;font-size:19px}
 .sources{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .next{display:block;padding:18px 0;font-size:19px;font-weight:650}
 @media(max-width:600px){main{padding:0 5px}.byline{gap:4px}main p{font-size:16px}main .lead{font-size:17px}.metrics{gap:6px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{background:var(--tint);border-radius:8px;padding:5px 12px;font-size:14px}
+main :target{scroll-margin-top:22px}
+main table{width:100%;font-size:16px;border-collapse:collapse;margin:14px 0}
+main :is(td,th){padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}
+main th:first-child{text-align:left}
+main td:nth-child(3){font-weight:bold;color:var(--blue)}
+main thead{color:var(--soft)}
+#cash tbody tr:last-child{background:var(--tint);font-weight:650}
+@media(max-width:480px){main table{font-size:13px}main :is(td,th){padding:9px 1px}.jump a{padding:5px 7px;font-size:13px}}
+@media(max-width:355px){main table{font-size:12px}}
 </style></head><body>
 <main>
-<div class="byline"><a href="/earnings.html#{{code}}">← 返回美股财报</a><span>报告期截至 {{date}} · 约 2 分钟</span></div>
+<div class="byline"><a href="/earnings.html#{{code}}">← 返回美股财报</a><span>报告期截至 {{date}} · 约 {{minutes}} 分钟</span></div>
 <div class="brandline"><img src="/repo-media/logos/{{code}}.png" alt=""><b>{{name}} · {{code}}</b> 财报精读</div>
 <h1>{{title}}</h1><p class="lead">{{lead}}</p>
+<div class="jump"><a href="#business">业务与利润</a><a href="#cash">现金流对比</a><a href="#watch">下季看点</a></div>
 <figure><h2>这一季赚了多少？</h2>
 <div class="metrics"><div><small>营收（亿美元）</small><b>{{sales}}</b><span>同比 {{growth}}</span></div><div><small>营业利润（亿美元）</small><b>{{profit}}</b><span>同比 {{change}}</span></div></div>
 <div class="pair"><b>营业利润率</b><small>同比{{delta}}个百分点</small></div>
 <div class="pair">上年同期<b>{{old}}</b></div><div class="track old"><i style="width:{{old}}"></i></div>
 <div class="pair">本季<b>{{margin}}</b></div><div class="track"><i style="width:{{margin}}"></i></div>
 <figcaption>每 100 美元营收中，本季留下 {{per}} 美元营业利润。{{method}}</figcaption></figure>
-<h2>{{question}}</h2><p>{{first}}</p><p>{{second}}</p>
-<div class="note"><h2>下季看什么？</h2><p>{{watch}}</p></div>
-<div class="sources">数据来源 <a href="{{url}}" target="_blank" rel="noopener">SEC 财报原文 ↗</a>{{extra}}<span>按美国通用会计准则计算，文中情景测算仅供比较。</span></div>
+<h2 id="business">{{question}}</h2><p>{{first}}</p><p>{{second}}</p>
+{{detail}}
+<div id="watch" class="note"><h2>下季看什么？</h2><p>{{watch}}</p></div>
+<div class="sources"><a href="{{filing}}" target="_blank" rel="noopener">{{form}} 正式申报 · {{filed}} ↗</a><a href="{{url}}" target="_blank" rel="noopener">业绩公告 ↗</a>{{extra}}<span>按美国通用会计准则计算。现金流量表若披露累计数，单季取本期累计减去上季末同一财年累计值。文中假设测算不代表公司预测。</span></div>
 <a class="next" href="/earnings-{{next}}.html"><small>继续阅读 · {{other}}</small><br>{{related}} →</a>
 </main></body></html>

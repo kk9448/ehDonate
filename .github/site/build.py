@@ -444,6 +444,37 @@ earnings = json.loads((site_dir / 'earnings.json').read_text())
 stories = json.loads((site_dir / 'stories.json').read_text())
 template = (site_dir / 'analysis.html').read_text()
 reviews = earnings['reviews']
+cash_data = json.loads((site_dir / 'cash.json').read_text())
+operations = json.loads((site_dir / 'operations.json').read_text())
+
+def breakdown(code):
+    data = cash_data[code]
+    net, old_net, flow, old_flow, capex, old_capex = data['values']
+    rows = [('净利润', net, old_net), ('经营现金流', flow, old_flow),
+            ('资本支出', capex, old_capex), ('扣除支出后', flow-capex, old_flow-old_capex)]
+    table = ''.join(f'<tr><th>{label}</th><td>{previous/100:,.2f}</td><td>{current/100:,.2f}</td>'
+                    f'<td>{(current-previous)/100:+,.2f}</td></tr>' for label,current,previous in rows)
+    note = '英伟达还包括无形资产采购。' if code=='NVDA' else ''
+    parts = []
+    for i, section in enumerate(operations[code]):
+        if section[0]=='现金流':
+            parts.append(f'''<figure id="cash"><h2>从利润到现金</h2><small>单季 · 亿美元</small>
+<table><thead><tr><th>项目</th><th>上年同期</th><th>本季</th><th>增减额</th></tr></thead>
+<tbody>{table}</tbody></table><figcaption>最后一行按经营现金流减去购建固定资产的现金支出计算，不扣除融资租赁本金，也不抵减补贴或资产出售收入。{note}与公司自定义的自由现金流可能不同。</figcaption></figure>''')
+            section=section[1:]
+        parts.append('<h2>'+escape(section[0])+'</h2>')
+        parts.extend('<p>'+escape(text)+'</p>' for text in section[1:])
+        if code=='MU' and i==1:
+            parts.append('''<figure><h2>美光四大业务部门</h2><small>营收 · 亿美元 · 与上一财季比较</small>
+<table><thead><tr><th>业务</th><th>上季</th><th>本季</th><th>增量</th></tr></thead><tbody>
+<tr><th>云内存</th><td>162.83</td><td>209.09</td><td>+46.26</td></tr>
+<tr><th>核心数据中心</th><td>180.02</td><td>208.92</td><td>+28.90</td></tr>
+<tr><th>移动与客户端</th><td>131.14</td><td>134.85</td><td>+3.71</td></tr>
+<tr><th>汽车与嵌入式</th><td>68.24</td><td>83.23</td><td>+14.99</td></tr>
+</tbody></table><figcaption>仅列四大部门，其他收入未列入，合计与公司营收略有差异。</figcaption></figure>''')
+    return '\n'.join(parts)
+
+
 for code, date, sales, last, profit, prior, url in earnings['facts']:
     title, lead, question, first, second, watch, related = stories[code]
     margin, old = profit / sales, prior / last
@@ -459,6 +490,9 @@ for code, date, sales, last, profit, prior, url in earnings['facts']:
                   url=url, next=related.lower(), other=reviews[related][0], related=stories[related][0])
     fields = {k: escape(v) for k,v in fields.items()}
     fields['extra'] = ''.join(f'<a href="{escape(link)}" target="_blank" rel="noopener">公司说明 ↗</a>' for link in sources)
+    data = cash_data[code]
+    fields.update(detail=breakdown(code), filed=data['filed'], form=data['form'],
+                  filing=escape(data['filing']), minutes='5' if code=='MU' else '3')
     story = re.sub(r'{{(\w+)}}', lambda match: fields[match[1]], template)
     filename = f'earnings-{code.lower()}.html'
     (output / filename).write_text(with_navigation('earnings.html', story))

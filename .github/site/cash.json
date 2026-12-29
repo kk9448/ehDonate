@@ -1,0 +1,119 @@
+{
+  "AAPL": {
+    "values": [
+      30711,
+      27466,
+      28101,
+      29728,
+      2242,
+      3242
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.html",
+    "form": "10-K",
+    "filed": "2026-11-03"
+  },
+  "AMZN": {
+    "values": [
+      20685,
+      21187,
+      42422,
+      35525,
+      77259,
+      35095
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.html",
+    "form": "10-Q",
+    "filed": "2026-10-30"
+  },
+  "AVGO": {
+    "values": [
+      15719,
+      8518,
+      14289,
+      7703,
+      945,
+      237
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.html",
+    "form": "10-K",
+    "filed": "2026-12-16"
+  },
+  "GOOGL": {
+    "values": [
+      26468,
+      34979,
+      42290,
+      48414,
+      51355,
+      23953
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html",
+    "form": "10-Q",
+    "filed": "2026-10-29"
+  },
+  "META": {
+    "values": [
+      9860,
+      2709,
+      32785,
+      29999,
+      33942,
+      18829
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html",
+    "form": "10-Q",
+    "filed": "2026-10-22"
+  },
+  "MSFT": {
+    "values": [
+      36629,
+      27747,
+      58000,
+      45057,
+      39367,
+      19394
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.html",
+    "form": "10-Q",
+    "filed": "2026-10-28"
+  },
+  "MU": {
+    "values": [
+      47211,
+      5240,
+      48248,
+      8411,
+      13210,
+      5389
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/0000723125-26-000044-index.html",
+    "form": "10-Q",
+    "filed": "2026-12-18"
+  },
+  "NVDA": {
+    "values": [
+      65287,
+      31910,
+      48254,
+      23751,
+      4422,
+      1636
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+    "form": "10-Q",
+    "filed": "2026-12-09"
+  },
+  "TSLA": {
+    "values": [
+      787,
+      1373,
+      6263,
+      6238,
+      4732,
+      2248
+    ],
+    "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.html",
+    "form": "10-Q",
+    "filed": "2026-10-22"
+  }
+}
