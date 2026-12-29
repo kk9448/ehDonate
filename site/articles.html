@@ -1,7 +1,55 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>全部短文 · ehDonate</title>
-<script>
+<style>
+*{box-sizing:border-box}
+body{width:min(92%,780px);margin:0 auto 80px;background:#f2f5fb;color:#202838;font:16px/1.65 system-ui,sans-serif;--blue:#3857ae;--card:white;--line:#dae1ee;--muted:#566379}
+[data-theme=dark] body{background:#16191f;color:#eef2fa;--blue:#a9c4ff;--card:#202734;--line:#374153;--muted:#b6c1d7}
+a{color:var(--blue);text-decoration:none}
+h1{font-size:28px;margin:20px 0}
+.entry{display:grid;gap:6px;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px 22px;margin-bottom:14px}
+.entry:is(:hover,:focus-visible){border-color:var(--blue);color:var(--blue)}
+small{color:var(--blue);font-weight:600}strong{font-size:19px}.entry span{font-size:15px;color:var(--muted)}
+</style></head><body><style>
+html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
+html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
+html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
+html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
+.embedded #site-shell{display:none}
+#site-shell{width:100cqw;margin-inline:calc(50% - 50cqw);font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#72cdf7;--line:#334155;--head:#1b2738;--ink:#b4c3d7;--logo:#f8fafc}
+[data-theme=light] #site-shell{--blue:#3857ae;--line:#dae1ee;--head:white;--ink:#51617a;--logo:#182336}
+#site-shell :where(header,nav,a,button,img,svg,span,.market-links){all:revert;box-sizing:border-box}
+#site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
+#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,max(960px,90%),1340px);margin:auto}
+#site-shell a{color:inherit;text-decoration:none;cursor:pointer}
+#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell img{width:34px;height:34px;border-radius:10px}
+#site-shell nav a:hover{color:var(--blue)}
+#site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+#site-shell .theme-toggle:hover{color:var(--blue);border-color:currentColor}
+#site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
+[data-theme=light] #site-shell .moon{display:block}
+#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,max(960px,90%),1340px);margin-inline:auto}
+@media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:440px){#site-shell nav{gap:9px}}
+@media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
+#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
+[data-theme=light] body{color:#202838;--line:#dae1ee;--soft:#51617a;--blue:#3857ae}
+[data-theme=light] body :is(article,aside,dialog,.row,.card,button,input,select,th,td:first-child,.hero,.rank.active,#tabs button.active){background:#fff;color:#202838;border-color:#dae1ee}
+[data-theme=light] body :is(a,em,.hero strong,.hero b){color:#3857ae}
+[data-theme=light] body :is(p,small,footer,.muted){color:#51617a}
+[data-theme=light] body #tabs button.active{background:#edf2ff;border-color:#3857ae}
+</style><div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M20.985 12.486A9 9 0 1 1 11.514 3.015a7 7 0 0 0 9.471 9.471Z"/>
+</svg>
+<span>夜间模式</span>
+</button>
+</nav></header><div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/articles.html" aria-current="page">市场短文</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+
 const themeKey = 'ehDonate.theme';
 const root = document.documentElement;
 function restoreTheme() {
@@ -10,17 +58,31 @@ function restoreTheme() {
   } catch { root.dataset.theme ||= 'light'; }
 }
 restoreTheme();
-</script>
-<style>
-*{box-sizing:border-box}
-body{width:min(92%,780px);margin:32px auto 80px;background:#f2f5fb;color:#202838;font:16px/1.65 system-ui,sans-serif;--blue:#3857ae;--card:white;--line:#dae1ee;--muted:#566379}
-[data-theme=dark] body{background:#16191f;color:#eef2fa;--blue:#a9c4ff;--card:#202734;--line:#374153;--muted:#b6c1d7}
-a{color:var(--blue);text-decoration:none}
-h1{font-size:28px;margin:20px 0}
-.entry{display:grid;gap:6px;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px 22px;margin-bottom:14px}
-.entry:is(:hover,:focus-visible){border-color:var(--blue);color:var(--blue)}
-small{color:var(--blue);font-weight:600}strong{font-size:19px}span{font-size:15px;color:var(--muted)}
-</style></head><body><a href="/#guides">← 返回首页</a><main><h1>全部短文</h1>
+
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
+}})()</script><main><h1>全部短文</h1>
 <a class="entry" href="/daily-2026-12-29.html"><small>2026-12-29 · 利差</small>
 <strong>美债长短期利差，近 5 个观测日上升 2 个基点</strong><span>截至 12 月 28 日，最新值为 19 基点，较上次持平。</span></a>
 <a class="entry" href="/pce-2026-11.html"><small>2026-12-29 · PCE</small>
