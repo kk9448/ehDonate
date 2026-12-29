@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="184b9f097e3ca4d80e3b91d7f9672b29948da530">
+<meta name="source-revision" content="56630de9bcad36e0a6addc7096b71e563541bb3d">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -167,8 +167,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 }
 #guides .feature{grid-template-columns:35% minmax(0,1fr);padding:14px;gap:16px}
 #guides .cover{aspect-ratio:16/9;width:100%;border:1px solid var(--line)}
-#guides .cover>*{width:auto;height:76%;aspect-ratio:1;border-radius:24%;box-shadow:0 5px 12px #20345a24}
-#guides .tile{padding:5%;transform:rotate(-6deg)}
+#guides .cover{flex-direction:column;font-weight:650;font-size:clamp(10px,1vw,14px)}
+#guides .cover b{font-size:clamp(21px,2.6vw,36px);line-height:1.3}
+[data-theme=dark] #guides .cover{color:#edf4ff}
 #guides h3{display:flex;align-items:center;justify-content:space-between;font-size:18px}
 #guides h3:after{content:'→';color:var(--blue);font-weight:500}
 #guides p{font-size:14px}
@@ -346,21 +347,20 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 })();
 </script>
 <div class="guide-calendar"><section id="guides">
-<h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>新手教程</h2>
+<h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>市场短文</h2>
 <div class="guide-list">
-<a class="card feature" href="/first-deposit.html">
-<div class="cover"><svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div>
-<div><div class="tags"><span>币安</span><span>入门</span></div>
-<h3>首次充值</h3><p>图解选币、充值和确认到账的步骤。</p></div></a>
-<a class="card feature" href="https://ehentai.club/benefits">
-<div class="cover gold"><img src="/repo-media/nav-card-preview/perks-avatar.webp?v=2e71d9141c" alt=""></div>
-<div><div class="tags"><span>E 站</span><span>权益对比</span></div>
-<h3>捐赠用户福利</h3><p>对比不同星级的捐赠权益。</p></div></a>
-<a class="card feature" href="/proxy-donation.html">
-<div class="cover mint"><svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 12C-2 5 7 0 12 6 17 0 26 5 20 12Z"/><path d="M9 11h6m-3-3v6"/></svg></div>
-<div><div class="tags"><span>E 站</span><span>流程说明</span></div>
-<h3>代捐赠</h3><p>查看费用、所需信息和联系方式。</p></div></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=184b9f097e3ca4d80e3b91d7f9672b29948da530" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<a class="card feature" href="/pce-2026-11.html">
+<div class="cover "><span>PCE 环比</span><b>+0.1%</b></div>
+<div><div class="tags"><span>PCE</span><span>2026 年 11 月</span></div>
+<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a>
+<a class="card feature" href="/gdp-2026-q3.html">
+<div class="cover mint"><span>实际 GDP 年化</span><b>+4.3%</b></div>
+<div><div class="tags"><span>GDP</span><span>2026 年第三季度</span></div>
+<h3>美国三季度 GDP 为何加速增长？</h3><p>投资和消费拉动增长。第三次估算维持原值，却下调了消费支出。</p></div></a>
+<a class="card feature" href="/spending-2026-11.html">
+<div class="cover gold"><span>服务占新增支出</span><b>78.9%</b></div>
+<div><div class="tags"><span>个人消费</span><span>2026 年 11 月</span></div>
+<h3>美国新增消费，近八成花在哪？</h3><p>服务占新增消费支出的近八成。扣除价格变化后，实际消费也恢复增长。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=56630de9bcad36e0a6addc7096b71e563541bb3d" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
@@ -371,7 +371,7 @@ syncTheme();new MutationObserver(syncTheme).observe(document.documentElement,{at
 </script>
 </div>
 <section class="briefs">
-<h2><svg viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v14h16v-8M8 16l1-4L19 2l3 3-10 10Z"/></svg>市场短文<a class="meta" href="/nasdaq.html">全部短文</a></h2>
+<h2><svg viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v14h16v-8M8 16l1-4L19 2l3 3-10 10Z"/></svg>纳指与标普<a class="meta" href="/nasdaq.html">全部章节</a></h2>
 <div class="grid">
 <a class="card" href="/nasdaq-3.html"><svg viewBox="0 0 100 80" aria-hidden="true"><circle cx="39" cy="40" r="26"/><circle cx="62" cy="40" r="26"/></svg><div><h3>纳指和标普，持仓重叠多少？</h3><p>把两只基金的持仓放在一起，看看同一家公司占了多少权重。</p></div></a>
 <a class="card" href="/nasdaq-7.html"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M10 16H90" stroke-dasharray="4 6"/><path d="M10 16L30 34L37 29L54 65L70 42L78 46L92 28" fill="none" stroke-width="5"/></svg><div><h3>跌了三成，涨三成能回本吗？</h3><p>从一笔 100 元的投资出发，算一算下跌后需要多大的涨幅才能回到起点。</p></div></a>
