@@ -249,6 +249,8 @@ site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
 tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
+market_names.add('flash.html')
+report_tabs = Path(__file__).with_name('report-tabs.html').read_text()
 shell_css = """
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
 html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
@@ -394,6 +396,11 @@ def with_navigation(name, html):
         return html.replace('</style>', 'body{max-width:720px;width:94%;padding-inline:0}</style>', 1)
     if name not in market_names:
         return html
+    if '{{report_tabs}}' in html:
+        tabs = report_tabs
+        if name == 'earnings.html':
+            tabs = tabs.replace('href="/earnings.html"', 'href="/earnings.html" aria-current="page"')
+        html = html.replace('{{report_tabs}}', tabs)
     if name == 'earnings.html':
         marker = '<main>'
     elif name in ('holdings.html', 'institutions.html'):

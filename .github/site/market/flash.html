@@ -6,7 +6,7 @@
 .item p{font-size:15px;line-height:1.7;margin:6px 0;overflow-wrap:anywhere}
 #updated{display:block;margin:10px 0}
 </style>
-<header class="top"><nav id="tabs"></nav><div class="flex"><button class="box" id="calendar">事件日历</button><a class="blue" href="/">返回首页 →</a></div></header>
+<header class="top">{{report_tabs}}<div class="flex"><button class="box" id="calendar">事件日历</button><a class="blue" href="/">返回首页 →</a></div></header>
 <main><section class="left"><header><h2>频道</h2><small>内容分类</small></header><hr><div id="channels"></div><hr><header><h2>重点公司</h2><button class="blue" onclick="go(4)">全部 →</button></header><div id="companies"></div><div class="extra"><hr><small>研究与实操</small><p><a href="/nasdaq.html">ETF 与指数　→</a></p><p><a href="/institutions.html">机构持仓　→</a></p><a href="/seven.html">科技巨头　→</a></div></section>
 <article><header class="lead"><div class="flex"><h1 id="title">美股快讯</h1><small class="blue" id="tag">新闻</small><small id="count"></small></div><button class="soft" id="search">搜索</button></header><small id="updated"></small><input id="query" type="search" placeholder="搜索标题、公司、代码或来源" hidden><div id="feed">正在加载快讯…</div><button id="more" class="blue"></button></article>
 <div class="side"><section><header><h2>事件日历</h2><button class="blue" onclick="calendarOpen()">全部 →</button></header><div id="events"></div></section><section><header><h2>科技财报</h2><button class="blue" onclick="go(2)">全部 →</button></header><div id="reports"></div><small>SEC 业绩公告 · 美国申报日</small></section></div></main>
@@ -15,12 +15,16 @@
 const $=x=>document.getElementById(x),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),names={NVDA:'英伟达',MSFT:'微软',AVGO:'博通',MU:'美光科技',AAPL:'苹果',AMZN:'亚马逊',GOOGL:'谷歌',META:'Meta',TSLA:'特斯拉',SPY:'标普 ETF',QQQ:'QQQ','^DJI':'道琼斯'},paths=['M4 3h16v18H4zM8 8h8M8 12h8M8 16h5','M2 9l10-6 10 6H2M5 11v7m7-7v7m7-7v7M2 21h20','M3 21h18M6 17V9m6 8V3m6 14v-6','M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zM12 9v3M6 15v-3h12v3','M3 21h18M5 21V3h10v18m0-12h5v12M8 7h3m-3 4h3m-3 4h3','M1 12Q12 -3 23 12Q12 27 1 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0','M3 5h18v16H3zM3 10h18M8 2v5m8-5v5M8 14h2m4 0h2m-8 4h2','M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6']
 const ico=i=>'<svg viewBox="0 0 24 24"><path d="'+paths[i]+'"/></svg>',logo=marketLogo
 const dt=t=>new Date(t*1000+28800000).toISOString().slice(5,16).replace('-','/').replace('T',' '),openLink=(url,title)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(title)+'</a>'
-let d,mode=0,symbol='',limit=20,watch=JSON.parse(localStorage.getItem('flashwatch')||'[]')
-const tabs=['快讯','宏观','财报','赛道','公司','观察'],labels=['美股快讯','宏观与美联储','科技财报','半导体赛道','公司与产业','我的观察']
+const selectedTab=new URLSearchParams(location.search).get('tab')
+let d,mode=Math.max(0,['news','macro','reports','sector','company','watch'].indexOf(selectedTab)),symbol='',limit=20,watch=JSON.parse(localStorage.getItem('flashwatch')||'[]')
+const labels=['美股快讯','宏观与美联储','科技财报','半导体赛道','公司与产业','我的观察']
 $('calendar').innerHTML=ico(6)+' 事件日历';$('search').innerHTML=ico(7)+' 搜索'
 function go(i,t=''){mode=i;symbol=t;limit=20;$('query').value='';render()}
 function render(){
-$('tabs').innerHTML=tabs.map((n,i)=>'<button class="'+(i===mode?'on':'')+'" onclick="go('+i+')">'+ico(i)+'　'+n+'</button>').join('')
+document.querySelectorAll('#report-tabs a').forEach((link,i)=>{
+  if(i===mode)link.setAttribute('aria-current','page')
+  else link.removeAttribute('aria-current')
+})
 $('channels').innerHTML=[0,1,4,2,5].map((k,i)=>'<button class="channel '+(mode===k&&!symbol?'on':'')+'" onclick="go('+k+')"><i style="color:'+['#4265ec','#c38312','#8a53d7','#139b89','#c38312'][i]+';background:'+['#e6edff','#fff6e6','#f4eeff','#e7f7f4','#fff6e6'][i]+'">'+ico([0,1,3,2,5][i])+'</i>'+['全部动态','宏观与美联储','公司与产业','财报动态','我的观察'][i]+'</button>').join('')
 $('companies').innerHTML=Object.keys(names).slice(0,4).map(t=>'<button class="co '+(symbol===t?'on':'')+'" onclick="go(4,\''+t+'\')">'+logo(t)+'<b>'+t+'</b><small>'+names[t]+'</small></button>').join('')
 $('title').textContent=symbol?names[symbol]:labels[mode];$('tag').textContent=mode===2?'SEC 8-K':'新闻'
