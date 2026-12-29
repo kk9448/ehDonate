@@ -249,8 +249,8 @@ site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
 tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
-market_names.add('flash.html')
 report_tabs = Path(__file__).with_name('report-tabs.html').read_text()
+market_names.update(re.findall(r'href="/([^"]+\.html)"', report_tabs))
 shell_css = """
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
 html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
@@ -396,11 +396,13 @@ def with_navigation(name, html):
         return html.replace('</style>', 'body{max-width:720px;width:94%;padding-inline:0}</style>', 1)
     if name not in market_names:
         return html
+    tabs = report_tabs
+    if name != 'flash.html':
+        link = f'href="/{name}"'
+        tabs = tabs.replace(link, link + ' aria-current="page"')
     if '{{report_tabs}}' in html:
-        tabs = report_tabs
-        if name == 'earnings.html':
-            tabs = tabs.replace('href="/earnings.html"', 'href="/earnings.html" aria-current="page"')
         html = html.replace('{{report_tabs}}', tabs)
+        tabs = ''
     if name == 'earnings.html':
         marker = '<main>'
     elif name in ('holdings.html', 'institutions.html'):
@@ -440,7 +442,7 @@ def with_navigation(name, html):
         shell += logo_html
     if marker not in html:
         raise ValueError(f'Missing navigation insertion point in {name}')
-    return html.replace(marker, shell + ('' if marker.startswith('<nav') else marker), 1)
+    return html.replace(marker, shell + tabs + ('' if marker.startswith('<nav') else marker), 1)
 
 holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
 (output / "holdings.html").write_text(with_navigation("holdings.html", holdings), encoding="utf-8")
