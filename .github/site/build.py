@@ -396,9 +396,12 @@ def with_navigation(name, html):
         return html.replace('</style>', 'body{max-width:720px;width:94%;padding-inline:0}</style>', 1)
     if name not in market_names:
         return html
+    primary_tabs = site_tabs
     tabs = report_tabs
     if name != 'flash.html':
         link = f'href="/{name}"'
+        if name in ('holdings.html', 'institutions.html'):
+            primary_tabs = site_tabs.replace(link, link + ' aria-current="page"')
         tabs = tabs.replace(link, link + ' aria-current="page"')
     if '{{report_tabs}}' in html:
         html = html.replace('{{report_tabs}}', tabs)
@@ -436,7 +439,7 @@ def with_navigation(name, html):
 """
     # Scope theme variables to avoid collisions with each page's own scripts.
     script = theme_init.removeprefix('<script>').removesuffix('</script>')
-    shell = (f'<style>{css}</style><div id="site-shell">{site_header}{site_tabs}</div>'
+    shell = (f'<style>{css}</style><div id="site-shell">{site_header}{primary_tabs}</div>'
              f'<script>(()=>{{if(!document.documentElement.classList.contains("embedded")){{\n{script}\n{theme_events}\n}}}})()</script>')
     if 'marketLogo' in html:
         shell += logo_html
