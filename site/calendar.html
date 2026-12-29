@@ -74,8 +74,8 @@ const calendarRoot=document.documentElement
 if(new URLSearchParams(location.search).get('home')==='1') calendarRoot.classList.add('embedded')
 try {
   calendarRoot.dataset.theme=(calendarRoot.classList.contains('embedded') && parent.document.documentElement.dataset.theme)
-    || (localStorage.getItem('ehDonate.theme')==='light'?'light':'dark')
-} catch { calendarRoot.dataset.theme='dark' }
+    || (localStorage.getItem('ehDonate.theme')==='dark'?'dark':'light')
+} catch { calendarRoot.dataset.theme='light' }
 </script>
 <header><div class="flex"><svg viewBox="0 0 24 24" stroke="#b6c9ff" stroke-width="2" fill="none" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4M8 14h.1m4 0h.1m4 0h.1M8 17h.1m4 0h.1"/></svg><h1>市场关注日历</h1></div><button onclick="if(document.documentElement.classList.contains('embedded'))window.top.location.href='/calendar.html';else openDates()">打开日历 →</button></header>
 <main id="app"><section>正在读取市场日程…</section></main>

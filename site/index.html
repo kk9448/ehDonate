@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-Hans" data-theme="dark">
+<html lang="zh-Hans" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="9f0b5f1aad8a28b3a2a89c91f412c6b623b9dc29">
+<meta name="source-revision" content="e602c2a8e4debf098ae31d546c44e39285d4bcc3">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -11,8 +11,8 @@ const themeKey = 'ehDonate.theme';
 const root = document.documentElement;
 function restoreTheme() {
   try {
-    root.dataset.theme = localStorage.getItem(themeKey) === 'light' ? 'light' : 'dark';
-  } catch { /* Storage can be disabled. Keep the current theme. */ }
+    root.dataset.theme = localStorage.getItem(themeKey) === 'dark' ? 'dark' : 'light';
+  } catch { root.dataset.theme ||= 'light'; }
 }
 restoreTheme();
 </script>
@@ -176,12 +176,12 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:1100px){.briefs .grid{grid-template-columns:1fr}.briefs .card svg{max-width:96px}}
 </style></head>
 <body>
-<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到白天模式">
+<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
 <path class="moon" d="M20.985 12.486A9 9 0 1 1 11.514 3.015a7 7 0 0 0 9.471 9.471Z"/>
 </svg>
-<span>白天模式</span>
+<span>夜间模式</span>
 </button>
 </nav></header>
 <main>
@@ -259,7 +259,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>EhViewer下载</strong></div><small>另含币安客户端下载</small></a>
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="/donor-benefits.html"><div class="cover gold"><img src="/repo-media/nav-card-preview/perks-avatar.webp?v=2e71d9141c" alt="" style="width:48%;border-radius:25%;box-shadow:0 6px 16px #9a571c30"></div><div class="meta"><strong>捐赠用户福利</strong></div><small>对比各等级的捐赠权益</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=9f0b5f1aad8a28b3a2a89c91f412c6b623b9dc29" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=e602c2a8e4debf098ae31d546c44e39285d4bcc3" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
