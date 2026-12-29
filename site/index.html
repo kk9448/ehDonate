@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="18e4ed9cbaf719ca808444f58215f6a52af7cd6e">
+<meta name="source-revision" content="9f0b5f1aad8a28b3a2a89c91f412c6b623b9dc29">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -107,7 +107,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .company{display:flex;align-items:center;padding:12px 16px;gap:9px}
 .company+.company{border-top:1px solid var(--line)}
 .company small{margin-right:auto}
-.company button{margin-left:7px}
+.company :last-child{margin-left:7px}
 .company .mark{box-sizing:border-box;width:24px;height:24px;flex:none;object-fit:contain;padding:2px;border-radius:6px;background:white}
 .company .mark[src$="/AMZN.png"]{background:#232f3e;padding:3px}
 .company .mark[src$="/SPCX.png"]{padding:0}
@@ -120,7 +120,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #reader a{display:block;padding:12px 0;border-top:1px solid var(--line);color:var(--blue)}
 #reader a:hover{text-decoration:underline}
 #reader h3{font-size:17px}
-@media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company button{margin-left:0}.company small{font-size:11px}}
+@media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company :last-child{margin-left:0}.company small{font-size:11px}}
 </style>
 <style>
 .market-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
@@ -202,10 +202,10 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="list mag7-panel">
 <div id="mag7-quotes"></div>
 <footer>腾讯行情 · 美元 · 可能延迟<time id="mag7-time"></time></footer>
-</div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><img class="mark" alt="" src="/repo-media/logos/AMZN.png"><strong>亚马逊</strong><small>AMZN</small><a href="https://13f.info/cusip/023135106" target="_blank" rel="noopener" aria-label="亚马逊机构持仓">持仓 ↗</a><button data-read="AMZN" aria-label="读亚马逊研究">读研究 〉</button></div>
-<div class="company"><img class="mark" alt="" src="/repo-media/logos/MU.png"><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><button data-read="MU" aria-label="读美光研究">读研究 〉</button></div>
-<div class="company"><img class="mark" alt="" src="/repo-media/logos/NVDA.png"><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><button data-read="NVDA" aria-label="读英伟达研究">读研究 〉</button></div>
-<div class="company"><img class="mark" alt="" src="/repo-media/logos/MSFT.png"><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><button data-read="MSFT" aria-label="读微软研究">读研究 〉</button></div>
+</div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><img class="mark" alt="" src="/repo-media/logos/AMZN.png"><strong>亚马逊</strong><small>AMZN</small><a href="https://13f.info/cusip/023135106" target="_blank" rel="noopener" aria-label="亚马逊机构持仓">持仓 ↗</a><a href="/earnings-amzn.html" aria-label="读亚马逊财报分析">读研究 〉</a></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/MU.png"><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><a href="/earnings-mu.html" aria-label="读美光财报分析">读研究 〉</a></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/NVDA.png"><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><a href="/earnings-nvda.html" aria-label="读英伟达财报分析">读研究 〉</a></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/MSFT.png"><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><a href="/earnings-msft.html" aria-label="读微软财报分析">读研究 〉</a></div>
 <div class="company"><img class="mark" alt="" src="/repo-media/logos/SPCX.png"><strong>SpaceX</strong><small>SPCX</small><a href="https://13f.info/cusip/84615Q103" target="_blank" rel="noopener" aria-label="SpaceX机构持仓">持仓 ↗</a><button data-read="SPCX" aria-label="读SpaceX研究">读研究 〉</button></div>
 </div></section></div>
 
@@ -259,7 +259,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>EhViewer下载</strong></div><small>另含币安客户端下载</small></a>
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="/donor-benefits.html"><div class="cover gold"><img src="/repo-media/nav-card-preview/perks-avatar.webp?v=2e71d9141c" alt="" style="width:48%;border-radius:25%;box-shadow:0 6px 16px #9a571c30"></div><div class="meta"><strong>捐赠用户福利</strong></div><small>对比各等级的捐赠权益</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=18e4ed9cbaf719ca808444f58215f6a52af7cd6e" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=9f0b5f1aad8a28b3a2a89c91f412c6b623b9dc29" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
@@ -293,7 +293,7 @@ document.querySelectorAll('[data-read]').forEach(button=>button.addEventListener
  reader.querySelector('h2').textContent=series?'学习系列':'企业研究 · 财报导读'
  const content=reader.querySelector('div')
  content.replaceChildren()
- const ids=key==='courses'?['book0','book1','book2']:key==='companies'?Array.from(document.querySelectorAll('.company [data-read]'), b=>b.dataset.read):[key]
+ const ids=key==='courses'?['book0','book1','book2']:key==='companies'?Array.from(document.querySelectorAll('.company small'), b=>b.textContent):[key]
  ids.forEach(id=>content.append(document.getElementById(id).content.cloneNode(true)))
  reader.showModal()
  reader.scrollTop=0
