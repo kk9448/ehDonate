@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}} · 市场短文</title>
+{{theme_init}}
+<style>
+body{max-width:710px;margin:auto;padding:28px 5% 64px;background:#f2f5fb;color:#202838;font:17px/1.85 system-ui,sans-serif;--blue:#3857ae;--card:white;--line:#dae1ee;--muted:#566379}
+[data-theme=dark] body{background:#16191f;color:#eef2fa;--blue:#a9c4ff;--card:#202734;--line:#374153;--muted:#b6c1d7}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:28px 0 14px}h2{margin:32px 0 8px;font-size:21px}p{margin:10px 0}
+.lead{color:var(--muted)}dl{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 0;text-align:center}
+dl div+div{border-left:1px solid var(--line)}dt{font-size:clamp(11px,2vw,14px);color:var(--muted)}dd{margin:0;color:var(--blue);font-weight:700;font-size:clamp(15px,3vw,23px)}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+</style></head><body>
+<nav><a href="/#guides">← 市场短文</a><span>{{period}} · {{topic}}</span></nav>
+<main><h1>{{title}}</h1><p class="lead">{{summary}}</p><dl>{{rows}}</dl>{{sections}}</main>
+<footer><a href="{{source}}">美国经济分析局 · {{topic}} 原始报告 ↗</a><span>数据发布于 2026 年 12 月 23 日</span></footer>
+</body></html>

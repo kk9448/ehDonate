@@ -550,6 +550,33 @@ for code, date, sales, last, profit, prior, url in earnings['facts']:
     (output / filename).write_text(with_navigation('earnings.html', story))
     published.add(filename)
 
+macro_template = Path(__file__).with_name('macro.html').read_text()
+macro_cards = []
+for article in json.loads(Path(__file__).with_name('macro.json').read_text()):
+    sections = article.pop('sections')
+    rows = article.pop('rows')
+    fields = {k: escape(v) for k, v in article.items()}
+    filename = fields['slug'] + '.html'
+    if filename in published:
+        raise ValueError(f'Duplicate page: {filename}')
+    fields['rows'] = ''.join(f'<div><dt>{escape(k)}</dt><dd>{escape(v)}</dd></div>' for k, v in rows)
+    fields['sections'] = ''.join(
+        f'<h2>{escape(title)}</h2>' + ''.join(f'<p>{escape(text)}</p>' for text in paragraphs)
+        for title, *paragraphs in sections)
+    fields['theme_init'] = theme_init
+    fields['source'] = 'https://www.bea.gov/news/2026/' + (
+        'gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd'
+        if fields['topic'] == 'GDP' else 'personal-income-and-outlays-november-2026')
+    page_html = re.sub(r'{{(\w+)}}', lambda match: fields[match[1]], macro_template)
+    (output / filename).write_text(page_html)
+    published.add(filename)
+    macro_cards.append(f"""
+<a class="card feature" href="/{filename}">
+<div class="cover {fields['color']}"><span>{fields['metric']}</span><b>{fields['value']}</b></div>
+<div><div class="tags"><span>{fields['topic']}</span><span>{fields['period']}</span></div>
+<h3>{fields['title']}</h3><p>{fields['summary']}</p></div></a>""")
+home = home.replace('{{macro_cards}}', ''.join(macro_cards))
+
 for page in sorted((Path(__file__).parent / "market").glob("*.html")):
     if page.name in published or page.name in {"index.html", "course.html"}:
         raise ValueError(f"Duplicate page: {page.name}")
