@@ -439,10 +439,39 @@ holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revi
 (output / "holdings.html").write_text(with_navigation("holdings.html", holdings), encoding="utf-8")
 published.add("holdings.html")
 # Include market and learning pages in every release. Live JSON stays on the server.
+site_dir = Path(__file__).parent
+earnings = json.loads((site_dir / 'earnings.json').read_text())
+stories = json.loads((site_dir / 'stories.json').read_text())
+template = (site_dir / 'analysis.html').read_text()
+reviews = earnings['reviews']
+for code, date, sales, last, profit, prior, url in earnings['facts']:
+    title, lead, question, first, second, watch, related = stories[code]
+    margin, old = profit / sales, prior / last
+    delta = (margin - old) * 100
+    sources = reviews[code][3:]
+    fields = dict(code=code, date=date, name=reviews[code][0], title=title, lead=lead,
+                  question=question, first=first, second=second, watch=watch,
+                  sales=f'{sales/100:,.2f}', profit=f'{profit/100:,.2f}',
+                  growth=f'{sales/last-1:+.1%}', change=f'{profit/prior-1:+.1%}',
+                  margin=f'{margin:.1%}', old=f'{old:.1%}', per=f'{margin*100:.1f}',
+                  delta=('上升' if delta>0 else '下降')+f' {abs(delta):.1f} ',
+                  method='第四财季按全年减去前三季累计值计算。' if code in ('AVGO','AAPL') else '',
+                  url=url, next=related.lower(), other=reviews[related][0], related=stories[related][0])
+    fields = {k: escape(v) for k,v in fields.items()}
+    fields['extra'] = ''.join(f'<a href="{escape(link)}" target="_blank" rel="noopener">公司说明 ↗</a>' for link in sources)
+    story = re.sub(r'{{(\w+)}}', lambda match: fields[match[1]], template)
+    filename = f'earnings-{code.lower()}.html'
+    (output / filename).write_text(with_navigation('earnings.html', story))
+    published.add(filename)
+
 for page in sorted((Path(__file__).parent / "market").glob("*.html")):
     if page.name in published or page.name in {"index.html", "course.html"}:
         raise ValueError(f"Duplicate page: {page.name}")
-    (output / page.name).write_text(with_navigation(page.name, page.read_text().replace("{{revision}}", revision)), encoding="utf-8")
+    html = page.read_text().replace("{{revision}}", revision)
+    if page.name == 'earnings.html':
+        for key, value in earnings.items():
+            html = html.replace('{{'+key+'}}', json.dumps(value, ensure_ascii=False))
+    (output / page.name).write_text(with_navigation(page.name, html), encoding="utf-8")
     published.add(page.name)
 for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
     with Image.open(source / 'nav-card-preview' / filename) as image:
