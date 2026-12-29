@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="b35e681b94ef9de1c8c4a6c75cad1da12dabb657">
+<meta name="source-revision" content="d6879275c5940bdae6fbc66e6c341127a23276f8">
 <title>币安开户奖励｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -46,8 +46,48 @@ html { scroll-padding-top: 16px; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.75 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
 a { color: var(--link); text-underline-offset: .18em; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
-#site-shell .market-links a[aria-current="page"] { background: var(--blue); color: var(--head); }
-.site-content { width: min(94%, 900px); margin: 28px auto 40px; }
+#site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: auto; }
+#site-shell .guide-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  gap: 3px;
+  padding: 4px;
+  background: #1b2738;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: #c2d2ef;
+}
+[data-theme=light] #site-shell .guide-tabs {
+  background: #eaf0fc;
+  border-color: #d6e2ff;
+  color: #456293;
+}
+#site-shell .guide-tabs a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 15px;
+  min-height: 41px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 9px;
+}
+#site-shell .guide-tabs a:hover { background: #4362fa1a; }
+#site-shell .guide-tabs a[aria-current] {
+  background: #4362fa;
+  color: white;
+  box-shadow: 0 3px 7px #4362fa26;
+}
+@media (max-width: 900px) {
+  #site-shell .guide-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: auto; }
+  #site-shell .guide-tabs a { padding: 0 4px; gap: 6px; font-size: 14px; }
+}
+@media (max-width: 460px) {
+  #site-shell .guide-tabs { grid-template-columns: repeat(2, 1fr); }
+}
+.site-content { width: min(94%, 900px); margin: 12px auto 40px; }
 .readme {
   padding: clamp(20px, 4vw, 40px);
   background: var(--surface);
@@ -87,7 +127,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
 .site-footer { border-top: 1px solid var(--line); padding: 22px clamp(24px,4.5vw,64px); font-size: 14px; color: var(--muted); }
 .site-footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 820px; margin: auto; }
 @media (max-width: 760px) {
-  .site-content { margin-block: 18px 28px; }
+  .site-content { margin-block: 12px 28px; }
   .readme { padding: 20px 16px; }
   .readme h1 { font-size: clamp(30px, 8vw, 43px); }
 }
@@ -149,7 +189,10 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 <span>夜间模式</span>
 </button>
 </nav></header>
-<div class="market-links" role="navigation" aria-label="捐赠与服务"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/donor-benefits.html">捐赠用户福利</a><a href="/proxy-donation.html">代捐赠</a><a href="/binance-promotion.html">币安活动</a><a href="/us-stocks.html">币安购买美股</a><a href="/app-downloads.html">App下载</a></div>
+<div class="market-links" role="navigation" aria-label="主导航">
+<a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a>
+</div>
+<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="捐赠与服务"><a href="https://ehentai.club/donate"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5"/></svg>捐赠教程</a><a href="/donor-benefits.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8"/></svg>捐赠用户福利</a><a href="/proxy-donation.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z"/></svg>代捐赠</a><a href="/binance-promotion.html" aria-current="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5"/></svg>币安活动</a><a href="/us-stocks.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5"/></svg>币安购买美股</a><a href="/app-downloads.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5"/></svg>App下载</a></div></div>
 </div>
 <main class="site-content">
 <article class="readme" id="readme"><h1 id="币安新用户活动">币安新用户活动</h1>
