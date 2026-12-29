@@ -30,6 +30,17 @@ figure h2{margin:0;font-size:19px}
 .sources{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .next{display:block;padding:18px 0;font-size:19px;font-weight:650}
 @media(max-width:600px){main{padding:0 5px}.byline{gap:4px}main p{font-size:16px}main .lead{font-size:17px}.metrics{gap:6px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{background:var(--tint);border-radius:8px;padding:5px 12px;font-size:14px}
+main :target{scroll-margin-top:22px}
+main table{width:100%;font-size:16px;border-collapse:collapse;margin:14px 0}
+main :is(td,th){padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}
+main th:first-child{text-align:left}
+main td:nth-child(3){font-weight:bold;color:var(--blue)}
+main thead{color:var(--soft)}
+#cash tbody tr:last-child{background:var(--tint);font-weight:650}
+@media(max-width:480px){main table{font-size:13px}main :is(td,th){padding:9px 1px}.jump a{padding:5px 7px;font-size:13px}}
+@media(max-width:355px){main table{font-size:12px}}
 </style></head><body>
 <style>
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
@@ -104,17 +115,29 @@ window.addEventListener('pageshow', event => {
 });
 updateThemeButton();
 }})()</script><main>
-<div class="byline"><a href="/earnings.html#TSLA">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 2 分钟</span></div>
+<div class="byline"><a href="/earnings.html#TSLA">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 3 分钟</span></div>
 <div class="brandline"><img src="/repo-media/logos/TSLA.png" alt=""><b>特斯拉 · TSLA</b> 财报精读</div>
 <h1>特斯拉毛利多了 4.4 亿美元，营业利润却少了 9 亿</h1><p class="lead">特斯拉本季营收与去年同期相差不到 0.2%。销售规模几乎没变，恰好可以看清成本和费用各自带来的影响。</p>
+<div class="jump"><a href="#business">业务与利润</a><a href="#cash">现金流对比</a><a href="#watch">下季看点</a></div>
 <figure><h2>这一季赚了多少？</h2>
 <div class="metrics"><div><small>营收（亿美元）</small><b>280.46</b><span>同比 -0.2%</span></div><div><small>营业利润（亿美元）</small><b>7.18</b><span>同比 -55.8%</span></div></div>
 <div class="pair"><b>营业利润率</b><small>同比下降 3.2 个百分点</small></div>
 <div class="pair">上年同期<b>5.8%</b></div><div class="track old"><i style="width:5.8%"></i></div>
 <div class="pair">本季<b>2.6%</b></div><div class="track"><i style="width:2.6%"></i></div>
 <figcaption>每 100 美元营收中，本季留下 2.6 美元营业利润。</figcaption></figure>
-<h2>多出来的毛利花到了哪里？</h2><p>毛利从 50.54 亿美元增至 54.94 亿美元。与此同时，毛利与营业利润之间的费用由 34.30 亿美元升至 47.76 亿美元。新增费用 13.46 亿美元，超过新增毛利的三倍。</p><p>两项相抵，营业利润减少 9.06 亿美元。若营收与费用保持本季水平，要恢复去年同期的营业利润，毛利率需要再提升约 3.2 个百分点。这个测算给出了恢复利润所需的幅度。</p>
-<div class="note"><h2>下季看什么？</h2><p>把单季毛利额和营业费用额并排比较。即使毛利率继续改善，只有新增毛利超过新增费用，营业利润才会同步回升。</p></div>
-<div class="sources">数据来源 <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/0001628280-26-066738-index.html" target="_blank" rel="noopener">SEC 财报原文 ↗</a><span>按美国通用会计准则计算，文中情景测算仅供比较。</span></div>
+<h2 id="business">多出来的毛利花到了哪里？</h2><p>毛利从 50.54 亿美元增至 54.94 亿美元。与此同时，毛利与营业利润之间的费用由 34.30 亿美元升至 47.76 亿美元。新增费用 13.46 亿美元，超过新增毛利的三倍。</p><p>两项相抵，营业利润减少 9.06 亿美元。若营收与费用保持本季水平，要恢复去年同期的营业利润，毛利率需要再提升约 3.2 个百分点。这个测算给出了恢复利润所需的幅度。</p>
+<h2>营收几乎没变，三块业务却走向不同方向</h2>
+<p>汽车总收入同比减少 6.45 亿美元，能源生产与储能收入减少 5.34 亿美元，服务及其他收入增加 11.30 亿美元。三项相抵，正好是公司收入减少的 0.49 亿美元。用总收入判断汽车需求，会忽略服务业务填补的缺口。</p>
+<p>费用端，研发从 16.30 亿增至 27.61 亿美元。公司提到机器人、芯片、电池和新车型等投入，也提到股权激励增加。研发增量约占毛利以下费用净增量的 84%，是本季利润承压最值得跟踪的一项。</p>
+<figure id="cash"><h2>从利润到现金</h2><small>单季 · 亿美元</small>
+<table><thead><tr><th>项目</th><th>上年同期</th><th>本季</th><th>增减额</th></tr></thead>
+<tbody><tr><th>净利润</th><td>13.73</td><td>7.87</td><td>-5.86</td></tr><tr><th>经营现金流</th><td>62.38</td><td>62.63</td><td>+0.25</td></tr><tr><th>资本支出</th><td>22.48</td><td>47.32</td><td>+24.84</td></tr><tr><th>扣除支出后</th><td>39.90</td><td>15.31</td><td>-24.59</td></tr></tbody></table><figcaption>最后一行按经营现金流减去购建固定资产的现金支出计算，不扣除融资租赁本金，也不抵减补贴或资产出售收入。与公司自定义的自由现金流可能不同。</figcaption></figure>
+<h2>经营回款几乎没变，可用现金却少了六成</h2>
+<p>本季经营活动产生 62.63 亿美元现金，上年同期为 62.38 亿美元。差异主要发生在投资端，固定资产现金支出从 22.48 亿增至 47.32 亿美元。扣掉这笔支出，现金余量从 39.90 亿降到 15.31 亿美元。</p>
+<p>研发费用通常影响当期利润，新建产线和设备则通过未来折旧逐步影响利润。两类投入同时扩大，既会压低本季利润，也会让未来产品需要承担更多固定成本。</p>
+<h2>什么样的改善才算真正恢复？</h2>
+<p>服务收入填补了销售缺口，但不同业务每美元收入带来的毛利并不相同。下一步要拆开汽车与储能毛利，再看新产线利用率。如果仅靠减少设备采购改善现金流，核心业务的盈利能力仍需另外验证。</p>
+<div id="watch" class="note"><h2>下季看什么？</h2><p>把单季毛利额和营业费用额并排比较。即使毛利率继续改善，只有新增毛利超过新增费用，营业利润才会同步回升。</p></div>
+<div class="sources"><a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.html" target="_blank" rel="noopener">10-Q 正式申报 · 2026-10-22 ↗</a><a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/0001628280-26-066738-index.html" target="_blank" rel="noopener">业绩公告 ↗</a><span>按美国通用会计准则计算。现金流量表若披露累计数，单季取本期累计减去上季末同一财年累计值。文中假设测算不代表公司预测。</span></div>
 <a class="next" href="/earnings-meta.html"><small>继续阅读 · Meta</small><br>Meta 营收涨了 26%，利润率为什么几乎减半？ →</a>
 </main></body></html>

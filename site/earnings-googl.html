@@ -30,6 +30,17 @@ figure h2{margin:0;font-size:19px}
 .sources{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .next{display:block;padding:18px 0;font-size:19px;font-weight:650}
 @media(max-width:600px){main{padding:0 5px}.byline{gap:4px}main p{font-size:16px}main .lead{font-size:17px}.metrics{gap:6px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{background:var(--tint);border-radius:8px;padding:5px 12px;font-size:14px}
+main :target{scroll-margin-top:22px}
+main table{width:100%;font-size:16px;border-collapse:collapse;margin:14px 0}
+main :is(td,th){padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}
+main th:first-child{text-align:left}
+main td:nth-child(3){font-weight:bold;color:var(--blue)}
+main thead{color:var(--soft)}
+#cash tbody tr:last-child{background:var(--tint);font-weight:650}
+@media(max-width:480px){main table{font-size:13px}main :is(td,th){padding:9px 1px}.jump a{padding:5px 7px;font-size:13px}}
+@media(max-width:355px){main table{font-size:12px}}
 </style></head><body>
 <style>
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
@@ -104,17 +115,29 @@ window.addEventListener('pageshow', event => {
 });
 updateThemeButton();
 }})()</script><main>
-<div class="byline"><a href="/earnings.html#GOOGL">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 2 分钟</span></div>
+<div class="byline"><a href="/earnings.html#GOOGL">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 3 分钟</span></div>
 <div class="brandline"><img src="/repo-media/logos/GOOGL.png" alt=""><b>谷歌 · GOOGL</b> 财报精读</div>
 <h1>谷歌主业多赚 93 亿美元，净利润少了 85 亿美元</h1><p class="lead">同一季度，谷歌的营业利润增长约三成，净利润却下降约四分之一。要看懂这个反差，先把搜索、广告和云业务与投资估值分开。</p>
+<div class="jump"><a href="#business">业务与利润</a><a href="#cash">现金流对比</a><a href="#watch">下季看点</a></div>
 <figure><h2>这一季赚了多少？</h2>
 <div class="metrics"><div><small>营收（亿美元）</small><b>1,275.77</b><span>同比 +24.7%</span></div><div><small>营业利润（亿美元）</small><b>405.76</b><span>同比 +29.9%</span></div></div>
 <div class="pair"><b>营业利润率</b><small>同比上升 1.3 个百分点</small></div>
 <div class="pair">上年同期<b>30.5%</b></div><div class="track old"><i style="width:30.5%"></i></div>
 <div class="pair">本季<b>31.8%</b></div><div class="track"><i style="width:31.8%"></i></div>
 <figcaption>每 100 美元营收中，本季留下 31.8 美元营业利润。</figcaption></figure>
-<h2>一笔未实现亏损如何影响财报？</h2><p>公司披露，本季其他收支净额为负 82 亿美元，主要受到 SpaceX 股价下跌导致的未实现投资亏损影响。持仓没有卖出也可能产生账面损益，这项变动不会直接减少广告收入。</p><p>营业利润由 312.28 亿美元升至 405.76 亿美元，净利润由 349.79 亿美元降至 264.68 亿美元。两条增量相差约 178 亿美元。这个差额还包含上年基数、其他非经营项目和税费，不能全部归因于 SpaceX。</p>
-<div class="note"><h2>下季看什么？</h2><p>先看营业利润率能否维持在三成以上，再把其他收支和税项分别列出。这样就能分辨净利润反弹有多少来自主营业务。</p></div>
-<div class="sources">数据来源 <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.html" target="_blank" rel="noopener">SEC 财报原文 ↗</a><a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算，文中情景测算仅供比较。</span></div>
+<h2 id="business">一笔未实现亏损如何影响财报？</h2><p>公司披露，本季其他收支净额为负 82 亿美元，主要受到 SpaceX 股价下跌导致的未实现投资亏损影响。持仓没有卖出也可能产生账面损益，这项变动不会直接减少广告收入。</p><p>营业利润由 312.28 亿美元升至 405.76 亿美元，净利润由 349.79 亿美元降至 264.68 亿美元。两条增量相差约 178 亿美元。这个差额还包含上年基数、其他非经营项目和税费，不能全部归因于 SpaceX。</p>
+<h2>搜索赚钱，云业务贡献了多少新利润？</h2>
+<p>搜索及其他广告收入为 633 亿美元，同比增长 12%。谷歌云收入为 307 亿美元，同比增长 103%。按管理层公布的舍入数字估算，云业务规模不到搜索的一半，新增收入却超过 155 亿美元，约占全公司营收增量的六成。</p>
+<p>云业务的营业利润率从 23.7% 升至 36.2%，本季营业利润达 111 亿美元。按上年收入与利润率粗算，云业务贡献了集团营业利润增量的约八成。管理层还指出，TPU 系统销售贡献可观，不能把全部增长都当作持续收取的云服务费。</p>
+<figure id="cash"><h2>从利润到现金</h2><small>单季 · 亿美元</small>
+<table><thead><tr><th>项目</th><th>上年同期</th><th>本季</th><th>增减额</th></tr></thead>
+<tbody><tr><th>净利润</th><td>349.79</td><td>264.68</td><td>-85.11</td></tr><tr><th>经营现金流</th><td>484.14</td><td>422.90</td><td>-61.24</td></tr><tr><th>资本支出</th><td>239.53</td><td>513.55</td><td>+274.02</td></tr><tr><th>扣除支出后</th><td>244.61</td><td>-90.65</td><td>-335.26</td></tr></tbody></table><figcaption>最后一行按经营现金流减去购建固定资产的现金支出计算，不扣除融资租赁本金，也不抵减补贴或资产出售收入。与公司自定义的自由现金流可能不同。</figcaption></figure>
+<h2>云业务利润率提高，设备投入却先把现金用完了</h2>
+<p>经营现金流同比下降约 61 亿美元，购买固定资产支出却增加约 274 亿美元。本季前者低于后者约 91 亿美元，去年同期则有约 245 亿美元结余。对比两季，资金余量变化约 335 亿美元。</p>
+<p>未实现投资损失会影响利润，却不要求公司为股价下跌支付等额现金。评估投资强度时，设备采购是更直接的信号。资本支出还支持搜索等业务，不能把全部投入都用谷歌云的当季利润去衡量。</p>
+<h2>云收入翻倍之后，什么能验证增长质量？</h2>
+<p>持续使用的算力通常会随客户工作负载反复产生收入，而一次大型系统交付会抬高单季销售额。下一季要结合管理层披露的硬件交付节奏与云利润率，判断新客户的算力消耗能否接续增长。</p>
+<div id="watch" class="note"><h2>下季看什么？</h2><p>先看营业利润率能否维持在三成以上，再把其他收支和税项分别列出。这样就能分辨净利润反弹有多少来自主营业务。</p></div>
+<div class="sources"><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.html" target="_blank" rel="noopener">10-Q 正式申报 · 2026-10-29 ↗</a><a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/0001652044-26-000080-index.html" target="_blank" rel="noopener">业绩公告 ↗</a><a href="https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算。现金流量表若披露累计数，单季取本期累计减去上季末同一财年累计值。文中假设测算不代表公司预测。</span></div>
 <a class="next" href="/earnings-amzn.html"><small>继续阅读 · 亚马逊</small><br>亚马逊主业多赚 107 亿美元，净利润怎么还少了？ →</a>
 </main></body></html>

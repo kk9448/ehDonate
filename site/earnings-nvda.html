@@ -30,6 +30,17 @@ figure h2{margin:0;font-size:19px}
 .sources{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .next{display:block;padding:18px 0;font-size:19px;font-weight:650}
 @media(max-width:600px){main{padding:0 5px}.byline{gap:4px}main p{font-size:16px}main .lead{font-size:17px}.metrics{gap:6px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{background:var(--tint);border-radius:8px;padding:5px 12px;font-size:14px}
+main :target{scroll-margin-top:22px}
+main table{width:100%;font-size:16px;border-collapse:collapse;margin:14px 0}
+main :is(td,th){padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}
+main th:first-child{text-align:left}
+main td:nth-child(3){font-weight:bold;color:var(--blue)}
+main thead{color:var(--soft)}
+#cash tbody tr:last-child{background:var(--tint);font-weight:650}
+@media(max-width:480px){main table{font-size:13px}main :is(td,th){padding:9px 1px}.jump a{padding:5px 7px;font-size:13px}}
+@media(max-width:355px){main table{font-size:12px}}
 </style></head><body>
 <style>
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
@@ -104,17 +115,29 @@ window.addEventListener('pageshow', event => {
 });
 updateThemeButton();
 }})()</script><main>
-<div class="byline"><a href="/earnings.html#NVDA">← 返回美股财报</a><span>报告期截至 2026-10-25 · 约 2 分钟</span></div>
+<div class="byline"><a href="/earnings.html#NVDA">← 返回美股财报</a><span>报告期截至 2026-10-25 · 约 3 分钟</span></div>
 <div class="brandline"><img src="/repo-media/logos/NVDA.png" alt=""><b>英伟达 · NVDA</b> 财报精读</div>
 <h1>英伟达单季营收突破千亿美元，下一道考题是集中度</h1><p class="lead">英伟达本季收入 1,158 亿美元，其中约 1,076 亿美元来自数据中心。换句话说，每 100 美元收入里，约 93 美元来自同一业务。</p>
+<div class="jump"><a href="#business">业务与利润</a><a href="#cash">现金流对比</a><a href="#watch">下季看点</a></div>
 <figure><h2>这一季赚了多少？</h2>
 <div class="metrics"><div><small>营收（亿美元）</small><b>1,158.44</b><span>同比 +103.2%</span></div><div><small>营业利润（亿美元）</small><b>775.20</b><span>同比 +115.3%</span></div></div>
 <div class="pair"><b>营业利润率</b><small>同比上升 3.7 个百分点</small></div>
 <div class="pair">上年同期<b>63.2%</b></div><div class="track old"><i style="width:63.2%"></i></div>
 <div class="pair">本季<b>66.9%</b></div><div class="track"><i style="width:66.9%"></i></div>
 <figcaption>每 100 美元营收中，本季留下 66.9 美元营业利润。</figcaption></figure>
-<h2>数据中心几乎决定了增长速度</h2><p>数据中心收入同比增长 110%，快于全公司约 103% 的增幅。即使其余业务保持增长，它们目前的规模也很难抵消数据中心增速的明显变化。业务集中度与单个客户的集中度是两个不同指标。</p><p>利润还有另一层变化。毛利率提高约 1.4 个百分点，营业利润率却提高约 3.7 个百分点。两者之间的差额，说明每美元收入分摊的营业费用也在下降。</p>
-<div class="note"><h2>下季看什么？</h2><p>把数据中心收入环比增速和毛利率放在一起看。若销售增长同时伴随毛利率明显回落，需要留意新产品交付成本和产品组合。</p></div>
-<div class="sources">数据来源 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html" target="_blank" rel="noopener">SEC 财报原文 ↗</a><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算，文中情景测算仅供比较。</span></div>
-<a class="next" href="/earnings-avgo.html"><small>继续阅读 · 博通</small><br>博通新赚的每 100 美元收入，留下了 68 美元 →</a>
+<h2 id="business">数据中心几乎决定了增长速度</h2><p>数据中心收入同比增长 110%，快于全公司约 103% 的增幅。即使其余业务保持增长，它们目前的规模也很难抵消数据中心增速的明显变化。业务集中度与单个客户的集中度是两个不同指标。</p><p>利润还有另一层变化。毛利率提高约 1.4 个百分点，营业利润率却提高约 3.7 个百分点。两者之间的差额，说明每美元收入分摊的营业费用也在下降。</p>
+<h2>新增收入里，数据中心拿走了多少？</h2>
+<p>数据中心同比增加 563.95 亿美元，而公司全部收入增加 588.38 亿美元。两者相除，约 96% 的增量来自数据中心。公司将计算与网络业务的增长归因于 Blackwell Ultra 基础设施需求和新一代 Rubin 系统上市。</p>
+<p>财报还披露，三家直接客户分别占本季收入的 14%、11% 和 11%。合计 36% 反映销售渠道集中程度。由于直接买方包括代工厂、系统集成商和云厂商，最终使用 GPU 的客户可能更分散，也可能通过多个渠道重复采购。</p>
+<figure id="cash"><h2>从利润到现金</h2><small>单季 · 亿美元</small>
+<table><thead><tr><th>项目</th><th>上年同期</th><th>本季</th><th>增减额</th></tr></thead>
+<tbody><tr><th>净利润</th><td>319.10</td><td>652.87</td><td>+333.77</td></tr><tr><th>经营现金流</th><td>237.51</td><td>482.54</td><td>+245.03</td></tr><tr><th>资本支出</th><td>16.36</td><td>44.22</td><td>+27.86</td></tr><tr><th>扣除支出后</th><td>221.15</td><td>438.32</td><td>+217.17</td></tr></tbody></table><figcaption>最后一行按经营现金流减去购建固定资产的现金支出计算，不扣除融资租赁本金，也不抵减补贴或资产出售收入。英伟达还包括无形资产采购。与公司自定义的自由现金流可能不同。</figcaption></figure>
+<h2>利润超过 650 亿美元，回款为什么少了 170 亿？</h2>
+<p>本季经营现金流为净利润的约 74%。净利润与经营现金流相差 170.33 亿美元。财年初至本季末，应收账款由 384.66 亿增至 810.33 亿美元。这是九个月的余额变化，不能直接用来解释单季全部差额，但能看出快速扩张需要多少额外信用。</p>
+<p>两家直接客户占季末应收账款的 35%。大客户集中交付时，验收与付款节奏会显著影响季度现金流。还要对照后续回款，才能判断应收增加究竟来自正常账期，还是付款条件放宽。</p>
+<h2>为什么要一起看库存和客户资本支出？</h2>
+<p>季末库存达 397.24 亿美元，约为上年同期的两倍。新系统放量时提前准备零部件可以减少缺货，但产品换代也意味着旧平台的库存可能更快贬值。若云厂商推迟机房投产，订单交付、库存周转和回款可能同时承压。</p>
+<div id="watch" class="note"><h2>下季看什么？</h2><p>把数据中心收入环比增速和毛利率放在一起看。若销售增长同时伴随毛利率明显回落，需要留意新产品交付成本和产品组合。</p></div>
+<div class="sources"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html" target="_blank" rel="noopener">10-Q 正式申报 · 2026-12-09 ↗</a><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/0001045810-26-000088-index.html" target="_blank" rel="noopener">业绩公告 ↗</a><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算。现金流量表若披露累计数，单季取本期累计减去上季末同一财年累计值。文中假设测算不代表公司预测。</span></div>
+<a class="next" href="/earnings-avgo.html"><small>继续阅读 · 博通</small><br>博通每新增 100 美元营收，为何能多赚 68 美元？ →</a>
 </main></body></html>

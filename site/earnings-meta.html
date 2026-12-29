@@ -30,6 +30,17 @@ figure h2{margin:0;font-size:19px}
 .sources{padding-bottom:16px;border-bottom:1px solid var(--line)}
 .next{display:block;padding:18px 0;font-size:19px;font-weight:650}
 @media(max-width:600px){main{padding:0 5px}.byline{gap:4px}main p{font-size:16px}main .lead{font-size:17px}.metrics{gap:6px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump a{background:var(--tint);border-radius:8px;padding:5px 12px;font-size:14px}
+main :target{scroll-margin-top:22px}
+main table{width:100%;font-size:16px;border-collapse:collapse;margin:14px 0}
+main :is(td,th){padding:10px 5px;text-align:right;border-bottom:1px solid var(--line)}
+main th:first-child{text-align:left}
+main td:nth-child(3){font-weight:bold;color:var(--blue)}
+main thead{color:var(--soft)}
+#cash tbody tr:last-child{background:var(--tint);font-weight:650}
+@media(max-width:480px){main table{font-size:13px}main :is(td,th){padding:9px 1px}.jump a{padding:5px 7px;font-size:13px}}
+@media(max-width:355px){main table{font-size:12px}}
 </style></head><body>
 <style>
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
@@ -104,17 +115,29 @@ window.addEventListener('pageshow', event => {
 });
 updateThemeButton();
 }})()</script><main>
-<div class="byline"><a href="/earnings.html#META">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 2 分钟</span></div>
+<div class="byline"><a href="/earnings.html#META">← 返回美股财报</a><span>报告期截至 2026-09-30 · 约 3 分钟</span></div>
 <div class="brandline"><img src="/repo-media/logos/META.png" alt=""><b>Meta · META</b> 财报精读</div>
 <h1>Meta 营收涨了 26%，利润率为什么几乎减半？</h1><p class="lead">把一笔 99 亿美元的诉讼费用单独列出来，Meta 的营业利润会从同比下降变为增长。但即使这样算，利润率仍没回到去年。</p>
+<div class="jump"><a href="#business">业务与利润</a><a href="#cash">现金流对比</a><a href="#watch">下季看点</a></div>
 <figure><h2>这一季赚了多少？</h2>
 <div class="metrics"><div><small>营收（亿美元）</small><b>646.01</b><span>同比 +26.1%</span></div><div><small>营业利润（亿美元）</small><b>129.88</b><span>同比 -36.8%</span></div></div>
 <div class="pair"><b>营业利润率</b><small>同比下降 20.0 个百分点</small></div>
 <div class="pair">上年同期<b>40.1%</b></div><div class="track old"><i style="width:40.1%"></i></div>
 <div class="pair">本季<b>20.1%</b></div><div class="track"><i style="width:20.1%"></i></div>
 <figcaption>每 100 美元营收中，本季留下 20.1 美元营业利润。</figcaption></figure>
-<h2>拿掉诉讼费用，还差多少？</h2><p>本季营业利润为 129.88 亿美元。假设只加回这笔费用，营业利润为 228.88 亿美元，比去年同期高约 11.5%。这是为了比较而做的假设计算，实际申报值仍是 129.88 亿美元。</p><p>按同样假设，营业利润率约 35.4%，比去年同期的 40.1% 低约 4.7 个百分点。这说明诉讼费用解释了大部分跌幅，但其他成本费用的增长也超过了营收增长。</p>
-<div class="note"><h2>下季看什么？</h2><p>下一期比较费用时，先核对法律费用是否再次出现，再看日常支出增速。即便没有同等规模的诉讼费用，利润率也未必自动回到四成。</p></div>
-<div class="sources">数据来源 <a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.html" target="_blank" rel="noopener">SEC 财报原文 ↗</a><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算，文中情景测算仅供比较。</span></div>
+<h2 id="business">拿掉诉讼费用，还差多少？</h2><p>本季营业利润为 129.88 亿美元。假设只加回这笔费用，营业利润为 228.88 亿美元，比去年同期高约 11.5%。这是为了比较而做的假设计算，实际申报值仍是 129.88 亿美元。</p><p>按同样假设，营业利润率约 35.4%，比去年同期的 40.1% 低约 4.7 个百分点。这说明诉讼费用解释了大部分跌幅，但其他成本费用的增长也超过了营收增长。</p>
+<h2>广告收入增长 26%，靠的是流量还是提价？</h2>
+<p>两个因素都在起作用。应用家族广告展示量增长 10%，平均每条广告价格上涨 14%。两项相乘得到约 25.4% 的增长，与实际广告收入增长约 26% 接近，差异受披露精度影响。</p>
+<p>本季广告收入为 630.61 亿美元，约占公司营收的 98%。研发费用增长约 32%，达到 200.54 亿美元。Reality Labs 营业亏损从 44.32 亿缩小至 41.29 亿美元，因此集团营业利润的骤降很难归因于这个部门亏损扩大。</p>
+<figure id="cash"><h2>从利润到现金</h2><small>单季 · 亿美元</small>
+<table><thead><tr><th>项目</th><th>上年同期</th><th>本季</th><th>增减额</th></tr></thead>
+<tbody><tr><th>净利润</th><td>27.09</td><td>98.60</td><td>+71.51</td></tr><tr><th>经营现金流</th><td>299.99</td><td>327.85</td><td>+27.86</td></tr><tr><th>资本支出</th><td>188.29</td><td>339.42</td><td>+151.13</td></tr><tr><th>扣除支出后</th><td>111.70</td><td>-11.57</td><td>-123.27</td></tr></tbody></table><figcaption>最后一行按经营现金流减去购建固定资产的现金支出计算，不扣除融资租赁本金，也不抵减补贴或资产出售收入。与公司自定义的自由现金流可能不同。</figcaption></figure>
+<h2>扣掉诉讼影响，也绕不开机房支出</h2>
+<p>经营现金流同比多了 27.86 亿美元，物业设备现金采购却多了 151.13 亿美元。上年同期经营回款扣除设备采购后尚余 111.70 亿美元，本季出现 11.57 亿美元缺口。即使暂时不讨论诉讼费用，扩张仍显著改变了资金余量。</p>
+<p>法律费用确认的季度和实际支付时间可能不同，不能简单把 99 亿美元也加回现金流。本表也没有扣除融资租赁本金，和公司披露的自由现金流定义存在差异。</p>
+<h2>广告价格是下一季的关键变量</h2>
+<p>若展示量继续增长 10%，但平均广告价格不再上涨，同样的乘法对应约 10% 的收入增长。这个假设说明提价对本季增速的重要性。若广告客户减少竞价，而研发和折旧仍增长，经营利润率恢复速度可能慢于预期。</p>
+<div id="watch" class="note"><h2>下季看什么？</h2><p>下一期比较费用时，先核对法律费用是否再次出现，再看日常支出增速。即便没有同等规模的诉讼费用，利润率也未必自动回到四成。</p></div>
+<div class="sources"><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.html" target="_blank" rel="noopener">10-Q 正式申报 · 2026-10-22 ↗</a><a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/0001628280-26-066700-index.html" target="_blank" rel="noopener">业绩公告 ↗</a><a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/" target="_blank" rel="noopener">公司说明 ↗</a><span>按美国通用会计准则计算。现金流量表若披露累计数，单季取本期累计减去上季末同一财年累计值。文中假设测算不代表公司预测。</span></div>
 <a class="next" href="/earnings-tsla.html"><small>继续阅读 · 特斯拉</small><br>特斯拉毛利多了 4.4 亿美元，营业利润却少了 9 亿 →</a>
 </main></body></html>
