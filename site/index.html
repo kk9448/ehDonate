@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="4b974d8e81d0d864cd6245e882e8bc504f5f5804">
+<meta name="source-revision" content="3a4905b5d559381ca5b95f1715cbf951815866bd">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -123,11 +123,11 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company :last-child{margin-left:0}.company small{font-size:11px}}
 </style>
 <style>
-.market-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.market-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,27%,380px);gap:20px;margin-top:24px}
 .market-row>section{display:flex;flex-direction:column;min-width:0}
 .market-row>section>h2{min-height:36px;margin:0 0 10px}
 .market-row .list:not(.mag7-panel){grid-auto-rows:1fr}
-@media(max-width:930px){.market-row{grid-template-columns:1fr}}
+@media(max-width:1080px){.market-row{grid-template-columns:1fr}}
 .list.mag7-panel{display:flex;flex-direction:column;container-type:inline-size;padding:6px 16px 10px;min-width:0;font:14px/1.25 system-ui;font-variant-numeric:tabular-nums;--muted:#b5bdd1;--up:#00c2aa;--down:#ff4985}
 [data-theme=light] .mag7-panel{--muted:#606d86;--up:#00816e;--down:#c52460}
 #mag7-quotes{display:grid;flex:1;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:8px}
@@ -152,19 +152,29 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:900px){.guide-calendar{grid-template-columns:1fr}}
 @media(max-width:550px){#guides .cover{aspect-ratio:1.25}#guides .card{gap:3px 12px}#guides small{font-size:12px}}
 </style><style>
-.list.mag7-panel{padding:10px 18px 14px;font-size:16px}
-.mag7-panel a{grid-template-columns:36px minmax(0,1fr) 86px 70px;padding:9px 0}
-.mag7-panel small,.mag7-panel footer{font-size:12px}
-@container(max-width:635px){#mag7-quotes{grid-template-columns:1fr;row-gap:3px}.mag7-panel a{padding:7px 0}}
-@media(max-width:460px){.list.mag7-panel{padding:8px 12px 12px;font-size:15px}.mag7-panel a{grid-template-columns:30px minmax(0,1fr) 76px 63px;gap:4px}.mag7-panel small{font-size:11px}}
-@container(min-width:535px) and (max-width:635px){#mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:8px}.mag7-panel a{grid-template-columns:30px 1fr 74px 60px;font-size:14px;padding:9px 0;gap:4px}.mag7-panel small{font-size:11px}}
-@media(min-width:1038px) and (max-width:1450px){
-#mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:8px}
-.mag7-panel a{min-height:55px}
-@container(max-width:635px){.mag7-panel a{grid-template-columns:32px 1fr 80px 65px;gap:4px;font-size:15px;padding:8px 0}.mag7-panel small{font-size:11px}}
-@container(max-width:525px){.mag7-panel a{grid-template-columns:24px 1fr 63px 52px;font-size:13px;gap:2px}.mag7-panel small{font-size:10px}}
+ .list.mag7-panel{padding:10px 16px 12px}
+.market-row .company{padding:10px 13px;gap:7px;white-space:nowrap}
+.market-row .company :last-child{margin-left:3px}
+.mag7-panel a{grid-template-columns:28px minmax(0,1fr) 84px 60px;gap:4px;min-height:54px;white-space:nowrap}
+.mag7-panel .index-icon{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;color:white;font:700 12px system-ui}
+#mag7-quotes{column-gap:16px}
+@container(min-width:690px) and (max-width:763px){
+ #mag7-quotes{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:12px}
+ .mag7-panel a{grid-template-columns:24px minmax(0,1fr) 76px 56px;gap:3px;font-size:13px}
+ .mag7-panel small{font-size:10px}
 }
-@media(min-width:1038px) and (max-width:1216px){.mag7-panel a{min-height:51.25px}}
+@container(min-width:764px){
+ #mag7-quotes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .mag7-panel a:nth-child(3n){border-left:1px solid var(--line);padding-left:12px}
+}
+@container(min-width:880px){
+ .mag7-panel a{grid-template-columns:32px minmax(0,1fr) 90px 65px;gap:6px;font-size:15px}
+ .mag7-panel small{font-size:12px}
+}
+@container(max-width:535px){
+ .mag7-panel a{min-height:44px}
+}
+@media(max-width:380px){.market-row .company{padding:9px 8px;gap:5px}.market-row .company small{display:none}.market-row .company a{margin-left:auto}}
 .briefs h2 a{margin-left:auto;gap:8px}
 .briefs .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .briefs .card{display:flex;gap:15px;align-items:center}
@@ -201,7 +211,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h2 id="mag7-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 15l5-6 4 3 6-8m-6 0h6v6"/></svg>美股行情</h2>
 <div class="list mag7-panel">
 <div id="mag7-quotes"></div>
-<footer>腾讯行情 · 美元 · 可能延迟<time id="mag7-time"></time></footer>
+<footer>腾讯行情 / TradingView · 股票美元，指数点位 · 可能延迟<time id="mag7-time"></time></footer>
 </div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><img class="mark" alt="" src="/repo-media/logos/AMZN.png"><strong>亚马逊</strong><small>AMZN</small><a href="https://13f.info/cusip/023135106" target="_blank" rel="noopener" aria-label="亚马逊机构持仓">持仓 ↗</a><a href="/earnings-amzn.html" aria-label="读亚马逊财报分析">读研究 〉</a></div>
 <div class="company"><img class="mark" alt="" src="/repo-media/logos/MU.png"><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><a href="/earnings-mu.html" aria-label="读美光财报分析">读研究 〉</a></div>
 <div class="company"><img class="mark" alt="" src="/repo-media/logos/NVDA.png"><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><a href="/earnings-nvda.html" aria-label="读英伟达财报分析">读研究 〉</a></div>
@@ -214,39 +224,70 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
  const stocks = [["AAPL", "苹果", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXIpIiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTEzIDEwLjU5N2E0LjgzIDQuODMgMCAwMS0uNjc4IDEuMjg3Yy0uMjY5LjM2My0uNDg5LjYxNC0uNjU4Ljc1My0uMjYyLjIzLS41NDQuMzQ3LS44NDUuMzUzLS4yMTcgMC0uNDc4LS4wNTktLjc4Mi0uMTc3YTIuMzQgMi4zNCAwIDAwLS44NC0uMTc2Yy0uMjY4IDAtLjU1Ni4wNTgtLjg2NC4xNzYtLjMwOS4xMTgtLjU1OC4xOC0uNzQ4LjE4Ni0uMjg4LjAxMi0uNTc3LS4xMDgtLjg2NC0uMzYyLS4xODQtLjE1MS0uNDEzLS40MTItLjY4OC0uNzhhNS4yODkgNS4yODkgMCAwMS0uNzI4LTEuMzdBNC43NzcgNC43NzcgMCAwMTUgOC44NTdjMC0uNjAzLjEzOC0xLjEyNC40MTMtMS41NmEyLjQyNCAyLjQyNCAwIDAxMi4wMzQtMS4xNDJjLjIzIDAgLjUzMS4wNjguOTA1LjIuMzczLjEzMy42MTIuMi43MTcuMi4wNzkgMCAuMzQ1LS4wNzkuNzk2LS4yMzYuNDI2LS4xNDUuNzg3LS4yMDUgMS4wODItLjE4Mi43OTkuMDYyIDEuMzk5LjM2IDEuNzk4Ljg5OC0uNzE0LjQxLTEuMDY4Ljk4NS0xLjA2MSAxLjcyMi4wMDcuNTc0LjIyNiAxLjA1My42NTggMS40MzIuMTk2LjE3Ni40MTUuMzEyLjY1OC40MDl6TTEwLjk5IDRjLjAwNi4wNi4wMS4xMi4wMS4xOCAwIC40NS0uMTc0Ljg3LS41MiAxLjI2LS40MTcuNDYyLS45MjIuNzMtMS40Ny42ODdhMS4zMjUgMS4zMjUgMCAwMS0uMDEtLjE3YzAtLjQzMy4xOTgtLjg5NS41NS0xLjI3My4xNzYtLjE5Mi40LS4zNS42NzEtLjQ3OEEyLjA5IDIuMDkgMCAwMTEwLjk5IDR6IiBmaWxsPSIjZmZmIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyIiB4MT0iMy4zNDkiIHkxPSIzLjEyMiIgeDI9IjIxLjkwNCIgeTI9IjI0LjQzNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMxQTFFMjEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNjA2MEEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4="], ["MSFT", "微软", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9IiNGMEYzRkEiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBmaWxsPSIjRjA1MDJBIiBkPSJNNSA1aDR2NEg1eiIvPjxwYXRoIGZpbGw9IiM4MkJBMjIiIGQ9Ik05IDVoNHY0SDl6Ii8+PHBhdGggZmlsbD0iI0ZEQjkyQyIgZD0iTTkgOWg0djRIOXoiLz48cGF0aCBmaWxsPSIjMUNBN0VEIiBkPSJNNSA5aDR2NEg1eiIvPjwvc3ZnPg=="], ["NVDA", "英伟达", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXIpIiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTQuMjI2IDguNDQ0UzUuMzM0IDYuNzUyIDcuNSA2LjU4NVY2QzUuMSA2LjE5NCAzIDguMzIgMyA4LjMyUzQuMiAxMS42ODcgNy41IDEydi0uNjIyYy0yLjQyMi0uMzA3LTMuMjc0LTIuOTM0LTMuMjc0LTIuOTM0em0zLjI3NCAxLjc2di41NjljLTEuODMtLjMyOS0yLjM2MS0yLjI0Ni0yLjM2MS0yLjI0NnMuOTAxLS45OCAyLjM2MS0xLjE0di42MjVjLS43NjYtLjA5My0xLjM5LjYyOC0xLjM5LjYyOHMuMzU4IDEuMjE0IDEuMzkgMS41NjN6TTcuNSA1djFjLjA3LS4wMDUuMTE4LS4wMS4xODktLjAxMiAyLjcyOC0uMDkzIDQuNTA1IDIuMzMzIDQuNTA1IDIuMzMzcy0yLjA0MSAyLjUtNC4xNjggMi41Yy0uMTk1IDAtLjM1NS0uMDE3LS41MjYtLjA0OHYuNjA1Yy4xNDcuMDE5LjI3Ni4wMy40MzQuMDMgMS45OCAwIDMuNDEtLjk1NiA0Ljc5Ny0yLjE2Mi4yMy4xODYgMS4xNy42MzcgMS4zNjQuODM0LTEuMzE4IDEuMTEyLTQuMzkgMS45NDYtNi4xMyAxLjk0Ni0uMTY4IDAtLjMwNy0uMDEtLjQ2NS0uMDI2djFIMTVWNUg3LjV6bTAgMi4zODd2LS44MDJjLjA3LS4wMDUuMTE3LS4wMDkuMTg5LS4wMSAxLjk2Mi0uMDYzIDMuMjQ5IDEuNzc3IDMuMjQ5IDEuNzc3cy0xLjM5IDEuOTQ1LTIuODggMS45NDVjLS4yMTUgMC0uMzg1LS4wMzUtLjU1OC0uMDk0di0yLjE5Yy43NjQuMDkyLjg5NS40MzIgMS4zNTQgMS4yMDNsMS4wMi0uODY3cy0uNzQ0LS45ODUtMi4wMDEtLjk4NWMtLjEzNyAwLS4yNDUuMDEtLjM3My4wMjN6IiBmaWxsPSIjNzZCOTAwIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyIiB4MT0iMy4zNDkiIHkxPSIzLjEyMiIgeDI9IjIxLjkwNCIgeTI9IjI0LjQzNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMxQTFFMjEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNjA2MEEiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4="], ["GOOGL", "谷歌", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9IiNGMEYzRkEiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBkPSJtNy41OCA2LS4zNy0uNzZhOC4yNyA4LjI3IDAgMCAwLS40My0uNzMgNS4wMiA1LjAyIDAgMCAxIDUuNy45M3YuMDVMMTEuMyA2LjY2aC0uMDFhMy4yNSAzLjI1IDAgMCAwLTMuNy0uNjVaIiBmaWxsPSIjRjcxNjAzIi8+PHBhdGggZD0iTTYuNzggNC41MWE4LjI4IDguMjggMCAwIDEgLjggMS41Yy0uNzcuMzgtMS4zMy45Ny0xLjY2IDEuNzdhMzcuMSAzNy4xIDAgMCAxLTEuNTctLjY0bC4yMS0uNDVBNC45OCA0Ljk4IDAgMCAxIDYuNzggNC41WiIgZmlsbD0idXJsKCNhKSIvPjxwYXRoIGQ9Ik01LjkyIDcuNzhjLS4zLjc3LS4zIDEuNTQtLjA0IDIuMzItLjUzLjItMS4wNi4zOC0xLjYuNTVhNS4wMiA1LjAyIDAgMCAxIC4wNy0zLjVjLjUyLjIyIDEuMDQuNDMgMS41Ny42M1oiIGZpbGw9InVybCgjYikiLz48cGF0aCBkPSJtMTMuOTQgOS4wNC0xLjI0LjU5Yy0uMi4xLS4zOS4zMS0uNTguMzdIOVY4LjM3aDQuOTlsLjAxLjAyLS4wNi42NVoiIGZpbGw9IiMxMDhDRUQiLz48cGF0aCBkPSJNMTMuOTQgOS4wNGMtLjAzLjc0LS4yIDEuNDMtLjUgMi4wOC0uMy42Ni0uNzMgMS4yMy0xLjI3IDEuN2E2LjI4IDYuMjggMCAwIDAtMS4xMi0xLjI3Yy40Ny0uNC44LS45IDEtMS41LjAxLS4wNSAwLS4wNC4wNC0uMTEuMTktLjA2LjQyLS4yMi42MS0uMzFsMS4yNC0uNTlaIiBmaWxsPSJ1cmwoI2MpIi8+PHBhdGggZD0iTTUuODggMTAuMWEzLjMgMy4zIDAgMCAwIDEuMTUgMS41NiAyMC4wMiAyMC4wMiAwIDAgMC0xLjA5IDEuMyA0Ljk2IDQuOTYgMCAwIDEtMS42Ni0yLjMxYy41NC0uMTcgMS4wNy0uMzUgMS42LS41NVoiIGZpbGw9InVybCgjZCkiLz48cGF0aCBkPSJtMTEuMDUgMTEuNTUuMzYuMzZjLjI4LjI4LjUzLjU5Ljc2LjkyYTQuODIgNC44MiAwIDAgMS0zLjkgMS4xMiA0Ljg5IDQuODkgMCAwIDEtMi4zMy0uOThsLjMtLjM3Yy4zNC0uNDIuNi0uNzMuOC0uOTRhMy4zNCAzLjM0IDAgMCAwIDMuMDYuNDRjLjM1LS4xMy42Ny0uMzIuOTUtLjU1WiIgZmlsbD0idXJsKCNlKSIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjcuNzIiIHkxPSI1Ljk5IiB4Mj0iNi41NiIgeTI9IjguMiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNGNzE2MDMiLz48c3RvcCBvZmZzZXQ9Ii40NyIgc3RvcC1jb2xvcj0iI0ZBNjcwMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZGQTAwMSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iNS40NCIgeTE9IjcuNjUiIHgyPSI0Ljk1IiB5Mj0iMTAuNjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZBMDAxIi8+PHN0b3Agb2Zmc2V0PSIuOTkiIHN0b3AtY29sb3I9IiNGQkNDMDciLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYyIgeDE9IjExLjU5IiB5MT0iMTEuOTIiIHgyPSIxMi40MyIgeTI9IjkuODQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjMDNCNThGIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTA4Q0VEIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImQiIHgxPSI0LjcyIiB5MT0iMTAuNjYiIHgyPSI1LjY2IiB5Mj0iMTIuOTYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRkJDMjA1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDBCQzQzIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImUiIHgxPSI5LjE5IiB5MT0iMTIuOTkiIHgyPSIxMS45NiIgeTI9IjEyLjMyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzAwQkM0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAzQjU4RiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg=="], ["AMZN", "亚马逊", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9IiNGRTUzMDAiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBkPSJNMi4xMyA3LjI1Yy4wNyAwIC4xNy4wNi4zLjE1YTYuOTYgNi45NiAwIDAgMSAuNi40OEE4LjMgOC4zIDAgMCAwIDUuNjggOS4yYTExLjU5IDExLjU5IDAgMCAwIDYuNy0uMDNjLjU0LS4xNyAxLjEyLS40MSAxLjcyLS43NC4xNS0uMDkuMjYtLjEuMzMtLjAyLjEyLjEzLjA3LjMxLS4xNS41NS0uNS41LTEuMS45My0xLjg1IDEuMjZhOS40NiA5LjQ2IDAgMCAxLTYuNTguMzMgNy42NyA3LjY3IDAgMCAxLTIuMDQtMS4wMiA2Ljc0IDYuNzQgMCAwIDEtMS42Ni0xLjY2Ljk3Ljk3IDAgMCAxLS4xNC0uM2MtLjA0LS4xNC0uMDItLjI0LjA2LS4zYS4wNy4wNyAwIDAgMSAuMDUtLjAyWm0xMS4yLjI4Yy42NS0uNSAxLjM2LS42NSAyLjE0LS40NC4yMy4wNi4zOC4xNS40NS4yNy4wNy4xMS4xLjMuMDcuNTVhMi43NyAyLjc3IDAgMCAxLTEuMTEgMi4wNGMtLjA3LjA1LS4xNC4wNi0uMi4wMy0uMDctLjAzLS4xLS4wOS0uMS0uMThhLjcuNyAwIDAgMSAuMTEtLjMgNC42NCA0LjY0IDAgMCAwIC41Mi0xLjM4YzAtLjEgMC0uMTYtLjAzLS4yLS4wMi0uMDQtLjA4LS4wNy0uMTYtLjFhLjgzLjgzIDAgMCAwLS4xOS0uMDRjLS4zOC0uMDMtLjc4IDAtMS4xOC4xYS41Ni41NiAwIDAgMS0uMy4wMWMtLjA3LS4wMy0uMTItLjA4LS4xMi0uMTZzLjAzLS4xNC4xLS4yWiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg=="], ["META", "Meta", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjRjBGM0ZBIiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTExLjYxMiA1Yy0uOTg0IDAtMS43NTMuNzQzLTIuNDUgMS42ODhDOC4yMDUgNS40NjYgNy40MDYgNSA2LjQ0OCA1IDQuNDk2IDUgMyA3LjU0OSAzIDEwLjI0NyAzIDExLjkzNSAzLjgxNCAxMyA1LjE3OCAxM2MuOTgxIDAgMS42ODctLjQ2NCAyLjk0Mi0yLjY2NWwuODgzLTEuNTY1Yy4xMjYuMjA0LjI1OC40MjQuMzk4LjY2bC41ODkuOTkzQzExLjEzNiAxMi4zNDcgMTEuNzc0IDEzIDEyLjkzMiAxMyAxNC4yNjEgMTMgMTUgMTEuOTIgMTUgMTAuMTk4IDE1IDcuMzczIDEzLjQ3IDUgMTEuNjEyIDV6TTcuMTYzIDkuNzRjLTEuMDE3IDEuNi0xLjM3IDEuOTU4LTEuOTM2IDEuOTU4LS41ODMgMC0uOTMtLjUxNC0uOTMtMS40MyAwLTEuOTU4Ljk3NC0zLjk2IDIuMTM0LTMuOTYuNjI5IDAgMS4xNTQuMzYzIDEuOTU4IDEuNTE4QzcuNjI2IDkuMDAyIDcuMTYzIDkuNzQgNy4xNjMgOS43NHptMy44NC0uMjAybC0uNzA0LTEuMTc3YTI1LjU0IDI1LjU0IDAgMDAtLjU0OC0uODU4Yy42MzQtLjk4MSAxLjE1Ny0xLjQ3MSAxLjc3OS0xLjQ3MSAxLjI5MiAwIDIuMzI2IDEuOTA5IDIuMzI2IDQuMjU0IDAgLjg5My0uMjkyIDEuNDEyLS44OTYgMS40MTItLjU4IDAtLjg1Ny0uMzg0LTEuOTU3LTIuMTZ6IiBmaWxsPSIjMDI4MUZCIi8+PC9zdmc+"], ["TSLA", "特斯拉", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjRTgyMTI3IiBkPSJNMCAwaDE4djE4SDB6Ii8+PHBhdGggZD0iTTkgMTVsMS41LThjMS4zMzQgMCAxLjY1NC4yNzIgMS43MTUuODcyIDAgMCAuODk0LS4zMzUgMS4zNDYtMS4wMTZDMTEuOCA2LjAzNyAxMCA2IDEwIDZMOSA3LjI1IDggNnMtMS44LjAzNy0zLjU2Ljg1NmMuNDUuNjggMS4zNDUgMS4wMTYgMS4zNDUgMS4wMTYuMDYxLS42LjM5LS44NzEgMS43MTUtLjg3Mkw5IDE1eiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik05IDUuNjA4YTExLjM1IDExLjM1IDAgMDE0LjY4OC45NTVDMTMuOTEgNi4xNiAxNCA2IDE0IDZjLTEuODIzLS43MjQtMy41My0uOTk0LTUtMS0xLjQ3LjAwNi0zLjE3Ny4yNzYtNSAxIDAgMCAuMTE0LjIuMzEzLjU2M0ExMS4zNDkgMTEuMzQ5IDAgMDE5IDUuNjA3eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg=="], ["SPCX", "SpaceX", "PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBkPSJNMTYgNmMtMS4zOS4xMy02LjgyLjg3LTEwLjYgNUg0bC4xNi0uMTZDNC45NCAxMCA4LjQ0IDYuNDcgMTYgNlptLTYuNjEgNWgtMS40bC0xLjIyLS45NC43LS41M0w5LjM5IDExWk01LjQ2IDhsMSAuNzRjLS4yNC4xNS0uNTIuMzItLjc1LjQ5TDQuMDggNy45OWgxLjM4WiIgZmlsbD0iI2ZmZiIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjMuMzUiIHkxPSIzLjEyIiB4Mj0iMjEuOSIgeTI9IjI0LjQzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzFBMUUyMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA2MDYwQSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg=="]];
  const host = document.getElementById('mag7-quotes');
  const stamp = document.getElementById('mag7-time');
+ const indices = [
+   ['DJI','道琼斯','TVC-DJI','#2857a7','道'],
+   ['INX','标普500','SP-SPX','#bd3749','标'],
+   ['IXIC','纳斯达克','NASDAQ-IXIC','#007e92','纳'],
+   ['SOX','半导体','NASDAQ-SOX','#6754bd','芯']
+ ];
+ const quotes = {"AAPL": [343.76, 345.67, -1.91, -0.55, "2026-12-28"], "MSFT": [463.73, 466.63, -2.9, -0.62, "2026-12-28"], "NVDA": [141.85, 141.83, 0.02, 0.01, "2026-12-28"], "GOOGL": [290.16, 292.91, -2.75, -0.94, "2026-12-28"], "AMZN": [274.04, 274.21, -0.17, -0.06, "2026-12-28"], "META": [729.11, 736.89, -7.78, -1.06, "2026-12-28"], "TSLA": [385.83, 393.52, -7.69, -1.95, "2026-12-28"], "SPCX": [154.47, 155.15, -0.68, -0.44, "2026-12-28"], "DJI": [50481.92, 50539.15, -57.23, -0.11, "2026-12-28"], "INX": [7418.97, 7430.93, -11.96, -0.16, "2026-12-28"], "IXIC": [25090.63, 25187.15, -96.52, -0.38, "2026-12-28"], "SOX": [9825.07, 9743.25, 81.82, 0.84, "2026-12-28"]};
+ const updated = new Set();
  const signed = n => (n>0?'+':'') + n.toFixed(2);
- function display(data, snapshot) {
-   const rows = stocks.map(([symbol,name,logo]) => {
-     const [price,previous,change,percent] = data[symbol];
+ const items = indices.flatMap((index,i)=>[...stocks.slice(i*2,i*2+2),index]);
+ function display(){
+   const rows = items.map(([symbol,name,asset,color,icon]) => {
+     const [price,previous,change,percent,date] = quotes[symbol];
      const link = document.createElement('a');
-     link.href = 'https://www.tradingview.com/symbols/NASDAQ-'+symbol+'/';
-     link.innerHTML = `<img alt="" src="data:image/svg+xml;base64,${logo}"><span>${symbol}<small>${name}</small></span><span>${price.toFixed(2)}<small>昨收 ${previous.toFixed(2)}</small></span><span class="${change>0?'gain':change<0?'loss':''}">${signed(percent)}%<small>${signed(change)}</small></span>`;
+     link.href = 'https://www.tradingview.com/symbols/'+(icon?asset:'NASDAQ-'+symbol)+'/';
+     const label = symbol==='SOX'?'费城半导体指数':symbol==='IXIC'?'纳斯达克综合指数':name;
+     link.title = label+' · '+date+(updated.has(symbol)?'':' · 快照');
+     const mark = icon ? `<b class="index-icon" style="background:${color}" aria-hidden="true">${icon}</b>` : `<img alt="" src="data:image/svg+xml;base64,${asset}">`;
+     link.innerHTML = `${mark}<span>${symbol==='INX'?'SPX':symbol}<small>${name}</small></span><span>${price.toFixed(2)}<small>昨收 ${previous.toFixed(2)}</small></span><span class="${change>0?'gain':change<0?'loss':''}">${signed(percent)}%<small>${signed(change)}</small></span>`;
      return link;
    });
    host.replaceChildren(...rows);
-   stamp.textContent = (snapshot?'快照 · ':'')+'美东 '+stocks.map(([s])=>data[s][4]).sort()[0].slice(0,16);
+   const dates = [...new Set(items.map(([s])=>quotes[s][4].slice(0,10)))].sort();
+   const stockTime = stocks.map(([s])=>quotes[s][4]).sort()[0].slice(11,16);
+   stamp.textContent = (updated.size===items.length?'':updated.size?'部分快照 · ':'快照 · ')+'美东 '+dates.join(' / ')+(stockTime && dates.length===1?' '+stockTime:'');
  }
- display({"AAPL": [345.67, 342.43, 3.24, 0.95, "2026-12-24 13:00:01"], "MSFT": [466.63, 460.21, 6.42, 1.4, "2026-12-24 13:00:01"], "NVDA": [141.83, 140.81, 1.02, 0.72, "2026-12-24 13:00:01"], "GOOGL": [292.91, 289.42, 3.49, 1.21, "2026-12-24 13:00:01"], "AMZN": [274.21, 273.24, 0.97, 0.35, "2026-12-24 13:00:01"], "META": [736.89, 730.22, 6.67, 0.91, "2026-12-24 13:00:01"], "TSLA": [393.52, 394.02, -0.5, -0.13, "2026-12-24 13:00:01"], "SPCX": [155.15, 154.91, 0.24, 0.15, "2026-12-24 13:00:01"]},true);
- const url = 'https://qt.gtimg.cn/q='+stocks.map(([s])=>'us'+s).join(',');
+ display();
+ const url = 'https://qt.gtimg.cn/q='+items.filter(([s])=>s!=='SOX').map(([s])=>'us'+s).join(',');
+ async function loadTencent(options){
+   const response = await fetch(url,options);
+   if(!response.ok)throw Error();
+   const text = new TextDecoder('gb18030').decode(await response.arrayBuffer());
+   const result = {};
+   for(const line of text.split(';')){
+     const f = line.split('~');
+     if(!f[2])continue;
+     const symbol = f[2].replace(/^\./,'').split('.')[0];
+     const values = [3,4,31,32].map(i=>parseFloat(f[i]));
+     if(values.every(Number.isFinite) && values[0]>0 && values[1]>0 && /^\d{4}-\d\d-\d\d /.test(f[30]))
+       result[symbol] = [...values,f[30].slice(0,16)];
+   }
+   return result;
+ }
+ async function loadSox(options){
+   const response = await fetch('https://scanner.tradingview.com/symbol?symbol=NASDAQ%3ASOX&fields=close,change,change_abs,time,update_mode',options);
+   if(!response.ok)throw Error();
+   const {close,change,change_abs,time} = await response.json();
+   if(![close,change,change_abs,time].every(Number.isFinite)||close<=0)throw Error();
+   return {SOX:[close,close-change_abs,change_abs,change,new Date(time*1000).toISOString().slice(0,10)]};
+ }
  async function refresh(){
    if(document.hidden)return;
-   try {
-     const response = await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(10000)});
-     if(!response.ok)throw Error();
-     const text = new TextDecoder('gb18030').decode(await response.arrayBuffer());
-     const quotes = {};
-     for(const line of text.split(';')){
-       const f = line.split('~');
-       if(!f[2])continue;
-       const values = [3,4,31,32].map(i=>parseFloat(f[i]));
-       if(values.every(Number.isFinite) && values[0]>0 && values[1]>0 && /^\d{4}-\d\d-\d\d /.test(f[30]))
-         quotes[f[2].split('.')[0]] = [...values,f[30]];
+   const options = {cache:'no-store',signal:AbortSignal.timeout(10000)};
+   const results = await Promise.allSettled([loadTencent(options),loadSox(options)]);
+   updated.clear();
+   for(const result of results){
+     if(result.status!=='fulfilled')continue;
+     for(const [symbol,row] of Object.entries(result.value)){
+       if(!Object.hasOwn(quotes,symbol)||row[4]<quotes[symbol][4])continue;
+       quotes[symbol]=row;
+       updated.add(symbol);
      }
-     if(!stocks.every(([s])=>quotes[s]))throw Error();
-     display(quotes,false);
-   } catch {
-     if(!stamp.textContent.startsWith('快照'))stamp.textContent='快照 · '+stamp.textContent;
    }
+   display();
  }
  refresh();
  setInterval(refresh,60000);
@@ -259,7 +300,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" loading="lazy"></div><div class="meta"><strong>EhViewer下载</strong></div><small>另含币安客户端下载</small></a>
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="https://ehentai.club/benefits"><div class="cover gold"><img src="/repo-media/nav-card-preview/perks-avatar.webp?v=2e71d9141c" alt="" style="width:48%;border-radius:25%;box-shadow:0 6px 16px #9a571c30"></div><div class="meta"><strong>捐赠用户福利</strong></div><small>对比各等级的捐赠权益</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=4b974d8e81d0d864cd6245e882e8bc504f5f5804" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=3a4905b5d559381ca5b95f1715cbf951815866bd" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
