@@ -390,6 +390,8 @@ shutil.copytree(Path(__file__).with_name('portraits'), output / 'repo-media/port
 logo_html = Path(__file__).with_name('logos.html').read_text().replace(
     '{{logos}}', json.dumps(sorted(p.stem for p in logo_dir.glob('*.png'))))
 # Keep the original content widths for calendars and reading pages.
+holdings_cache = Path(__file__).with_name('holdings-cache.js').read_text()
+
 def with_navigation(name, html):
     if re.fullmatch(r'nasdaq-\d+\.html', name):
         # Chapter navigation follows the narrower reading column.
@@ -411,6 +413,7 @@ def with_navigation(name, html):
     if name == 'earnings.html':
         marker = '<main>'
     elif name in ('holdings.html', 'institutions.html'):
+        html = html.replace('{{holdings_cache}}', holdings_cache)
         html, count = re.subn(r'<nav>.*?</nav><div class="market-links">.*?</div>', '', html, count=1)
         assert count == 1
         marker = '<main>'

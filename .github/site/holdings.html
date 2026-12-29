@@ -54,7 +54,7 @@ footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,84
 <p id="status" role="status">正在读取持仓…</p>
 <footer>来源为 <a href="https://13f.info/">13f.info</a> 汇总的 <a href="https://www.sec.gov/about/forms/form13f.pdf">SEC Form 13F</a>。金额按季末美元市值计算，源表以千美元为单位。排除期权和本金类记录，按 CUSIP 区分不同股类。灰色表示其余持仓。<br>
 增减按相邻季度申报股数比较，未调整拆股、合并等公司行动，不能据此推断实际交易。披露通常可滞后 45 天，不包括完整资产及空头。<br>
-服务器每日检查，页面每 15 分钟读取最新快照。若数据源异常或发现需复核的修订，保留上次成功结果。</footer>
+名人持仓与机构持仓共用快照，每月首次访问时自动更新（北京时间），也可手动刷新。</footer>
 <dialog id="detail"><div class="bar"><h2></h2><button onclick="this.closest('dialog').close()">关闭 ×</button></div><p></p><div class="scroll"><table><thead><tr><th>证券</th><th>市值（美元）</th><th>权重</th><th>股数</th><th>较上季（股）</th></tr></thead><tbody></tbody></table></div></dialog>
 </main>
 <script>
@@ -154,24 +154,24 @@ function render(){
  renderInvestors(query)
  if(!grid.children.length&&$('#more').hidden)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
 }
-async function update(){
+{{holdings_cache}}
+async function update(force = false){
  const button=$('#refresh')
  if(button.disabled)return
  button.disabled=true
- button.textContent='检查中…'
+ button.textContent=force?'刷新中…':'加载中…'
  try{
-  const read=async url=>(await fetch(url,{cache:'no-store'})).json()
-  const [data,extended]=await Promise.all([read('/holdings.json'),read('/institution-data.json').catch(()=>null)])
-  if(extended?.cards)extra=extended.cards
+  const {data,ext,stale}=await holdingsSnapshot(force)
+  extra=ext?.cards || []
   cards=data.cards
   render()
-  $('#status').textContent=(extended?.cards?'':'更多投资人数据暂时无法更新。')+'数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间） · 本次读取 '+new Date().toLocaleTimeString()
+  $('#status').textContent=(!ext?'部分投资人数据暂时不可用。':stale?'刷新失败，显示上次保存的数据。':'')+'数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间）'
  }catch{$('#status').textContent='无法读取最新快照，请稍后刷新。'}
  finally{button.disabled=false;button.textContent='↻ 刷新数据'}
 }
 $('#status').style.marginTop='20px'
 $('#search').oninput=render
-$('#refresh').onclick=update
+$('#refresh').onclick=()=>update(true)
 update()
-setInterval(update,900000)
+
 </script></body></html>
