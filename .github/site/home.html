@@ -114,7 +114,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company :last-child{margin-left:0}.company small{font-size:11px}}
 </style>
 <style>
-.market-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr) max(306px,25%);gap:16px;margin-top:24px}
+.market-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) max(306px,25%);gap:16px;margin-top:24px}
 .market-row>section{display:flex;flex-direction:column;min-width:0}
 .market-row>section>h2{min-height:36px;margin:0 0 10px}
 .market-row .list:not(.mag7-panel){grid-auto-rows:1fr}
@@ -171,10 +171,11 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(min-width:1200px){
  .market-row .mag7-panel{padding-inline:12px}
  .market-row .mag7-panel a{min-height:54px}
- #mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:3px}
+ .market-row .quote-grid{row-gap:3px}
+ #mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
  .mag7-panel footer{min-height:38px;align-content:center}
 }
-@container(max-width:535px){
+@media(max-width:1310px){
  .mag7-panel a{grid-template-columns:24px minmax(0,1fr) 76px 56px;gap:3px;font-size:13px}
  .mag7-panel small{font-size:10px}
 }
