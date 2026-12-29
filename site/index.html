@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="56630de9bcad36e0a6addc7096b71e563541bb3d">
+<meta name="source-revision" content="5ddfd1fc63d8826b20a084fe5d33797f9e0c7c70">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -148,6 +148,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 </style><style>.market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}.market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}.market-links a:hover{background:#638ffe33}@media(max-width:600px){.market-links{gap:6px}.market-links a{padding:6px 8px;font-size:13px}}.guide-calendar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;align-items:start}
 #guides{display:flex;flex-direction:column;min-width:0;align-self:stretch;scroll-margin-top:80px}
 #guides h2{margin:0 0 12px;min-height:36px;line-height:36px}
+#guides h2 .meta{margin-left:auto;gap:6px}
 #guides .guide-list{display:grid;grid-auto-rows:1fr;gap:12px;flex:1}
 .services .feature{grid-template-columns:clamp(92px,8vw,110px) minmax(0,1fr);gap:16px;padding:14px}
 .services .cover{aspect-ratio:1}
@@ -168,7 +169,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides .feature{grid-template-columns:35% minmax(0,1fr);padding:14px;gap:16px}
 #guides .cover{aspect-ratio:16/9;width:100%;border:1px solid var(--line)}
 #guides .cover{flex-direction:column;font-weight:650;font-size:clamp(10px,1vw,14px)}
-#guides .cover b{font-size:clamp(21px,2.6vw,36px);line-height:1.3}
+#guides .cover b{font-size:clamp(16px,2.15vw,32px);line-height:1.3;text-align:center;overflow-wrap:anywhere}
 [data-theme=dark] #guides .cover{color:#edf4ff}
 #guides h3{display:flex;align-items:center;justify-content:space-between;font-size:18px}
 #guides h3:after{content:'→';color:var(--blue);font-weight:500}
@@ -347,8 +348,12 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 })();
 </script>
 <div class="guide-calendar"><section id="guides">
-<h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>市场短文</h2>
+<h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>市场短文<a class="meta" href="/articles.html">全部短文</a></h2>
 <div class="guide-list">
+<a class="card feature" href="/daily-2026-12-29.html">
+<div class="cover gold"><span>利差</span><b>19 基点</b></div>
+<div><div class="tags"><span>利差</span><span>2026-12-29</span></div>
+<h3>美债长短期利差，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 28 日，最新值为 19 基点，较上次持平。</p></div></a>
 <a class="card feature" href="/pce-2026-11.html">
 <div class="cover "><span>PCE 环比</span><b>+0.1%</b></div>
 <div><div class="tags"><span>PCE</span><span>2026 年 11 月</span></div>
@@ -356,11 +361,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <a class="card feature" href="/gdp-2026-q3.html">
 <div class="cover mint"><span>实际 GDP 年化</span><b>+4.3%</b></div>
 <div><div class="tags"><span>GDP</span><span>2026 年第三季度</span></div>
-<h3>美国三季度 GDP 为何加速增长？</h3><p>投资和消费拉动增长。第三次估算维持原值，却下调了消费支出。</p></div></a>
-<a class="card feature" href="/spending-2026-11.html">
-<div class="cover gold"><span>服务占新增支出</span><b>78.9%</b></div>
-<div><div class="tags"><span>个人消费</span><span>2026 年 11 月</span></div>
-<h3>美国新增消费，近八成花在哪？</h3><p>服务占新增消费支出的近八成。扣除价格变化后，实际消费也恢复增长。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=56630de9bcad36e0a6addc7096b71e563541bb3d" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>美国三季度 GDP 为何加速增长？</h3><p>投资和消费拉动增长。第三次估算维持原值，却下调了消费支出。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=5ddfd1fc63d8826b20a084fe5d33797f9e0c7c70" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
