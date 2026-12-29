@@ -99,9 +99,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .company+.company{border-top:1px solid var(--line)}
 .company small{margin-right:auto}
 .company button{margin-left:7px}
-.mark{width:24px;height:24px;display:grid;place-items:center;border-radius:6px;background:#163563;color:white;font-weight:bold}
-.nv{background:#507600;font-size:11px}
-.ms{background:conic-gradient(#80bc06 25%,#ffb902 0 50%,#05a6f0 0 75%,#f35325 0);border-radius:3px;border:2px solid white}
+.company .mark{box-sizing:border-box;width:24px;height:24px;flex:none;object-fit:contain;padding:2px;border-radius:6px;background:white}
+.company .mark[src$="/AMZN.png"]{background:#232f3e;padding:3px}
+.company .mark[src$="/SPCX.png"]{padding:0}
 #reader{width:min(92vw,590px);max-height:85dvh;background:white;color:inherit;border:1px solid var(--line);border-radius:18px;padding:24px}
 [data-theme=dark] #reader{background:#1b2738}
 #reader::backdrop{background:#101c3766;backdrop-filter:blur(4px)}
@@ -187,11 +187,11 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="list mag7-panel">
 <div id="mag7-quotes"></div>
 <footer>腾讯行情 · 美元 · 可能延迟<time id="mag7-time"></time></footer>
-</div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><span class="mark" style="background:#253249;color:#ffc363">a</span><strong>亚马逊</strong><small>AMZN</small><a href="https://13f.info/cusip/023135106" target="_blank" rel="noopener" aria-label="亚马逊机构持仓">持仓 ↗</a><button data-read="AMZN" aria-label="读亚马逊研究">读研究 〉</button></div>
-<div class="company"><span class="mark">μ</span><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><button data-read="MU" aria-label="读美光研究">读研究 〉</button></div>
-<div class="company"><span class="mark nv">NV</span><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><button data-read="NVDA" aria-label="读英伟达研究">读研究 〉</button></div>
-<div class="company"><span class="mark ms"></span><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><button data-read="MSFT" aria-label="读微软研究">读研究 〉</button></div>
-<div class="company"><img class="mark" alt="" src="data:image/svg+xml;base64,PCEtLSBieSBUcmFkaW5nVmlldyAtLT48c3ZnIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGZpbGw9InVybCgjYSkiIGQ9Ik0wIDBoMTh2MThIMHoiLz48cGF0aCBkPSJNMTYgNmMtMS4zOS4xMy02LjgyLjg3LTEwLjYgNUg0bC4xNi0uMTZDNC45NCAxMCA4LjQ0IDYuNDcgMTYgNlptLTYuNjEgNWgtMS40bC0xLjIyLS45NC43LS41M0w5LjM5IDExWk01LjQ2IDhsMSAuNzRjLS4yNC4xNS0uNTIuMzItLjc1LjQ5TDQuMDggNy45OWgxLjM4WiIgZmlsbD0iI2ZmZiIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYSIgeDE9IjMuMzUiIHkxPSIzLjEyIiB4Mj0iMjEuOSIgeTI9IjI0LjQzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzFBMUUyMSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA2MDYwQSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg=="><strong>SpaceX</strong><small>SPCX</small><a href="https://13f.info/cusip/84615Q103" target="_blank" rel="noopener" aria-label="SpaceX机构持仓">持仓 ↗</a><button data-read="SPCX" aria-label="读SpaceX研究">读研究 〉</button></div>
+</div></section><section><h2><svg viewBox="0 0 24 24"><path d="M7 21V3h10v18M7 9H3v12h18V9h-4M10 7h4m-4 5h4m-4 5h4"/></svg>企业研究<button data-read="companies">公司总览 →</button></h2><div class="list"><div class="company"><img class="mark" alt="" src="/repo-media/logos/AMZN.png"><strong>亚马逊</strong><small>AMZN</small><a href="https://13f.info/cusip/023135106" target="_blank" rel="noopener" aria-label="亚马逊机构持仓">持仓 ↗</a><button data-read="AMZN" aria-label="读亚马逊研究">读研究 〉</button></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/MU.png"><strong>美光</strong><small>MU</small><a href="https://13f.info/cusip/595112103" target="_blank" rel="noopener" aria-label="美光机构持仓">持仓 ↗</a><button data-read="MU" aria-label="读美光研究">读研究 〉</button></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/NVDA.png"><strong>英伟达</strong><small>NVDA</small><a href="https://13f.info/cusip/67066G104" target="_blank" rel="noopener" aria-label="英伟达机构持仓">持仓 ↗</a><button data-read="NVDA" aria-label="读英伟达研究">读研究 〉</button></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/MSFT.png"><strong>微软</strong><small>MSFT</small><a href="https://13f.info/cusip/594918104" target="_blank" rel="noopener" aria-label="微软机构持仓">持仓 ↗</a><button data-read="MSFT" aria-label="读微软研究">读研究 〉</button></div>
+<div class="company"><img class="mark" alt="" src="/repo-media/logos/SPCX.png"><strong>SpaceX</strong><small>SPCX</small><a href="https://13f.info/cusip/84615Q103" target="_blank" rel="noopener" aria-label="SpaceX机构持仓">持仓 ↗</a><button data-read="SPCX" aria-label="读SpaceX研究">读研究 〉</button></div>
 </div></section></div>
 
 <script>
