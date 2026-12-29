@@ -352,26 +352,34 @@ for current, (filename, label) in pages.items():
 </body>
 </html>
 '''
-    if filename == 'donation.html':
-        title = 'E站捐赠教程｜ehDonate'
-        description = '从注册账户、获取捐赠地址到使用 BCH 转账和确认到账，跟着图文步骤获得铜星。'
-        cover = 'https://ehentai.club/repo-media/donate.png'
-        shutil.copyfile(source / 'nav-card-preview/panda.png', output / 'repo-media/donate.png')
+    if filename in ('donation.html', 'donor-benefits.html'):
+        if filename == 'donation.html':
+            slug_name, image_name, card = 'donate', 'panda.png', 'summary_large_image'
+            title = 'E站捐赠教程｜ehDonate'
+            description = '从注册账户、获取捐赠地址到使用 BCH 转账和确认到账，跟着图文步骤获得铜星。'
+        else:
+            slug_name, image_name, card = 'benefits', 'perks-avatar.png', 'summary'
+            title = 'E站捐赠用户特别福利｜ehDonate'
+            description = '铜星、银星、金星和猫娘各有哪些福利？查看不同捐赠等级的金额与对应权益。'
+        canonical = f'https://ehentai.club/{slug_name}'
+        cover = f'https://ehentai.club/repo-media/{slug_name}.png'
+        shutil.copyfile(source / 'nav-card-preview' / image_name, output / f'repo-media/{slug_name}.png')
         html = html.replace(f'<title>{escape(label)}｜ehDonate</title>', f'''<title>{title}</title>
-<link rel="canonical" href="https://ehentai.club/donate">
+<link rel="canonical" href="{canonical}">
 <meta name="description" content="{description}">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://ehentai.club/donate">
+<meta property="og:url" content="{canonical}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:image" content="{cover}">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="{card}">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{description}">
 <meta name="twitter:image" content="{cover}">''')
     if filename == 'us-stocks.html':
         html = html.replace('</body>', '<script>' + widget.split('<script>')[1] + '</body>')
     html = html.replace('href="/donation.html', 'href="https://ehentai.club/donate')
+    html = html.replace('href="/donor-benefits.html', 'href="https://ehentai.club/benefits')
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
 logo_dir = Path(__file__).with_name('logos')
