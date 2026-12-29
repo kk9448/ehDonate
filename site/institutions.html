@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="source-revision" content="c078f18edb9987b2755e1637ba8bdb5cd8a8a21a">
+<meta name="source-revision" content="cf7d5478af8ebec7c7bf52984b8ed2779dbf25ad">
 <title>机构持仓 · 13F 季报｜ehDonate</title><link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101929;color:#edf2ff;font:15px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums;--line:#32435f;--soft:#adbed7;--blue:#98b3ff}
@@ -241,7 +241,7 @@ function render(){
  $('#count').textContent=grid.children.length+' 家';if(!grid.children.length)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
 }
 // Both holdings pages use the same snapshot for each Beijing calendar month.
-async function holdingsSnapshot(force = false) {
+async function holdingsSnapshot(force = false, onPreview) {
  const key = 'ehDonate.holdings.v1'
  const month = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 7)
  let cached
@@ -250,15 +250,24 @@ async function holdingsSnapshot(force = false) {
   if (Array.isArray(saved?.data?.cards) && saved.data.cards.length && Array.isArray(saved.ext?.cards)) cached = saved
  } catch {}
  if (!force && cached?.month === month) return cached
+ if (cached) onPreview?.(cached)
+ else onPreview?.()
  const read = async url => {
-  const response = await fetch(url, {cache: 'no-store'})
-  if (!response.ok) throw new Error(url)
-  const result = await response.json()
-  if (!Array.isArray(result.cards) || !result.cards.length) throw new Error(url)
-  return result
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), 60000)
+  try {
+   const response = await fetch(url, {cache: 'no-store', signal: controller.signal})
+   if (!response.ok) throw new Error(url)
+   const result = await response.json()
+   if (!Array.isArray(result.cards) || !result.cards.length) throw new Error(url)
+   return result
+  } finally { clearTimeout(timer) }
  }
  try {
-  const [data, ext] = await Promise.all([read('/holdings.json'), read('/institution-data.json').catch(() => null)])
+  const [data, ext] = await Promise.all([read('/holdings.json').then(data => {
+   if (!cached) onPreview?.({data})
+   return data
+  }), read('/institution-data.json').catch(() => null)])
   if (!ext) {
    if (cached) return {...cached, stale: true}
    return {data, ext: null}
