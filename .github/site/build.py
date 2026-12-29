@@ -552,7 +552,13 @@ for code, date, sales, last, profit, prior, url in earnings['facts']:
 
 macro_template = Path(__file__).with_name('macro.html').read_text()
 macro_cards = []
-for article in json.loads(Path(__file__).with_name('macro.json').read_text()):
+daily_path = Path(__file__).with_name('daily-macro.json')
+daily = json.loads(daily_path.read_text()) if daily_path.exists() else []
+(output / 'repo-media/daily-macro.json').write_text(json.dumps(daily, ensure_ascii=False))
+articles = sorted(daily, key=lambda item: item['date'], reverse=True)
+articles.extend(json.loads(Path(__file__).with_name('macro.json').read_text()))
+archive_links = []
+for article in articles:
     sections = article.pop('sections')
     rows = article.pop('rows')
     fields = {k: escape(v) for k, v in article.items()}
@@ -564,18 +570,30 @@ for article in json.loads(Path(__file__).with_name('macro.json').read_text()):
         f'<h2>{escape(title)}</h2>' + ''.join(f'<p>{escape(text)}</p>' for text in paragraphs)
         for title, *paragraphs in sections)
     fields['theme_init'] = theme_init
-    fields['source'] = 'https://www.bea.gov/news/2026/' + (
-        'gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd'
-        if fields['topic'] == 'GDP' else 'personal-income-and-outlays-november-2026')
+    if 'observed' in fields:
+        fields['stamp'] = f"数据截至 {fields['observed']} · 自动生成"
+    else:
+        fields['stamp'] = '数据发布于 2026 年 12 月 23 日'
+        fields['attribution'] = '美国经济分析局 · 原始报告'
+        fields['source'] = 'https://www.bea.gov/news/2026/' + (
+            'gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd'
+            if fields['topic'] == 'GDP' else 'personal-income-and-outlays-november-2026')
     page_html = re.sub(r'{{(\w+)}}', lambda match: fields[match[1]], macro_template)
     (output / filename).write_text(page_html)
     published.add(filename)
+    archive_links.append(f"""
+<a class="entry" href="/{filename}"><small>{fields.get('date','2026-12-29')} · {fields['topic']}</small>
+<strong>{fields['title']}</strong><span>{fields['summary']}</span></a>""")
     macro_cards.append(f"""
 <a class="card feature" href="/{filename}">
 <div class="cover {fields['color']}"><span>{fields['metric']}</span><b>{fields['value']}</b></div>
 <div><div class="tags"><span>{fields['topic']}</span><span>{fields['period']}</span></div>
 <h3>{fields['title']}</h3><p>{fields['summary']}</p></div></a>""")
-home = home.replace('{{macro_cards}}', ''.join(macro_cards))
+home = home.replace('{{macro_cards}}', ''.join(macro_cards[:3]))
+archive = Path(__file__).with_name('articles.html').read_text()
+(output / 'articles.html').write_text(archive.replace('{{theme_init}}', theme_init)
+                                     .replace('{{entries}}', ''.join(archive_links)))
+published.add('articles.html')
 
 for page in sorted((Path(__file__).parent / "market").glob("*.html")):
     if page.name in published or page.name in {"index.html", "course.html"}:

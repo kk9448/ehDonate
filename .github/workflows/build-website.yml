@@ -33,6 +33,11 @@ jobs:
               git show "origin/website-build:$published" > "$snapshot"
             fi
           fi
+          daily=.github/site/daily-macro.json
+          if git cat-file -e origin/website-build:site/repo-media/daily-macro.json 2>/dev/null; then
+            git show origin/website-build:site/repo-media/daily-macro.json > "$daily"
+          fi
+          python .github/site/daily_macro.py
           monthly=site/repo-media/monthly-holdings.json
           if git cat-file -e "origin/website-build:$monthly" 2>/dev/null; then
             git show "origin/website-build:$monthly" > .github/site/monthly-holdings.json
@@ -41,7 +46,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then
             python .github/site/flash_news.py
             # Vultr skips an unchanged revision. Keep this commit local to the runner.
-            git add "$snapshot"
+            git add "$snapshot" "$daily"
             git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit --allow-empty -m "Daily market news"
           fi
       - name: Build static pages
