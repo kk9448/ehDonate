@@ -69,21 +69,10 @@ navigation = [
         ('us-stocks.html', '▥', '币安购买美股'),
         ('app-downloads.html', '⇩', 'App下载'),
     ]),
-    ('更多教程', [
-        ('binance-android.html', '▣', '安卓手机下载币安'),
-        ('binance-ios.html', '◉', '苹果手机下载币安'),
-        ('first-deposit.html', '↓', '首次充值教程'),
-        ('spot-trading.html', '↔', '现货交易教程'),
-        ('futures-tutorial.html', '⇄', '合约交易教程'),
-    ]),
 ]
 published = {v[0] for v in pages.values()}
 navigation = [(section, [entry for entry in entries if entry[0] in published])
               for section, entries in navigation]
-listed = {filename for _, entries in navigation for filename, _, _ in entries}
-for filename, title in pages.values():
-    if filename not in listed and filename != "binance-new-user.html":
-        navigation[1][1].append((filename, "▤", title))
 
 def document_target(path):
     candidate = aliases.get(path, path)
