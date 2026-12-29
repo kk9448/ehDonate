@@ -42,7 +42,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 @media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
 @media(max-width:440px){#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
-#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links>span{display:flex;flex-wrap:wrap;gap:inherit;flex-basis:100%}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
+#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
 [data-theme=light] body{color:#202838;--line:#dae1ee;--soft:#51617a;--blue:#3857ae}
 [data-theme=light] body :is(article,aside,dialog,.row,.card,button,input,select,th,td:first-child,.hero,.rank.active,#tabs button.active){background:#fff;color:#202838;border-color:#dae1ee}
 [data-theme=light] body :is(a,em,.hero strong,.hero b){color:#3857ae}
@@ -55,7 +55,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 </svg>
 <span>夜间模式</span>
 </button>
-</nav></header><div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/earnings.html">美股财报</a><span><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">科技巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></span></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+</nav></header><div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/earnings.html">美股财报</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
 
 const themeKey = 'ehDonate.theme';
 const root = document.documentElement;
@@ -127,6 +127,30 @@ const marketLogo=(()=>{
   }
 })()
 </script>
+<style>
+#report-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:3px;box-sizing:border-box;width:fit-content;max-width:100%;overflow-x:auto;padding:4px;border:1px solid #334155;border-radius:13px;background:#1b2738;color:#c4d4ed;margin:16px 0}
+.top #report-tabs{margin:0}
+[data-theme=light] #report-tabs{background:#eaf0fc;border-color:#d7e2fb;color:#45618c}
+#report-tabs a{display:flex;align-items:center;gap:6px;padding:8px 10px;border-radius:9px;white-space:nowrap;font:600 15px/1.65 system-ui,sans-serif;color:inherit;text-decoration:none}
+#report-tabs a:hover{background:#4163f51a}
+#report-tabs a[aria-current]{background:#4163f5;color:white;box-shadow:0 3px 6px #4163f52b}
+#report-tabs svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:650px){#report-tabs{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}#report-tabs a{justify-content:center;gap:7px;padding:7px 0;font-size:14px}}
+@media(max-width:400px){#report-tabs a{gap:3px;font-size:13px}#report-tabs svg{width:15px}}
+</style>
+<div role="navigation" id="report-tabs" aria-label="美股财报分类">
+<a href="/flash.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h5"/></svg>快讯</a>
+<a href="/flash.html?tab=macro"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6H2M5 11v7m7-7v7m7-7v7M2 21h20"/></svg>宏观</a>
+<a href="/earnings.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M6 17V9m6 8V3m6 14v-6"/></svg>财报</a>
+<a href="/flash.html?tab=sector"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v6H9zM3 15h6v6H3zm12 0h6v6h-6zM12 9v3M6 15v-3h12v3"/></svg>赛道</a>
+<a href="/flash.html?tab=company"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h10v18m0-12h5v12M8 7h3m-3 4h3m-3 4h3"/></svg>公司</a>
+<a href="/flash.html?tab=watch"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 12Q12 -3 23 12Q12 27 1 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0"/></svg>观察</a>
+<a href="/holdings.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21a8 7 0 0 1 16 0"/></svg>名人持仓</a>
+<a href="/institutions.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h14v18M9 7h1m4 0h1m-6 5h1m4 0h1m-6 5h1m4 0h1"/></svg>机构持仓</a>
+<a href="/seven.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>科技巨头</a>
+<a href="/common.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 12a6 6 0 1 1-12 0 6 6 0 1 1 12 0M21 12a6 6 0 1 1-12 0 6 6 0 1 1 12 0"/></svg>共同持仓</a>
+<a href="/nasdaq.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v17h18M6 16l5-6 4 3 6-8m-6 0h6v6"/></svg>纳指与标普</a>
+</div>
 
 <div class="flex"><h1>科技巨头</h1><button id="share">⇧　分享</button></div><div id="tabs"></div><main><article id="profile">正在读取季度申报…</article><aside id="ranks"></aside></main><article id="matrix" hidden></article><footer><a href="/">← ehDonate 首页</a>　持仓来自本站收录的 13F 申报，按季末美元市值统计。股数变化未调整拆股等公司行动。未列示不代表没有其他形式的投资。</footer>
 <script>
