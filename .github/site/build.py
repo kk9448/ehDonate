@@ -402,7 +402,9 @@ def with_navigation(name, html):
         link = f'href="/{name}"'
         if name in ('holdings.html', 'institutions.html'):
             primary_tabs = site_tabs.replace(link, link + ' aria-current="page"')
-        tabs = tabs.replace(link, link + ' aria-current="page"')
+            tabs = ''
+        else:
+            tabs = tabs.replace(link, link + ' aria-current="page"')
     if '{{report_tabs}}' in html:
         html = html.replace('{{report_tabs}}', tabs)
         tabs = ''
