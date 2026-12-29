@@ -82,8 +82,8 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:750px){.theme-toggle{width:38px;padding:0}.theme-toggle span{display:none}}
 @media(max-width:370px){nav{gap:8px}.brand{font-size:16px}}
 @media(max-width:440px){nav{gap:9px}}
- .cover.panda::before{display:none}
-.cover.panda img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:0}
+.panda{--tint:#d3e6c8}
+.services .panda .tile{padding:0;border:0;object-fit:cover}
 
 .library h2 button,.company button,.library .company a{font:600 13px system-ui;color:var(--blue);padding:8px 0;border:none;background:none;cursor:pointer}
 .library h2 button{margin-left:auto}
@@ -198,7 +198,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>捐赠与服务 <small>GUIDES</small></h2>
 <div class="grid services">
 <a class="card feature" href="https://ehentai.club/donate">
-<div class="cover panda"><img src="{{panda}}" decoding="async" fetchpriority="high" alt=""></div>
+<div class="cover panda"><img class="tile" src="{{panda}}" decoding="async" fetchpriority="high" alt=""></div>
 <div>
 <h3>e站捐献教程</h3><p>手机端与网页版捐赠步骤</p><div class="meta">查看完整教程</div></div></a>
 <a class="card feature" href="/us-stocks.html">
