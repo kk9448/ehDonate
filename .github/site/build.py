@@ -244,6 +244,11 @@ updateThemeButton();'''
 # Use the homepage as the single source for the header and market destinations.
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = home.replace('<div class="market-links">', '<div class="market-links"><a href="/">首页</a>', 1)
+for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
+    with Image.open(source / 'nav-card-preview' / filename) as image:
+        url = web_variant(image, size)
+        home = home.replace('{{' + name + '}}', url)
+        style = style.replace('{{' + name + '}}', url)
 site_header = re.search(r'<header><nav>.*?</nav></header>', home, re.S)[0]
 site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
@@ -604,9 +609,6 @@ for page in sorted((Path(__file__).parent / "market").glob("*.html")):
             html = html.replace('{{'+key+'}}', json.dumps(value, ensure_ascii=False))
     (output / page.name).write_text(with_navigation(page.name, html), encoding="utf-8")
     published.add(page.name)
-for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
-    with Image.open(source / 'nav-card-preview' / filename) as image:
-        home = home.replace('{{' + name + '}}', web_variant(image, size))
 home = (home.replace('{{theme_init}}', theme_init)
             .replace('{{theme_button}}', theme_button)
             .replace('{{theme_events}}', theme_events))
