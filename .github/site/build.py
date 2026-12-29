@@ -437,7 +437,7 @@ def with_navigation(name, html):
     tabs = report_tabs
     if name != 'flash.html':
         link = f'href="/{name}"'
-        if name in ('holdings.html', 'institutions.html'):
+        if name in ('holdings.html', 'institutions.html', 'articles.html'):
             primary_tabs = site_tabs.replace(link, link + ' aria-current="page"')
             tabs = ''
         else:
@@ -445,7 +445,7 @@ def with_navigation(name, html):
     if '{{report_tabs}}' in html:
         html = html.replace('{{report_tabs}}', tabs)
         tabs = ''
-    if name == 'earnings.html':
+    if name in ('earnings.html', 'articles.html'):
         marker = '<main>'
     elif name in ('holdings.html', 'institutions.html'):
         html = monthly_page(html, name)
@@ -591,8 +591,8 @@ for article in articles:
 <h3>{fields['title']}</h3><p>{fields['summary']}</p></div></a>""")
 home = home.replace('{{macro_cards}}', ''.join(macro_cards[:3]))
 archive = Path(__file__).with_name('articles.html').read_text()
-(output / 'articles.html').write_text(archive.replace('{{theme_init}}', theme_init)
-                                     .replace('{{entries}}', ''.join(archive_links)))
+archive = archive.replace('{{entries}}', ''.join(archive_links))
+(output / 'articles.html').write_text(with_navigation('articles.html', archive))
 published.add('articles.html')
 
 for page in sorted((Path(__file__).parent / "market").glob("*.html")):
