@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>谁把增长变成了利润？九家科技巨头的财报答卷｜美股财报</title>
+<title>美股财报｜ehDonate</title>
 <link rel="icon" href="/favicon.png">
 <style>
 *{box-sizing:border-box}
@@ -8,22 +8,13 @@ html[data-theme=light] body{--panel:white;--tint:#edf3ff;--up:#087459;--down:#bb
 a{color:var(--blue);text-decoration:none}
 #site-shell .market-links a[href="/earnings.html"]{background:#638ffe28;border-color:var(--blue)}
 main{padding-bottom:40px}
-.intro,article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
-.intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px;padding:clamp(20px,3vw,40px);background:linear-gradient(115deg,var(--panel),var(--tint))}
-h1,h2,h3,p,figure{margin:0}
-h1{font-size:clamp(25px,2.55vw,37px);line-height:1.35;margin:12px 0}
-h1 span{display:block;font-size:.76em}
-.kicker,figcaption{color:var(--blue);font-weight:650}
+article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+h1,h3,p{margin:0}
 p,small,footer{color:var(--soft)}
-figure{display:grid;gap:12px}
-.bar{display:grid;grid-template-columns:4em 1fr 4em;align-items:center;gap:10px}
-.bar div{background:var(--line);border-radius:6px}
-.bar i{display:block;height:12px;border-radius:6px;background:#6489ed}
-.bar b{text-align:right}
 .controls,.company,.links{display:flex;align-items:center;gap:10px}
 .controls,.links{justify-content:space-between;flex-wrap:wrap}
 .controls{margin:24px 0 14px}
-h2{font-size:21px}
+h1{font-size:21px}
 select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:7px 12px}
 #reports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 #reports article{position:relative;transition:border-color .2s,box-shadow .2s}
@@ -44,17 +35,12 @@ h3{font-size:18px;line-height:1.5;margin-bottom:6px}
 .links a:hover{text-decoration:underline}
 footer{margin-top:20px;font-size:14px}
 @media(max-width:1120px){#reports{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:740px){.intro,#reports{grid-template-columns:1fr}.intro{gap:20px}article{padding:16px}.controls h2{font-size:18px}select{font-size:13px}}
+@media(max-width:740px){#reports{grid-template-columns:1fr}article{padding:16px}.controls h1{font-size:18px}select{font-size:13px}}
 @media(max-width:400px){.company{gap:6px}.company strong{font-size:16px}.company small{font-size:12px}.metrics b{font-size:19px}}
 </style></head><body>
 <main>
 {{report_tabs}}
-<section class="intro"><div>
-<div class="kicker">美股财报　/　2026 年第四季度发布</div>
-<h1>谁把增长变成了利润？<span>九家科技巨头的财报答卷</span></h1>
-<p>每卖出 100 美元的产品或服务，美光留下约 83 美元营业利润，英伟达约 67 美元。另一边，Meta 营收增长 26%，营业利润却下降 37%。从存储芯片到社交广告，差距是怎么拉开的？</p>
-</div><figure><figcaption>本期营业利润率前四名</figcaption><div id="chart"></div></figure></section>
-<div class="controls"><h2>九家公司逐家看</h2><select id="order" aria-label="财报排序"><option value="date">按报告期末排序</option><option value="growth">营收增速从高到低</option><option value="margin">营业利润率从高到低</option><option value="profit">营业利润从高到低</option></select></div>
+<div class="controls"><h1>九家公司逐家看</h1><select id="order" aria-label="财报排序"><option value="date">按报告期末排序</option><option value="growth">营收增速从高到低</option><option value="margin">营业利润率从高到低</option><option value="profit">营业利润从高到低</option></select></div>
 <div id="reports"></div>
 <footer>数据截至 2026 年 12 月 28 日，选取本季度发布的最新单季财报。卡片日期为报告期末，各公司财年不同。金额单位为亿美元，采用美国通用会计准则（GAAP）。同比与上年同期比较，营业利润率为营业利润除以营收。苹果、博通的第四财季数据以全年减去前三季累计值计算。点击“财报原文”可查看 SEC 申报附件。</footer>
 </main>
@@ -65,7 +51,6 @@ const reviews={{reviews}}
 const reports=facts.map(([code,date,sales,last,profit,prior,url])=>({code,date,sales,profit,url,growth:sales/last-1,change:profit/prior-1,margin:profit/sales}))
 const pct=n=>(100*n).toFixed(1)+'%'
 const metrics=(label,value,change)=>`<div><small>${label}（亿美元）</small><b>${(value/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2})}</b><span class="${change<0?'negative':''}">同比 ${change>0?'+':''}${pct(change)}</span></div>`
-document.querySelector('#chart').innerHTML=[...reports].sort((a,b)=>b.margin-a.margin).slice(0,4).map(r=>`<a class="bar" href="#${r.code}">${reviews[r.code][0]}<div><i style="width:${pct(r.margin)}"></i></div><b>${pct(r.margin)}</b></a>`).join('')
 const order=document.querySelector('#order')
 function render(){
  const key=order.value
