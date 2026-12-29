@@ -339,9 +339,7 @@ for current, (filename, label) in pages.items():
 </head>
 <body>
 <div id="site-shell">{site_header}
-<div class="market-links" role="navigation" aria-label="主导航">
-<a href="/">首页</a><a href="/donation.html">E站捐赠教程</a>
-</div>
+{site_tabs}
 <div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="捐赠与服务">{''.join(links)}</div></div>
 </div>
 <main class="site-content">
