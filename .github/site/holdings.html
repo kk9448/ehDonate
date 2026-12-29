@@ -48,13 +48,13 @@ footer{margin:26px 0;line-height:2}.tools{flex-wrap:wrap}dialog{width:min(94%,84
 <body><main>
 <nav><a href="/"><img width="34" src="/favicon.png" alt="">ehDonate</a><a href="/">返回首页 →</a></nav><div class="market-links"><a href="/flash.html">美股快讯</a><a href="/calendar.html">事件日历</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a><a href="/seven.html">科技巨头</a><a href="/common.html">共同持仓</a><a href="/nasdaq.html">纳指与标普</a></div>
 <div class="bar"><div><h1>名人持仓 <small>13F · 季度披露</small></h1><p>按关联机构申报统计，非个人实时持仓</p></div>
-<div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"><button id="refresh">↻ 刷新数据</button></div></div>
+<div class="tools"><input id="search" type="search" placeholder="搜索姓名、机构、股票或代码" aria-label="搜索持仓"></div></div>
 <div id="grid"></div>
 <section id="more" hidden><h2>更多投资人 <small id="period"></small></h2><div id="people"></div></section>
-<p id="status" role="status">正在读取持仓…</p>
+<p id="status" role="status">{{month}} 月度快照 · 持仓截至 {{end}}</p>
 <footer>来源为 <a href="https://13f.info/">13f.info</a> 汇总的 <a href="https://www.sec.gov/about/forms/form13f.pdf">SEC Form 13F</a>。金额按季末美元市值计算，源表以千美元为单位。排除期权和本金类记录，按 CUSIP 区分不同股类。灰色表示其余持仓。<br>
 增减按相邻季度申报股数比较，未调整拆股、合并等公司行动，不能据此推断实际交易。披露通常可滞后 45 天，不包括完整资产及空头。<br>
-名人持仓与机构持仓共用快照，每月首次访问时自动更新（北京时间），也可手动刷新。</footer>
+名人持仓与机构持仓使用同一份月度快照，每月更新一次。</footer>
 <dialog id="detail"><div class="bar"><h2></h2><button onclick="this.closest('dialog').close()">关闭 ×</button></div><p></p><div class="scroll"><table><thead><tr><th>证券</th><th>市值（美元）</th><th>权重</th><th>股数</th><th>较上季（股）</th></tr></thead><tbody></tbody></table></div></dialog>
 </main>
 <script>
@@ -81,7 +81,8 @@ const funds=new Map([
  ['Coatue','laffont'],
  ['Lone Pine','mandel']
 ])
-let cards=[],extra=[]
+const cards={{primary}},extra={{summaries}}
+let searchRows={}
 function renderInvestors(query){
  const end=cards[0]?.now.end
  const people=$('#people')
@@ -92,15 +93,15 @@ function renderInvestors(query){
   if(!c)return
   const rows=c.now?.end===end?c.now.rows:[]
   if(query&&![c.person,fund,c.en].join(' ').toLowerCase().includes(query)&&
-    !rows.some(r=>[label(r),...r.slice(0,3)].join(' ').toLowerCase().includes(query)))return
-  const total=rows.reduce((sum,r)=>sum+r[3],0)
+    !(searchRows[fund] || rows).some(r=>[label(r),...r.slice(0,3)].join(' ').toLowerCase().includes(query)))return
+  const total=c.now?.total ?? rows.reduce((sum,r)=>sum+r[3],0)
   const first=rows[0]
   const link=document.createElement('a')
   link.className='investor'
   link.href='/institutions.html?fund='+encodeURIComponent(fund)
   link.innerHTML=`<div class="who"><img class="portrait" alt="" src="/repo-media/portraits/${portrait}.png"><div><b>${esc(c.person)}</b><small>${esc(fund)}</small></div></div>
    <div class="metric"><small>${first?'首位持仓':'报告状态'}</small><b>${first?esc(first[0].replace('BRK-B','BRK.B'))+'　<em>'+(100*first[3]/total).toFixed(2)+'%</em>':'本期缺少申报'}</b></div>
-   <div class="metric"><small>申报市值</small><b>${first?'$'+(total/1e8).toLocaleString('en-US',{maximumFractionDigits:2})+'亿　<small>'+rows.length+' 项</small>':'—'}</b></div>`
+   <div class="metric"><small>申报市值</small><b>${first?'$'+(total/1e8).toLocaleString('en-US',{maximumFractionDigits:2})+'亿　<small>'+c.now.count+' 项</small>':'—'}</b></div>`
   people.append(link)
  })
  $('#more').hidden=!people.children.length
@@ -154,34 +155,10 @@ function render(){
  renderInvestors(query)
  if(!grid.children.length&&$('#more').hidden)grid.textContent='没有匹配的机构，试试 AAPL 或苹果。'
 }
-{{holdings_cache}}
-const preview = {{holdings_preview}}
-function showSnapshot({data,ext} = {data:preview}){
- if(cards!==data.cards){
-  cards=data.cards
-  extra=ext?.cards || []
-  render()
- }else if(ext){
-  extra=ext.cards
-  renderInvestors($('#search').value.trim().toLowerCase())
- }
- $('#status').textContent='当前快照：'+data.cards[0].now.end+' 季度持仓 · 正在后台更新…'
-}
-async function update(force = false){
- const button=$('#refresh')
- if(button.disabled)return
- button.disabled=true
- button.textContent=force?'刷新中…':'加载中…'
- try{
-  const {data,ext,stale}=await holdingsSnapshot(force,showSnapshot)
-  showSnapshot({data,ext})
-  $('#status').textContent=(!ext?'部分投资人数据暂时不可用。':stale?'刷新失败，显示上次保存的数据。':'')+'数据检查时间 '+new Date(data.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+'（北京时间）'
- }catch{$('#status').textContent='更新失败，当前显示已保存的季度持仓。'}
- finally{button.disabled=false;button.textContent='↻ 刷新数据'}
-}
-$('#status').style.marginTop='20px'
 $('#search').oninput=render
-$('#refresh').onclick=()=>update(true)
-update()
-
+render()
+</script>
+<script>
+searchRows={{details}}
+if($('#search').value)render()
 </script></body></html>

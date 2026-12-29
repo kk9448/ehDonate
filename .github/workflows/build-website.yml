@@ -33,6 +33,11 @@ jobs:
               git show "origin/website-build:$published" > "$snapshot"
             fi
           fi
+          monthly=site/repo-media/monthly-holdings.json
+          if git cat-file -e "origin/website-build:$monthly" 2>/dev/null; then
+            git show "origin/website-build:$monthly" > .github/site/monthly-holdings.json
+          fi
+          python .github/site/monthly_holdings.py
           if [ "$GITHUB_EVENT_NAME" = schedule ]; then
             python .github/site/flash_news.py
             # Vultr skips an unchanged revision. Keep this commit local to the runner.

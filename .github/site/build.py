@@ -390,7 +390,42 @@ shutil.copytree(Path(__file__).with_name('portraits'), output / 'repo-media/port
 logo_html = Path(__file__).with_name('logos.html').read_text().replace(
     '{{logos}}', json.dumps(sorted(p.stem for p in logo_dir.glob('*.png'))))
 # Keep the original content widths for calendars and reading pages.
-holdings_cache = Path(__file__).with_name('holdings-cache.js').read_text()
+monthly_path = Path(__file__).with_name('monthly-holdings.json')
+monthly = json.loads(monthly_path.read_text())
+shutil.copyfile(monthly_path, output / 'repo-media/monthly-holdings.json')
+
+
+def inline_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+
+
+def summary(card):
+    # Render cards before the full searchable rows at the end of the document.
+    if not card.get('now') or card['now']['end'] != monthly['end']:
+        return {**card, 'now': None, 'prev': None}
+    now, prev = card['now'], card['prev']
+    rows = now['rows']
+    top = {r[2] for r in rows[:5]}
+    old = {r[2]: r[4] for r in prev['rows']}
+    delta = [r[4] - old[r[2]] for r in rows if old.get(r[2])]
+    changes = [sum(not old.get(r[2]) for r in rows), sum(d > 0 for d in delta),
+               sum(d < 0 for d in delta), len(set(old) - {r[2] for r in rows})]
+    return {**card, 'changes': changes,
+            'now': {**now, 'rows': rows[:5], 'count': len(rows), 'total': sum(r[3] for r in rows)},
+            'prev': {**prev, 'rows': [r for r in prev['rows'] if r[2] in top],
+                     'total': sum(r[3] for r in prev['rows'])}}
+
+
+def monthly_page(html, name):
+    details = monthly['extra']
+    if name == 'holdings.html':
+        details = {c['fund']: [r[:3] for r in c['now']['rows']] for c in details
+                   if c.get('now') and c['now']['end'] == monthly['end']}
+    return (html.replace('{{month}}', monthly['month']).replace('{{end}}', monthly['end'])
+            .replace('{{primary}}', inline_json(monthly['main']))
+            .replace('{{summaries}}', inline_json([summary(c) for c in monthly['extra']]))
+            .replace('{{details}}', inline_json(details)))
+
 
 def with_navigation(name, html):
     if re.fullmatch(r'nasdaq-\d+\.html', name):
@@ -413,7 +448,7 @@ def with_navigation(name, html):
     if name == 'earnings.html':
         marker = '<main>'
     elif name in ('holdings.html', 'institutions.html'):
-        html = html.replace('{{holdings_cache}}', holdings_cache)
+        html = monthly_page(html, name)
         html, count = re.subn(r'<nav>.*?</nav><div class="market-links">.*?</div>', '', html, count=1)
         assert count == 1
         marker = '<main>'
@@ -452,10 +487,7 @@ def with_navigation(name, html):
         raise ValueError(f'Missing navigation insertion point in {name}')
     return html.replace(marker, shell + tabs + ('' if marker.startswith('<nav') else marker), 1)
 
-# Keep the first three cards available even before the live JSON requests finish.
-preview = json.loads(Path(__file__).with_name('holdings-preview.json').read_text())
 holdings = (Path(__file__).parent / "holdings.html").read_text().replace("{{revision}}", revision)
-holdings = holdings.replace('{{holdings_preview}}', json.dumps(preview, ensure_ascii=False).replace('<', r'<'))
 (output / "holdings.html").write_text(with_navigation("holdings.html", holdings), encoding="utf-8")
 published.add("holdings.html")
 # Include market and learning pages in every release. Live JSON stays on the server.
