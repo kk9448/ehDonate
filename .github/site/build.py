@@ -62,13 +62,21 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
-    ('donation.html', 'E站捐赠教程'),
-    ('donor-benefits.html', '捐赠用户福利'),
-    ('proxy-donation.html', '代捐赠'),
-    ('binance-promotion.html', '币安活动'),
-    ('us-stocks.html', '币安购买美股'),
-    ('app-downloads.html', 'App下载'),
+    ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
+    ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
+    ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
+    ('binance-promotion.html', '币安活动', 'M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5'),
+    ('us-stocks.html', '币安购买美股', 'M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5'),
+    ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
 ]
+guide_sections = {
+    'binance-android.html': 'app-downloads.html',
+    'binance-ios.html': 'app-downloads.html',
+    'binance-new-user.html': 'binance-promotion.html',
+    'futures-tutorial.html': 'binance-promotion.html',
+    'spot-trading.html': 'binance-promotion.html',
+    'first-deposit.html': 'binance-promotion.html',
+}
 
 def document_target(path):
     candidate = aliases.get(path, path)
@@ -307,11 +315,14 @@ for current, (filename, label) in pages.items():
                     label_path = label_path.removesuffix(".webp")
                 tag['alt'] = Path(label_path).stem
     assert not body.find(['script','iframe','object','embed'])
-    links = ['<a href="/">首页</a>']
-    for outfile, title in guide_links:
+    section = guide_sections.get(filename, filename)
+    links = []
+    for outfile, title, icon in guide_links:
         if outfile in published:
-            active = ' aria-current="page"' if filename == outfile else ''
-            links.append(f'<a href="/{outfile}"{active}>{escape(title)}</a>')
+            active = ' aria-current="page"' if filename == outfile else (
+                ' aria-current="true"' if section == outfile else '')
+            links.append(f'<a href="/{outfile}"{active}><svg aria-hidden="true" viewBox="0 0 24 24">'
+                         f'<path d="{icon}"/></svg>{escape(title)}</a>')
     original_url = repo_url + '/blob/main/' + quote(current, safe='/')
     html = f'''<!doctype html>
 <html lang="zh-Hans">
@@ -328,7 +339,10 @@ for current, (filename, label) in pages.items():
 </head>
 <body>
 <div id="site-shell">{site_header}
-<div class="market-links" role="navigation" aria-label="捐赠与服务">{''.join(links)}</div>
+<div class="market-links" role="navigation" aria-label="主导航">
+<a href="/">首页</a><a href="/donation.html">E站捐赠教程</a>
+</div>
+<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="捐赠与服务">{''.join(links)}</div></div>
 </div>
 <main class="site-content">
 <article class="readme" id="readme">{body}</article>
