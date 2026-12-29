@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="fc5754913b15532cf0df5499dbb735df5e6d8e91">
+<meta name="source-revision" content="2a846f85248a947bb61ea3fb8226b52e2dfc3d67">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -123,7 +123,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:650px){.library .series .card{display:flex}.library .series{grid-template-columns:1fr}.library .book{max-height:unset}.company{padding:14px 10px;gap:6px}.company :last-child{margin-left:0}.company small{font-size:11px}}
 </style>
 <style>
-.market-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(270px,1fr) max(306px,25%);gap:16px;margin-top:24px}
+.market-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) max(306px,25%);gap:16px;margin-top:24px}
 .market-row>section{display:flex;flex-direction:column;min-width:0}
 .market-row>section>h2{min-height:36px;margin:0 0 10px}
 .market-row .list:not(.mag7-panel){grid-auto-rows:1fr}
@@ -180,10 +180,11 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(min-width:1200px){
  .market-row .mag7-panel{padding-inline:12px}
  .market-row .mag7-panel a{min-height:54px}
- #mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;row-gap:3px}
+ .market-row .quote-grid{row-gap:3px}
+ #mag7-quotes{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
  .mag7-panel footer{min-height:38px;align-content:center}
 }
-@container(max-width:535px){
+@media(max-width:1310px){
  .mag7-panel a{grid-template-columns:24px minmax(0,1fr) 76px 56px;gap:3px;font-size:13px}
  .mag7-panel small{font-size:10px}
 }
@@ -341,7 +342,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="series">
 <a class="card" href="/first-deposit.html"><div class="cover"><svg class="tile" viewBox="0 0 24 24"><path d="M20 8H4a2 2 0 0 1 0-4h14v4M2 6v14h18V8m1 4h-6v4h6z"/></svg></div><div class="meta"><strong>首次充值</strong></div><small>从选择币种到确认到账</small></a>
 <a class="card" href="https://ehentai.club/benefits"><div class="cover gold"><img src="/repo-media/nav-card-preview/perks-avatar.webp?v=2e71d9141c" alt="" style="width:48%;border-radius:25%;box-shadow:0 6px 16px #9a571c30"></div><div class="meta"><strong>捐赠用户福利</strong></div><small>对比各等级的捐赠权益</small></a>
-</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=fc5754913b15532cf0df5499dbb735df5e6d8e91" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+</div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=2a846f85248a947bb61ea3fb8226b52e2dfc3d67" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
