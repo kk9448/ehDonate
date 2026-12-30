@@ -1,26 +1,10 @@
 # E 站捐赠用户特别福利
 
-<p align="center">
-<a href="https://github.com/kk9448/ehDonate/tree/main/"><img src="../media/navigation/guide.png" width="30%" alt="捐赠教程"></a>
-<a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="30%" alt="Telegram交流群"></a>
-<a href="#核心福利对比"><img src="../media/navigation/perks.png" width="30%" alt="福利对比"></a>
-</p>
+<a href="https://github.com/kk9448/ehDonate/tree/main/"><img src="../media/navigation/guide.png" width="25%" alt="捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="25%" alt="Telegram交流群"></a> <a href="#核心福利对比"><img src="../media/navigation/perks.png" width="25%" alt="福利对比"></a><br>
+<a href="https://github.com/kk9448/ehDonate/tree/main/BN购买美股教程"><img src="../media/navigation/stocks.png" width="25%" alt="币安购买美股"></a> <a href="https://github.com/kk9448/ehDonate/tree/main/App下载"><img src="../media/navigation/app.png" width="25%" alt="EhViewer下载"></a> <a href="https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠"><img src="../media/navigation/help.png" width="25%" alt="代捐赠"></a>
 
-<p align="center">
-<a href="https://github.com/kk9448/ehDonate/tree/main/BN购买美股教程"><img src="../media/navigation/stocks.png" width="30%" alt="币安购买美股"></a>
-<a href="https://github.com/kk9448/ehDonate/tree/main/App下载"><img src="../media/navigation/app.png" width="30%" alt="EhViewer下载"></a>
-<a href="https://github.com/kk9448/ehDonate/tree/main/Eh代捐赠"><img src="../media/navigation/help.png" width="30%" alt="代捐赠"></a>
-</p>
-
-<p align="center">
-<a href="#铜星"><img src="../media/perks/bronze.png" width="48%" alt="铜星 $20 · 去除广告 · 配额跟随账号"></a>
-<a href="#银星"><img src="../media/perks/silver.png" width="48%" alt="银星 $50 · 浏览原图 · 每页预览 100 张"></a>
-</p>
-
-<p align="center">
-<a href="#金星"><img src="../media/perks/gold.png" width="48%" alt="金星 $100 · 连续阅读 · 完整订阅历史"></a>
-<a href="#猫娘"><img src="../media/perks/catgirl.png" width="48%" alt="猫娘 $1,000 · 自定义论坛标识 · 万条私信"></a>
-</p>
+<a href="#铜星"><img src="../media/perks/bronze.png" width="25%" alt="铜星 $20 · 去除广告 · 配额跟随账号"></a> <a href="#银星"><img src="../media/perks/silver.png" width="25%" alt="银星 $50 · 浏览原图 · 每页预览 100 张"></a><br>
+<a href="#金星"><img src="../media/perks/gold.png" width="25%" alt="金星 $100 · 连续阅读 · 完整订阅历史"></a> <a href="#猫娘"><img src="../media/perks/catgirl.png" width="25%" alt="猫娘 $1,000 · 自定义论坛标识 · 万条私信"></a>
 
 ## 核心福利对比
 
@@ -128,7 +112,4 @@
 
 ---
 
-<p align="center">
-<a href="https://github.com/kk9448/ehDonate/tree/main/"><img src="../media/navigation/guide.png" width="30%" alt="捐赠教程"></a>
-<a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="30%" alt="Telegram交流群"></a>
-</p>
+<a href="https://github.com/kk9448/ehDonate/tree/main/"><img src="../media/navigation/guide.png" width="25%" alt="捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="25%" alt="Telegram交流群"></a>
