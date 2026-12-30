@@ -60,3 +60,45 @@ def render_chart(points):
  show(index);
 }})();
 </script>"""
+
+
+def render_preview(article, points, records):
+    """Use the article's own observations or published comparison table."""
+    code = article.get('source', '').split('/')[-1] if points else article['slug']
+    label = {'DCOILWTICO': 'WTI 原油', 'T10Y2Y': '10Y − 2Y', 'DGS2': '2 年美债',
+             'DGS10': '10 年美债', 'DTWEXBGS': '美元指数', 'DFII10': '实际利率',
+             'T10YIE': '通胀补偿'}.get(code, article['metric'])
+    if points:
+        values = [Decimal(row[1]) for row in points]
+        low, high = min(values), max(values)
+        coords = []
+        for i, value in enumerate(values):
+            x = 10 + 178 * i / (len(values)-1)
+            y = 24 if high == low else 40 - 32 * float((value-low)/(high-low))
+            coords.append(f'{x:.2f},{y:.2f}')
+        line = ' '.join(coords)
+        key = 'fill-' + article['slug']
+        graphic = f"""<svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="{key}" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/></linearGradient></defs>
+<path d="M10 10H190 M10 25H190 M10 40H190" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="3 3"/>
+<polygon points="10,50 {line} 188,50" fill="url(#{key})"/>
+<polyline points="{line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<circle cx="188" cy="{y}" r="6" fill="currentColor" opacity=".2"/>
+<circle cx="188" cy="{y}" r="3.4" fill="currentColor" stroke="white"/></svg>"""
+        tone = 'teal' if code in ('T10Y2Y', 'DTWEXBGS', 'DFII10') else 'blue'
+        period = '20 日'
+    else:
+        if article['topic'] == 'PCE':
+            pairs = [('10月', records[0][1]), ('11月', records[0][2])]
+        elif article['topic'] == 'GDP':
+            pairs = [('Q2', records[0][1]), ('Q3', records[1][1])]
+        else:
+            pairs = [(r[0], r[2]) for r in records[:2]]
+        maximum = max(Decimal(v.rstrip('%')) for _, v in pairs)
+        bars = ''.join(f'<div>{escape(k)}<i style="width:{Decimal(v.rstrip("%"))/maximum*100:.2f}%"></i>{escape(v)}</div>'
+                       for k, v in pairs)
+        graphic = f'<div class="compare">{bars}</div>'
+        tone, period = 'violet', ''
+    return f"""<div class="preview {tone}">
+<div class="metric">{escape(label)}<small>{period}</small></div>
+<b>{escape(article['value'])}</b>{graphic}</div>"""

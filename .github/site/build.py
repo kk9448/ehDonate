@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 from functools import lru_cache
 import mistune
 from daily_macro import historical_notes
-from macro_chart import render_chart
+from macro_chart import render_chart, render_preview
 from bs4 import BeautifulSoup
 
 parser = argparse.ArgumentParser(description="Convert repository Markdown to the ehDonate static site.")
@@ -574,7 +574,8 @@ for article in articles:
     sections = article.pop('sections')
     rows = article.pop('rows')
     headings, *records = article.pop('table', [['指标', '读数'], *rows])
-    chart = render_chart(article.pop('trend_points', []))
+    points = article.pop('trend_points', [])
+    chart = render_chart(points)
     fields = {k: escape(v) for k, v in article.items()}
     fields['chart'] = chart
     fields.setdefault('caption', '主要数据')
@@ -607,7 +608,7 @@ for article in articles:
 <strong>{fields['title']}</strong><span>{fields['summary']}</span></a>""")
     macro_cards.append(f"""
 <a class="card feature" href="/{filename}">
-<div class="cover {fields['color']}"><span>{fields['metric']}</span><b>{fields['value']}</b></div>
+{render_preview(article, points, records)}
 <div><div class="tags"><span>{fields['topic']}</span><span>{fields['period']}</span></div>
 <h3>{fields['title']}</h3><p>{fields['summary']}</p></div></a>""")
 home = home.replace('{{macro_cards}}', ''.join(macro_cards[:3]))
