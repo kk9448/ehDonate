@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 年期美债实际收益率，近 5 个观测日上升 2 个基点 · 每日市场短文</title>
+<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'dark' ? 'dark' : 'light';
+  } catch { root.dataset.theme ||= 'light'; }
+}
+restoreTheme();
+</script>
+<style>
+body{max-width:710px;margin:auto;padding:28px 5% 64px;background:#f2f5fb;color:#202838;font:17px/1.85 system-ui,sans-serif;--blue:#3857ae;--card:white;--line:#dae1ee;--muted:#566379}
+[data-theme=dark] body{background:#16191f;color:#eef2fa;--blue:#a9c4ff;--card:#202734;--line:#374153;--muted:#b6c1d7}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:28px 0 14px}h2{margin:32px 0 8px;font-size:21px}p{margin:10px 0}
+.lead{color:var(--muted)}dl{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 0;text-align:center}
+dl div+div{border-left:1px solid var(--line)}dt{font-size:clamp(11px,2vw,14px);color:var(--muted)}dd{margin:0;color:var(--blue);font-weight:700;font-size:clamp(15px,3vw,23px)}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+table{width:100%;font-size:15px;font-variant-numeric:tabular-nums;background:var(--card);border:1px solid var(--line);border-spacing:0;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:650;padding:12px 0 8px}
+th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
+thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
+tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
+@media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
+.trend{margin:20px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;font-variant-numeric:tabular-nums}
+.trend figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.trend output{color:var(--blue);font-weight:600}
+.plot{display:flex;gap:10px;margin:14px 14px 26px 0;height:clamp(155px,28vw,220px)}
+.axis,.dates{font-size:12px;color:var(--muted)}
+.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+.axis span:only-child{margin:auto}
+.track{position:relative;flex:1;color:var(--blue);cursor:crosshair;touch-action:pan-y}
+.track svg{width:100%;height:100%;display:block}
+.track i{position:absolute;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:currentColor;pointer-events:none}
+.track i.active{width:10px;height:10px;box-shadow:0 0 0 2px var(--card),0 0 0 5px #6489ed45}
+.dates span{position:absolute;top:100%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+@media(max-width:520px){.trend{padding:12px}.trend output{font-size:13px}.dates,.axis{font-size:11px}}
+</style></head><body>
+<nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>2026-12-31 · 实际利率</span></nav>
+<main><h1>10 年期美债实际收益率，近 5 个观测日上升 2 个基点</h1><p class="lead">截至 12 月 29 日，最新值为 2.89%，较上次上升 2 个基点。</p><dl><div><dt>近 20 次最低</dt><dd>2.77%</dd></div><div><dt>最新值</dt><dd>2.89%</dd></div><div><dt>近 20 次最高</dt><dd>2.95%</dd></div></dl>
+<figure class="trend">
+<figcaption><strong>近 20 个交易日走势</strong><output>2026-12-29 · 2.89%</output></figcaption>
+<div class="plot">
+<div class="axis"><span>2.95</span><span>2.77</span></div>
+<div class="track" tabindex="0" role="slider" aria-label="逐日查看指标读数"
+ aria-valuemin="1" aria-valuemax="20" aria-valuenow="20" aria-valuetext="2026-12-29 · 2.89%">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".22"/>
+<stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 6H100M0 28H100M0 50H100M0 72H100M0 94H100" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
+<polygon points="0,100 0.000,40.222 5.263,25.556 10.526,6.000 15.789,30.444 21.053,35.333 26.316,40.222 31.579,74.444 36.842,79.333 42.105,84.222 47.368,89.111 52.632,94.000 57.895,74.444 63.158,50.000 68.421,59.778 73.684,45.111 78.947,50.000 84.211,50.000 89.474,45.111 94.737,45.111 100.000,35.333 100,100" fill="url(#wash)"/>
+<polyline points="0.000,40.222 5.263,25.556 10.526,6.000 15.789,30.444 21.053,35.333 26.316,40.222 31.579,74.444 36.842,79.333 42.105,84.222 47.368,89.111 52.632,94.000 57.895,74.444 63.158,50.000 68.421,59.778 73.684,45.111 78.947,50.000 84.211,50.000 89.474,45.111 94.737,45.111 100.000,35.333" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</svg><i style="left:0.000%;top:40.222%" data-label="2026-12-01 · 2.88%"></i><i style="left:5.263%;top:25.556%" data-label="2026-12-02 · 2.91%"></i><i style="left:10.526%;top:6.000%" data-label="2026-12-03 · 2.95%"></i><i style="left:15.789%;top:30.444%" data-label="2026-12-04 · 2.90%"></i><i style="left:21.053%;top:35.333%" data-label="2026-12-07 · 2.89%"></i><i style="left:26.316%;top:40.222%" data-label="2026-12-08 · 2.88%"></i><i style="left:31.579%;top:74.444%" data-label="2026-12-09 · 2.81%"></i><i style="left:36.842%;top:79.333%" data-label="2026-12-10 · 2.80%"></i><i style="left:42.105%;top:84.222%" data-label="2026-12-11 · 2.79%"></i><i style="left:47.368%;top:89.111%" data-label="2026-12-14 · 2.78%"></i><i style="left:52.632%;top:94.000%" data-label="2026-12-15 · 2.77%"></i><i style="left:57.895%;top:74.444%" data-label="2026-12-16 · 2.81%"></i><i style="left:63.158%;top:50.000%" data-label="2026-12-17 · 2.86%"></i><i style="left:68.421%;top:59.778%" data-label="2026-12-18 · 2.84%"></i><i style="left:73.684%;top:45.111%" data-label="2026-12-21 · 2.87%"></i><i style="left:78.947%;top:50.000%" data-label="2026-12-22 · 2.86%"></i><i style="left:84.211%;top:50.000%" data-label="2026-12-23 · 2.86%"></i><i style="left:89.474%;top:45.111%" data-label="2026-12-24 · 2.87%"></i><i style="left:94.737%;top:45.111%" data-label="2026-12-28 · 2.87%"></i><i style="left:100.000%;top:35.333%" data-label="2026-12-29 · 2.89%"></i><div class="dates"><span style="left:0.000%">12-01</span><span style="left:26.316%">12-08</span><span style="left:52.632%">12-15</span><span style="left:78.947%">12-22</span><span style="left:100.000%">12-29</span></div></div></div></figure>
+<script>
+(() => {
+ const track=document.querySelector('.track'), dots=track.querySelectorAll('i');
+ const output=document.querySelector('.trend output');
+ let index=dots.length-1;
+ function show(i){
+   dots[index].classList.remove('active');
+   index=Math.max(0,Math.min(dots.length-1,i));
+   dots[index].classList.add('active');
+   output.textContent=dots[index].dataset.label;
+   track.setAttribute('aria-valuenow',index+1);
+   track.setAttribute('aria-valuetext',output.textContent);
+ }
+ function inspect(e){
+   const box=track.getBoundingClientRect();
+   show(Math.round((e.clientX-box.left)/box.width*(dots.length-1)));
+ }
+ track.onpointerdown=track.onpointermove=inspect;
+ track.onpointerleave=e=>{if(e.pointerType==='mouse')show(dots.length-1)};
+ track.onkeydown=e=>{
+   const next={ArrowLeft:index-1,ArrowRight:index+1,ArrowUp:index+1,ArrowDown:index-1,Home:0,End:dots.length-1};
+   if(Object.hasOwn(next,e.key)){e.preventDefault();show(next[e.key])}
+ };
+ show(index);
+})();
+</script>
+<table><caption>10 年期美债实际收益率 · 最近 6 次有效观测</caption><thead><tr><th scope="col">观测日期</th><th scope="col">指标读数</th><th scope="col">较上次变化</th></tr></thead><tbody><tr><th scope="row">2026-12-21</th><td>2.87%</td><td>上升 3 个基点</td></tr><tr><th scope="row">2026-12-22</th><td>2.86%</td><td>下降 1 个基点</td></tr><tr><th scope="row">2026-12-23</th><td>2.86%</td><td>持平</td></tr><tr><th scope="row">2026-12-24</th><td>2.87%</td><td>上升 1 个基点</td></tr><tr><th scope="row">2026-12-28</th><td>2.87%</td><td>持平</td></tr><tr><th scope="row">2026-12-29</th><td>2.89%</td><td>上升 2 个基点</td></tr></tbody></table>
+<h2>这五个观测日发生了什么？</h2><p>从 12 月 21 日到 12 月 29 日，10 年期美债实际收益率从 2.87% 变为 2.89%。最近一次变动延续了这段时间的方向。</p><p>这五次变动中，2 次上升，1 次下降，2 次持平。单次变动幅度最大的是 12 月 29 日，幅度为 2 个基点。</p><h2>放在近 20 次读数中看</h2><p>最近 5 次读数的平均值为 2.870%，近 20 次的平均值为 2.854%。</p><p>从 12 月 01 日起，最低值为 2.77%，最高值为 2.95%，两者相差 18 个基点。以最低值为起点、最高值为终点，最新值位于这段区间的 66.7% 处。</p><h2>这项变化意味着什么？</h2><p>通胀保值国债的本金随物价调整，其收益率提供了观察长期实际利率的窗口。实际利率越高，持有不产生利息的资产所放弃的利息收入就越多。</p><p>按 1 万美元本金换算，收益率每变化 1 个基点，对应的年化金额就变化 1 美元。本期首尾读数相差 2 个基点，按这一口径折合 2 美元。这个例子只说明利率变化的量级。已发行债券的票息、买入价格和实际持有期都会影响投资回报。</p><h2>下一次数据值得看什么？</h2><p>对照同期限普通国债的收益率，可以分辨实际利率和通胀补偿各自的影响。</p></main>
+<footer><a href="https://fred.stlouisfed.org/series/DFII10">圣路易斯联储 FRED · DFII10 ↗</a><span>数据截至 2026-12-29</span></footer>
+</body></html>
