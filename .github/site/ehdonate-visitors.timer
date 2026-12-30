@@ -1,0 +1,9 @@
+[Unit]
+Description=Refresh ehDonate traffic every 15 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=15min
+
+[Install]
+WantedBy=timers.target

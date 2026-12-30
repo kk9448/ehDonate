@@ -1,0 +1,11 @@
+[Unit]
+Description=Update ehDonate daily traffic report
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/ehdonate-visitors.env
+ExecStart=/bin/bash /opt/ehdonate-visitors/visitors-update.sh ${ACCESS_LOG}
+NoNewPrivileges=yes
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
