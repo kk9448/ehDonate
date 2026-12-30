@@ -68,3 +68,21 @@ class DailyNotes(unittest.TestCase):
         chart = render_chart(note(TOPICS[0], flat, self.day)['trend_points'])
         self.assertEqual(chart.count('top:50.000%'), 20)
         self.assertEqual(render_chart([]), '')
+
+
+class MarketPhotos(unittest.TestCase):
+    def test_each_published_topic_has_distinct_artwork(self):
+        import json
+        from pathlib import Path
+        from macro_chart import PREVIEW_ART, render_preview
+
+        articles = json.loads(Path(__file__).with_name('macro.json').read_text())
+        keys = {row[0] for row in TOPICS} | {a['topic'] for a in articles}
+        self.assertEqual(len(keys), len({PREVIEW_ART[k].split()[-1] for k in keys}))
+        for key, *_ in TOPICS:
+            html = render_preview(dict(source='series/' + key, metric=key, value='1'),
+                                  [('a', '0'), ('b', '1')], [])
+            self.assertIn('preview ' + PREVIEW_ART[key], html)
+        for article in articles:
+            html = render_preview(article, [], article['table'][1:])
+            self.assertIn('preview ' + PREVIEW_ART[article['topic']], html)

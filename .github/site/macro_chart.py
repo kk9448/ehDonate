@@ -62,9 +62,24 @@ def render_chart(points):
 </script>"""
 
 
+# Each topic selects a palette and a photo, independent of the publication date.
+PREVIEW_ART = {
+    'DCOILWTICO': 'blue oil',
+    'T10Y2Y': 'teal bank',
+    'PCE': 'violet cart',
+    'DTWEXBGS': 'teal rates dollar',
+    'DFII10': 'teal rates interest',
+    'DGS2': 'blue rates bond',
+    'DGS10': 'blue rates capitol',
+    'T10YIE': 'violet economy inflation',
+    'GDP': 'teal economy skyline',
+    '个人消费': 'violet economy shopping',
+}
+
+
 def render_preview(article, points, records):
     """Use the article's own observations or published comparison table."""
-    code = article.get('source', '').split('/')[-1] if points else article['slug']
+    code = article.get('source', '').split('/')[-1] if points else article['topic']
     label = {'DCOILWTICO': 'WTI 原油', 'T10Y2Y': '10Y − 2Y', 'DGS2': '2 年美债',
              'DGS10': '10 年美债', 'DTWEXBGS': '美元指数', 'DFII10': '实际利率',
              'T10YIE': '通胀补偿'}.get(code, article['metric'])
@@ -82,7 +97,6 @@ def render_preview(article, points, records):
 <polyline points="{line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="{y}" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="{y}" r="3.4" fill="currentColor" stroke="white"/></svg>"""
-        tone = 'blue' if code == 'DCOILWTICO' else 'violet' if code == 'T10YIE' else 'teal'
         period = '20 日'
     else:
         if article['topic'] == 'PCE':
@@ -95,7 +109,8 @@ def render_preview(article, points, records):
         bars = ''.join(f'<div>{escape(k)}<i style="width:{Decimal(v.rstrip("%"))/maximum*100:.2f}%"></i>{escape(v)}</div>'
                        for k, v in pairs)
         graphic = f'<div class="compare">{bars}</div>'
-        tone, period = ('teal' if article['topic'] == 'GDP' else 'violet'), ''
-    return f"""<div class="preview {tone}">
+        period = ''
+    art = PREVIEW_ART.get(code, 'blue economy calculator')
+    return f"""<div class="preview {art}">
 <div class="metric">{escape(label)}<small>{period}</small></div>
 <b>{escape(article['value'])}</b>{graphic}</div>"""
