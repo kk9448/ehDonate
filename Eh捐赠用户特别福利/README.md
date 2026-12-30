@@ -9,8 +9,8 @@
 <a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
 
-下面列出四个常用捐赠等级。  
-更高等级和其他奖励可查看[完整福利对比图（PNG）](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)。
+下面列出四个常用捐赠等级。更高等级和其他奖励  
+可查看[完整福利对比图（PNG）](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)。
 
 | 等级 | 捐赠金额 | 每日图片配额 | 每页预览图 | 可查看的订阅历史 |
 | --- | ---: | ---: | ---: | --- |
