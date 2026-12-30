@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="0080b9c3c3d32977fd7c3ef1ee9290340c38fd36">
+<meta name="source-revision" content="6c3d94f36c97aa8a7761cd1dec733dacc0b74849">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -165,6 +165,12 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides .violet{--accent:#9028d3;--row:96.9%;--top:25%;--bottom:0%}
 /* Show only the photo side of each row in the approved artwork. */
 #guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("/repo-media/optimized/add300fafe47c9210081.webp") 96% var(--row)/181% 351% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
+/* Each extra sheet contains a 2×2 grid. Inset the crop to hide adjacent photos. */
+#guides .rates{--photo:url("/repo-media/optimized/97d36c1d511cbb4f12d5.webp")}
+#guides .economy{--photo:url("/repo-media/optimized/6f980784b5b4ca50078a.webp")}
+#guides :is(.rates,.economy):before{inset:0 0 0 46%;background:var(--photo) var(--x,1%) var(--y,1%)/204% 204% no-repeat;clip-path:polygon(21% 0,100% 0,100% 100%,0 100%)}
+#guides :is(.interest,.capitol,.skyline,.calculator){--x:99%}
+#guides :is(.bond,.capitol,.shopping,.calculator){--y:99%}
 #guides .metric{display:flex;align-items:center;justify-content:space-between;margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
 #guides .metric small{background:var(--accent);color:white;font-size:4.4cqw;padding:.16em .4em;border-radius:.35em}
 #guides .metric small:empty{display:none}
@@ -352,7 +358,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h2><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>每日市场短文<a class="meta" href="/articles.html">全部短文</a></h2>
 <div class="guide-list">
 <a class="card feature" href="/daily-2026-12-30.html">
-<div class="preview blue">
+<div class="preview blue oil">
 <div class="metric">WTI 原油<small>20 日</small></div>
 <b>$86.64</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
 <path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
@@ -362,7 +368,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div><div class="tags"><span>能源</span><span>2026-12-30</span></div>
 <h3>WTI 原油现货价，近 5 个观测日上升 8.91 美元/桶</h3><p>截至 12 月 22 日，最新值为 86.64 美元/桶，较上次上升 2.17 美元/桶。</p></div></a>
 <a class="card feature" href="/daily-2026-12-29.html">
-<div class="preview teal">
+<div class="preview teal bank">
 <div class="metric">10Y − 2Y<small>20 日</small></div>
 <b>19 基点</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
 <path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
@@ -372,11 +378,11 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div><div class="tags"><span>利差</span><span>2026-12-29</span></div>
 <h3>美债长短期利差，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 28 日，最新值为 19 基点，较上次持平。</p></div></a>
 <a class="card feature" href="/pce-2026-11.html">
-<div class="preview violet">
+<div class="preview violet cart">
 <div class="metric">PCE 环比<small></small></div>
 <b>+0.1%</b><div class="compare"><div>10月<i style="width:100.00%"></i>0.3%</div><div>11月<i style="width:33.33%"></i>0.1%</div></div></div>
 <div><div class="tags"><span>PCE</span><span>2026 年 11 月</span></div>
-<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=0080b9c3c3d32977fd7c3ef1ee9290340c38fd36" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=6c3d94f36c97aa8a7761cd1dec733dacc0b74849" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
