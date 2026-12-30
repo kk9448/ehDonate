@@ -132,7 +132,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides{display:flex;flex-direction:column;min-width:0;align-self:stretch;scroll-margin-top:80px}
 #guides h2{margin:0 0 12px;min-height:36px;line-height:36px}
 #guides h2 .meta{margin-left:auto;gap:6px}
-#guides .guide-list{display:grid;grid-auto-rows:1fr;gap:12px;flex:1}
+#guides .guide-list{display:grid;align-content:start;gap:12px;flex:1}
 .services{gap:16px}
 .services .feature{grid-template-columns:60px minmax(0,1fr) 10px;gap:16px;padding:20px;border-radius:14px}
 .services .feature:after{content:"";width:8px;height:8px;border:solid currentColor;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);opacity:.45}
@@ -150,7 +150,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
  .services p{font-size:13px}
 }
 @media(max-width:760px){.grid.services{grid-template-columns:1fr}}
-#guides .feature{grid-template-columns:35% minmax(0,1fr);padding:14px;gap:16px}
+#guides .feature{grid-template-columns:clamp(200px,42%,320px) minmax(0,1fr);padding:10px;gap:12px}
 #guides .preview{--accent:#032cd6;--row:11.7%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
 #guides .teal{--accent:#005c38;--row:53.85%;--top:31%;--bottom:2%}
 #guides .violet{--accent:#9028d3;--row:96.9%;--top:25%;--bottom:0%}
@@ -171,14 +171,15 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides .compare div{display:grid;align-items:center;grid-template-columns:2.5em 1fr 3em;gap:1cqw}
 #guides .compare i{height:2.5cqw;background:var(--accent);border-radius:4px}
 #guides .compare div:first-child i{opacity:.65}
-#guides h3{display:flex;align-items:center;justify-content:space-between;font-size:18px}
+#guides h3,#guides p{text-wrap:balance}
+#guides h3{display:flex;align-items:center;justify-content:space-between;font-size:20px;line-height:1.25}
 #guides h3:after{content:'→';color:var(--blue);font-weight:500}
 #guides p{font-size:14px}
 @media(max-width:1100px){.guide-calendar{grid-template-columns:1fr}}
 @media(max-width:550px){
  #guides .feature{grid-template-columns:minmax(0,1fr);padding:11px;gap:12px}
- #guides .preview{width:min(100%,340px);justify-self:center}
- #guides h3{font-size:16px}
+ #guides .preview{width:min(100%,390px);justify-self:center}
+ #guides h3{font-size:18px}
  #guides p{font-size:13px}
 }
 </style><style>
