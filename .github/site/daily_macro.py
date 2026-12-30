@@ -121,6 +121,7 @@ def note(topic, points, day):
                 title=f'{name}，近 5 个观测日{change(prior)}',
                 summary=f'截至 {stamp:%m 月 %d 日}，最新值为 {fmt(last)}，较上次{change(points[-2][1])}。',
                 rows=[['近 20 次最低',fmt(low)],['最新值',fmt(last)],['近 20 次最高',fmt(high)]],
+                trend_points=[[d.isoformat(), str(v), fmt(v)] for d, v in points[-20:]],
                 table=table, caption=f'{name} · 最近 6 次有效观测',
                 sections=[['这五个观测日发生了什么？',
                            f'从 {recent[0][0]:%m 月 %d 日}到 {stamp:%m 月 %d 日}，{name}从 {fmt(prior)} 变为 {fmt(last)}。{comparison}',path],

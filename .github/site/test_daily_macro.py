@@ -54,3 +54,17 @@ class DailyNotes(unittest.TestCase):
             self.assertEqual(item['table'][-1][0], item['observed'])
             self.assertEqual(item['table'][-1][1], item['rows'][1][1])
             self.assertIn('上升 1 个基点' if topic[3] == '%' else '上升 0.01', item['table'][-1][2])
+
+    def test_chart_history_and_flat_series(self):
+        from daily_macro import historical_notes, note
+        from macro_chart import render_chart
+        for article in historical_notes():
+            data = article['trend_points']
+            self.assertEqual(len(data), 20)
+            self.assertEqual([[d, label] for d, _, label in data[-6:]],
+                             [row[:2] for row in article['table'][1:]])
+            self.assertEqual(render_chart(data).count('data-label='), 20)
+        flat = [(d, Decimal('2.5')) for d, _ in self.points('DGS10', self.day)]
+        chart = render_chart(note(TOPICS[0], flat, self.day)['trend_points'])
+        self.assertEqual(chart.count('top:50.000%'), 20)
+        self.assertEqual(render_chart([]), '')
