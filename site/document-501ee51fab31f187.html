@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="0bf347cbcec31aed480aaa8e0643f85bfc0a05ad">
+<meta name="source-revision" content="b03856b5e352fc136fe82a364a9e84d86da46926">
 <title>nav-card-preview｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -112,10 +112,27 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   gap: 10px;
   max-width: 800px;
+  container-type: inline-size;
 }
 .readme #相关页面链接 + p > br { display: none; }
 .readme #相关页面链接 + p > a { max-width: 280px; min-width: 0; }
-.readme #相关页面链接 + p img { width: 100%; margin: 0; border-radius: 0; }
+.readme a.related-card {
+  position: relative; display: flex; align-items: center; gap: 12px; padding: 9px 14px;
+  color: var(--muted); background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--surface));
+  border-radius: 16px; font-size: 15px; font-weight: 500; line-height: 20px;
+  text-decoration: none;
+}
+.readme .related-card strong { display: block; color: var(--ink); font-size: 18px; line-height: 24px; font-weight: 650; margin-bottom: 2px; }
+.readme .related-card img { flex: none; width: 44px; height: 44px; margin: 0; border-radius: 13px; }
+.readme .related-card::after { content: "↗"; position: absolute; right: 10px; top: 7px; font: 18px Arial; color: var(--accent); }
+.readme a.related-card:is(:hover,:focus-visible) { border-color: var(--accent); text-decoration: none; }
+@container (min-width: 650px) and (max-width: 775px), (min-width: 430px) and (max-width: 515px), (max-width: 250px) {
+  .readme a.related-card { gap: 7px; padding: 8px; font-size: 13px; }
+  .readme .related-card strong { font-size: 15px; }
+  .readme .related-card img { width: 36px; height: 36px; border-radius: 11px; }
+  .readme .related-card::after { right: 5px; font-size: 15px; }
+}
 .readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
 .readme code { background: var(--surface); padding: 2px 4px; }
 .readme figcaption { color: var(--muted); }
