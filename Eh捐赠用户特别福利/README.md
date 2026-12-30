@@ -9,13 +9,14 @@
 <a href="../BN购买美股教程/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="../Eh代捐赠/README.md"><img src="https://sinner.ehentai.info/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
 
-相对于非捐赠用户, 捐赠用户有一些额外福利
-各个等级区别如下
+下面列出四个常用捐赠等级。更高等级和其他奖励可查看[完整福利对比图（PNG）](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)。
 
-![Donate_Bonus](https://sinner.ehentai.info/repo-media/media/Donate_Bonus.png)
-
-
-主要有4种级别铜星,银星, 金星, 和猫娘
+| 等级 | 捐赠金额 | 每日图片配额 | 每页预览图 | 可查看的订阅历史 |
+| --- | ---: | ---: | ---: | --- |
+| 铜星 | 20 美元 | 10,000 张 | 50 张 | 近 30 天 |
+| 银星 | 50 美元 | 25,000 张 | 100 张 | 近 30 天 |
+| 金星 | 100 美元 | 50,000 张 | 200 张 | 全部 |
+| 猫娘 | 1,000 美元 | 50,000 张 | 200 张 | 全部 |
 
 个人建议
 * 如果经济条件宽裕并且使用较多, 金星是最佳选项, 金星的主打功能, 是可以看到过去所有天内自己订阅的画师或角色的本子(watched[订阅]选项), 铜星和银星都只有30天.
