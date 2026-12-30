@@ -13,6 +13,7 @@ import shutil
 from PIL import Image, ImageOps
 from functools import lru_cache
 import mistune
+from daily_macro import historical_notes
 from bs4 import BeautifulSoup
 
 parser = argparse.ArgumentParser(description="Convert repository Markdown to the ehDonate static site.")
@@ -559,14 +560,26 @@ macro_template = Path(__file__).with_name('macro.html').read_text()
 macro_cards = []
 daily_path = Path(__file__).with_name('daily-macro.json')
 daily = json.loads(daily_path.read_text()) if daily_path.exists() else []
+# Enrich the first two archived notes without changing their original observation dates.
+by_slug = {item['slug']: item for item in daily}
+for item in historical_notes():
+    by_slug[item['slug']] = item
+daily = sorted(by_slug.values(), key=lambda item: item['date'], reverse=True)
 (output / 'repo-media/daily-macro.json').write_text(json.dumps(daily, ensure_ascii=False))
-articles = sorted(daily, key=lambda item: item['date'], reverse=True)
+articles = list(daily)
 articles.extend(json.loads(Path(__file__).with_name('macro.json').read_text()))
 archive_links = []
 for article in articles:
     sections = article.pop('sections')
     rows = article.pop('rows')
+    headings, *records = article.pop('table', [['指标', '读数'], *rows])
     fields = {k: escape(v) for k, v in article.items()}
+    fields.setdefault('caption', '主要数据')
+    fields['headings'] = ''.join(f'<th scope="col">{escape(label)}</th>' for label in headings)
+    fields['records'] = ''.join(
+        f'<tr><th scope="row">{escape(label)}</th>' +
+        ''.join(f'<td>{escape(value)}</td>' for value in values) + '</tr>'
+        for label, *values in records)
     filename = fields['slug'] + '.html'
     if filename in published:
         raise ValueError(f'Duplicate page: {filename}')
@@ -576,7 +589,7 @@ for article in articles:
         for title, *paragraphs in sections)
     fields['theme_init'] = theme_init
     if 'observed' in fields:
-        fields['stamp'] = f"数据截至 {fields['observed']} · 自动生成"
+        fields['stamp'] = f"数据截至 {fields['observed']}"
     else:
         fields['stamp'] = '数据发布于 2026 年 12 月 23 日'
         fields['attribution'] = '美国经济分析局 · 原始报告'

@@ -11,8 +11,16 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:28px 0 14px}h2{margin:3
 .lead{color:var(--muted)}dl{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 0;text-align:center}
 dl div+div{border-left:1px solid var(--line)}dt{font-size:clamp(11px,2vw,14px);color:var(--muted)}dd{margin:0;color:var(--blue);font-weight:700;font-size:clamp(15px,3vw,23px)}
 footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+table{width:100%;font-size:15px;font-variant-numeric:tabular-nums;background:var(--card);border:1px solid var(--line);border-spacing:0;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:650;padding:12px 0 8px}
+th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
+thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
+tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
+@media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
 </style></head><body>
 <nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>{{period}} · {{topic}}</span></nav>
-<main><h1>{{title}}</h1><p class="lead">{{summary}}</p><dl>{{rows}}</dl>{{sections}}</main>
+<main><h1>{{title}}</h1><p class="lead">{{summary}}</p><dl>{{rows}}</dl>
+<table><caption>{{caption}}</caption><thead><tr>{{headings}}</tr></thead><tbody>{{records}}</tbody></table>
+{{sections}}</main>
 <footer><a href="{{source}}">{{attribution}} ↗</a><span>{{stamp}}</span></footer>
 </body></html>

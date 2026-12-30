@@ -35,3 +35,22 @@ class DailyNotes(unittest.TestCase):
         def flat(code, day):
             return [(d, Decimal(3)) for d, _ in self.points(code, day)]
         self.assertIn('持平', update([], self.day, flat)[0]['title'])
+
+    def test_table_uses_actual_observations(self):
+        from daily_macro import historical_notes
+        oil, spread = sorted(historical_notes(), key=lambda a: a['date'], reverse=True)
+        self.assertEqual(oil['table'][-1], ['2026-12-22', '86.64 美元/桶', '上升 2.17 美元/桶'])
+        self.assertIn('11.46%', str(oil['sections']))
+        self.assertEqual(spread['table'][-2:], [
+            ['2026-12-24', '19 基点', '上升 2 个基点'],
+            ['2026-12-28', '19 基点', '持平']])
+        self.assertIn('62.5%', str(spread['sections']))
+
+    def test_table_for_every_topic(self):
+        from daily_macro import note
+        for topic in TOPICS:
+            item = note(topic, self.points(topic[0], self.day), self.day)
+            self.assertEqual(len(item['table']), 7)
+            self.assertEqual(item['table'][-1][0], item['observed'])
+            self.assertEqual(item['table'][-1][1], item['rows'][1][1])
+            self.assertIn('上升 1 个基点' if topic[3] == '%' else '上升 0.01', item['table'][-1][2])
