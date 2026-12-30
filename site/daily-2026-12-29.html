@@ -20,8 +20,16 @@ h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:28px 0 14px}h2{margin:3
 .lead{color:var(--muted)}dl{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 0;text-align:center}
 dl div+div{border-left:1px solid var(--line)}dt{font-size:clamp(11px,2vw,14px);color:var(--muted)}dd{margin:0;color:var(--blue);font-weight:700;font-size:clamp(15px,3vw,23px)}
 footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+table{width:100%;font-size:15px;font-variant-numeric:tabular-nums;background:var(--card);border:1px solid var(--line);border-spacing:0;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:650;padding:12px 0 8px}
+th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
+thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
+tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
+@media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
 </style></head><body>
 <nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>2026-12-29 · 利差</span></nav>
-<main><h1>美债长短期利差，近 5 个观测日上升 2 个基点</h1><p class="lead">截至 12 月 28 日，最新值为 19 基点，较上次持平。</p><dl><div><dt>近 20 日最低</dt><dd>14 基点</dd></div><div><dt>最新值</dt><dd>19 基点</dd></div><div><dt>近 20 日最高</dt><dd>22 基点</dd></div></dl><h2>最近一次变化与短期趋势一致吗？</h2><p>从 2026 年 12 月 18 日到 2026 年 12 月 28 日，美债长短期利差从 17 基点 变为 19 基点。与前一次读数 19 基点 相比，最新值持平。最近一次读数没有变化。</p><p>从 11 月 30 日起的 20 个有效观测日里，最低值为 14 基点，最高值为 22 基点。以最低值为起点、最高值为终点，最新值位于这段区间的 62% 处。</p><h2>如何理解这项指标？</h2><p>用 10 年期收益率减去 2 年期收益率，正值表示长端较高，负值表示曲线倒挂。利差扩大既可能来自长端上行，也可能来自短端下行。</p><p>下一步可以分别看两个期限的变化。相同的利差变化，可能对应截然不同的融资环境。</p></main>
-<footer><a href="https://fred.stlouisfed.org/series/T10Y2Y">圣路易斯联储 FRED · T10Y2Y ↗</a><span>数据截至 2026-12-28 · 自动生成</span></footer>
+<main><h1>美债长短期利差，近 5 个观测日上升 2 个基点</h1><p class="lead">截至 12 月 28 日，最新值为 19 基点，较上次持平。</p><dl><div><dt>近 20 次最低</dt><dd>14 基点</dd></div><div><dt>最新值</dt><dd>19 基点</dd></div><div><dt>近 20 次最高</dt><dd>22 基点</dd></div></dl>
+<table><caption>美债长短期利差 · 最近 6 次有效观测</caption><thead><tr><th scope="col">观测日期</th><th scope="col">指标读数</th><th scope="col">较上次变化</th></tr></thead><tbody><tr><th scope="row">2026-12-18</th><td>17 基点</td><td>下降 1 个基点</td></tr><tr><th scope="row">2026-12-21</th><td>16 基点</td><td>下降 1 个基点</td></tr><tr><th scope="row">2026-12-22</th><td>17 基点</td><td>上升 1 个基点</td></tr><tr><th scope="row">2026-12-23</th><td>17 基点</td><td>持平</td></tr><tr><th scope="row">2026-12-24</th><td>19 基点</td><td>上升 2 个基点</td></tr><tr><th scope="row">2026-12-28</th><td>19 基点</td><td>持平</td></tr></tbody></table>
+<h2>这五个观测日发生了什么？</h2><p>从 12 月 18 日到 12 月 28 日，美债长短期利差从 17 基点 变为 19 基点。最近一次读数没有变化。</p><p>这五次变动中，2 次上升，1 次下降，2 次持平。单次变动幅度最大的是 12 月 24 日，幅度为 2 个基点。</p><h2>放在近 20 次读数中看</h2><p>最近 5 次读数的平均值为 17.6 基点，近 20 次的平均值为 18.1 基点。最新值已经高于近 20 次的均值，但最近 5 次的平均值仍在另一侧。</p><p>从 11 月 30 日起，最低值为 14 基点，最高值为 22 基点，两者相差 8 个基点。以最低值为起点、最高值为终点，最新值位于这段区间的 62.5% 处。</p><h2>这项变化意味着什么？</h2><p>用 10 年期收益率减去 2 年期收益率，正值表示长端较高，负值表示曲线倒挂。利差扩大既可能来自长端上行，也可能来自短端下行。</p><p>10 年期美债收益率高于 2 年期，两者相差 19 个基点。例如，若长端收益率不变，短端下降 5 个基点，利差就会扩大 5 个基点。反过来，短端不变、长端上升 5 个基点，也会得到同样的结果。</p><h2>下一次数据值得看什么？</h2><p>下一步可以分别看两个期限的变化。相同的利差变化，可能对应截然不同的融资环境。</p></main>
+<footer><a href="https://fred.stlouisfed.org/series/T10Y2Y">圣路易斯联储 FRED · T10Y2Y ↗</a><span>数据截至 2026-12-28</span></footer>
 </body></html>
