@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="a476c4710cc1f2a9243ac33ec136bc85fc387e4e">
+<meta name="source-revision" content="0080b9c3c3d32977fd7c3ef1ee9290340c38fd36">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -44,9 +44,6 @@ h2 svg{width:36px;height:36px;padding:6px;background:#f8faff;color:var(--blue);b
 .feature .meta:after{margin-left:6px;font-size:17px}
 @media(min-width:651px){.feature h3{font-size:21px}.feature p{font-size:16px}}
 @media(max-width:650px){.feature>div:last-child{gap:5px}}
-.cover{position:relative;isolation:isolate;overflow:hidden;border-radius:11px;background:linear-gradient(125deg,#fafcff,var(--tint,#d8e6ff));aspect-ratio:1.52;color:var(--ink,#365abb);display:flex;align-items:center;justify-content:center}
-.cover:before{content:"";position:absolute;z-index:-1;width:76%;aspect-ratio:1;border-radius:50%;border:2px solid #ffffffa8;box-shadow:0 0 0 14px #fff3,0 0 0 30px #ffffff26;transform:translate(30%,12%)}
-.tile{width:46%;height:69%;padding:9%;border-radius:25%;background:linear-gradient(145deg,#fff,#ffffff80);border:2px solid white;box-shadow:0 5px 0 #ffffff91,0 13px 22px #30458329;transform:rotate(-10deg);stroke-width:1.55}
 .gold{--tint:#ffdfa4;--ink:#b97614}
 .mint{--tint:#bdece7;--ink:#137e80}
 .lilac{--tint:#dbd4ff;--ink:#634ec0}
@@ -85,14 +82,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 [data-theme="dark"] .series .card:hover strong{color:var(--blue)}
 [data-theme="dark"] :is(h2 svg,.tags span,.row:hover){background:#23384a;border-color:var(--line)}
 [data-theme="dark"] .tags span:first-child{background:#72cdf7;color:#102336}
-[data-theme="dark"] .cover{background:linear-gradient(125deg,#202e44,color-mix(in srgb,var(--tint,#8eb5ff) 32%,#182538))}
-[data-theme="dark"] .cover:before{opacity:.23}
-[data-theme="dark"] .tile{background:#182538;color:var(--tint,#96bfff);border-color:#ffffff40;box-shadow:0 5px 0 #ffffff20,0 13px 22px #0003}
 @media(max-width:750px){.theme-toggle{width:38px;padding:0}.theme-toggle span{display:none}}
 @media(max-width:370px){nav{gap:8px}.brand{font-size:16px}}
 @media(max-width:440px){nav{gap:9px}}
-.cover.panda{--tint:#DCE8FA}
-.services .panda .tile{padding:0;border:1px solid #ABBCD2;object-fit:cover;box-shadow:0 13px 22px #30458329}
 
 .library h2 button,.company button,.library .company a{font:600 13px system-ui;color:var(--blue);padding:8px 0;border:none;background:none;cursor:pointer}
 .library h2 button{margin-left:auto}
@@ -150,22 +142,23 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 #guides h2{margin:0 0 12px;min-height:36px;line-height:36px}
 #guides h2 .meta{margin-left:auto;gap:6px}
 #guides .guide-list{display:grid;grid-auto-rows:1fr;gap:12px;flex:1}
-.services .feature{grid-template-columns:clamp(92px,8vw,110px) minmax(0,1fr);gap:16px;padding:14px}
-.services .cover{aspect-ratio:1}
-.services .tile{width:65%;height:auto;aspect-ratio:1}
-.services .mint .tile{width:80%;box-shadow:none}
-.services .meta{margin:0}
-@media(min-width:960px){
- .services{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
- .services p{font-size:clamp(13px,1.15vw,15px)}
-}
-@media(min-width:960px) and (max-width:1150px),(max-width:650px){
- .services .feature{grid-template-columns:82px minmax(0,1fr);gap:12px;padding:12px}
+.services{gap:16px}
+.services .feature{grid-template-columns:60px minmax(0,1fr) 10px;gap:16px;padding:20px;border-radius:14px}
+.services .feature:after{content:"";width:8px;height:8px;border:solid currentColor;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);opacity:.45}
+.services .feature:is(:hover,:focus-visible):after{color:var(--blue);opacity:1}
+.services .service-icon{width:100%;aspect-ratio:1;overflow:hidden;border-radius:23%;box-shadow:0 0 0 1px #808ca52b}
+.service-icon img{display:block;width:100%;height:100%;object-fit:cover}
+.service-icon.ehviewer img{transform:scale(1.26)}
+.services h3{font-size:19px}
+.services p{font-size:14px;line-height:1.5}
+@media(min-width:960px){.services{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1150px){
+ .services{gap:12px}
+ .services .feature{grid-template-columns:48px minmax(0,1fr) 8px;gap:12px;padding:16px 14px}
  .services h3{font-size:17px}
+ .services p{font-size:13px}
 }
-@media(max-width:360px){
- .services .feature{grid-template-columns:68px minmax(0,1fr);gap:10px;padding:10px}
-}
+@media(max-width:760px){.grid.services{grid-template-columns:1fr}}
 #guides .feature{grid-template-columns:35% minmax(0,1fr);padding:14px;gap:16px}
 #guides .preview{--accent:#032cd6;--row:11.7%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
 #guides .teal{--accent:#005c38;--row:53.85%;--top:31%;--bottom:2%}
@@ -240,15 +233,13 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>捐赠与服务 <small>GUIDES</small></h2>
 <div class="grid services">
 <a class="card feature" href="https://ehentai.club/donate">
-<div class="cover panda"><img class="tile" src="/repo-media/optimized/a20312e0c03681e37636.webp" decoding="async" fetchpriority="high" alt=""></div>
-<div>
-<h3>e站捐献教程</h3><p>手机端与网页版捐赠步骤</p><div class="meta">查看完整教程</div></div></a>
+<div class="service-icon panda"><img src="/repo-media/optimized/a20312e0c03681e37636.webp" decoding="async" alt=""></div>
+<div><h3>E 站捐赠教程</h3><p>手机端与网页版捐赠步骤</p></div></a>
 <a class="card feature" href="/us-stocks.html">
-<div class="cover lilac"><img class="tile" style="padding:0;border:0;object-fit:cover;aspect-ratio:1;height:auto" alt="" src="/repo-media/optimized/610c9a30f34012f14fc1.webp" decoding="async"></div>
-<div>
-<h3>币安购买美股</h3><p>只需 5 美元，轻松投资美股</p><div class="meta">查看购买教程</div></div></a>
-<a class="card feature" href="/app-downloads.html"><div class="cover mint"><img class="tile" style="padding:0;border:0;background:none;object-fit:contain" alt="" src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async"></div>
-<div><h3>EhViewer下载</h3><p>另含币安客户端下载</p><div class="meta">查看下载方式</div></div></a>
+<div class="service-icon binance"><img src="/repo-media/optimized/610c9a30f34012f14fc1.webp" decoding="async" alt=""></div>
+<div><h3>币安购买美股</h3><p>从入金到下单的操作步骤</p></div></a>
+<a class="card feature" href="/app-downloads.html"><div class="service-icon ehviewer"><img src="/repo-media/optimized/403d2fe3a96f73f542dd.webp" decoding="async" alt=""></div>
+<div><h3>EhViewer 下载</h3><p>安装说明与币安客户端下载</p></div></a>
 </div>
 <div class="market-row library"><section aria-labelledby="mag7-title">
 <h2 id="mag7-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 15l5-6 4 3 6-8m-6 0h6v6"/></svg>美股行情</h2>
@@ -385,7 +376,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="metric">PCE 环比<small></small></div>
 <b>+0.1%</b><div class="compare"><div>10月<i style="width:100.00%"></i>0.3%</div><div>11月<i style="width:33.33%"></i>0.1%</div></div></div>
 <div><div class="tags"><span>PCE</span><span>2026 年 11 月</span></div>
-<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=a476c4710cc1f2a9243ac33ec136bc85fc387e4e" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=0080b9c3c3d32977fd7c3ef1ee9290340c38fd36" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
