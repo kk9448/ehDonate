@@ -26,9 +26,23 @@ th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
 thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
 tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
 @media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
+.trend{margin:20px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;font-variant-numeric:tabular-nums}
+.trend figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.trend output{color:var(--blue);font-weight:600}
+.plot{display:flex;gap:10px;margin:14px 14px 26px 0;height:clamp(155px,28vw,220px)}
+.axis,.dates{font-size:12px;color:var(--muted)}
+.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+.axis span:only-child{margin:auto}
+.track{position:relative;flex:1;color:var(--blue);cursor:crosshair;touch-action:pan-y}
+.track svg{width:100%;height:100%;display:block}
+.track i{position:absolute;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:currentColor;pointer-events:none}
+.track i.active{width:10px;height:10px;box-shadow:0 0 0 2px var(--card),0 0 0 5px #6489ed45}
+.dates span{position:absolute;top:100%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+@media(max-width:520px){.trend{padding:12px}.trend output{font-size:13px}.dates,.axis{font-size:11px}}
 </style></head><body>
 <nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>2026 年 11 月 · 个人消费</span></nav>
 <main><h1>美国新增消费，近八成花在哪？</h1><p class="lead">服务占新增消费支出的近八成。扣除价格变化后，实际消费也恢复增长。</p><dl><div><dt>新增服务支出</dt><dd>704 亿美元</dd></div><div><dt>新增商品支出</dt><dd>188 亿美元</dd></div><div><dt>个人储蓄率</dt><dd>4.2%</dd></div></dl>
+
 <table><caption>11 月名义消费支出增量构成（季调年率）</caption><thead><tr><th scope="col">类别</th><th scope="col">比上月增加</th><th scope="col">占增量比重</th></tr></thead><tbody><tr><th scope="row">服务</th><td>704 亿美元</td><td>78.9%</td></tr><tr><th scope="row">商品</th><td>188 亿美元</td><td>21.1%</td></tr><tr><th scope="row">合计</th><td>892 亿美元</td><td>100%</td></tr></tbody></table>
 <h2>先分清新增支出和全部支出</h2><p>按美国经济分析局公布的季调年率口径，11 月名义个人消费支出比 10 月增加 892 亿美元。其中服务增加 704 亿美元，商品增加 188 亿美元。用 704 除以 892，得到 78.9%。</p><p>换算成每新增 100 美元，约有 79 美元用于服务，21 美元用于商品。这个比例只描述当月的增量，不能据此推断家庭全部预算中有近八成用于服务。</p><h2>服务与商品的差距有多大？</h2><p>服务支出的增量比商品多 516 亿美元，约为商品增量的 3.74 倍。表中金额按季调年率列示，若要估算每月支出水平的变化，可将合计增量除以 12，约为 74.3 亿美元。</p><h2>多花的钱，有多少来自价格上涨？</h2><p>10 月名义消费环比增长 0.2%，扣除价格变化后，实际消费反而下降 0.1%。11 月名义消费增长 0.4%，同期 PCE 价格指数上涨 0.1%，实际消费增长 0.3%。这次消费回升有实际购买量增加的支撑。</p><p>11 月实际可支配收入也增长了 0.3%，与实际消费增速持平。判断消费能否延续增长，可以继续对照这两项数据，再看储蓄率是否从本月的 4.2% 走低。</p></main>
 <footer><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026">美国经济分析局 · 原始报告 ↗</a><span>数据发布于 2026 年 12 月 23 日</span></footer>

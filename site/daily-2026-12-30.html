@@ -26,9 +26,61 @@ th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
 thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
 tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
 @media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
+.trend{margin:20px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;font-variant-numeric:tabular-nums}
+.trend figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.trend output{color:var(--blue);font-weight:600}
+.plot{display:flex;gap:10px;margin:14px 14px 26px 0;height:clamp(155px,28vw,220px)}
+.axis,.dates{font-size:12px;color:var(--muted)}
+.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+.axis span:only-child{margin:auto}
+.track{position:relative;flex:1;color:var(--blue);cursor:crosshair;touch-action:pan-y}
+.track svg{width:100%;height:100%;display:block}
+.track i{position:absolute;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:currentColor;pointer-events:none}
+.track i.active{width:10px;height:10px;box-shadow:0 0 0 2px var(--card),0 0 0 5px #6489ed45}
+.dates span{position:absolute;top:100%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+@media(max-width:520px){.trend{padding:12px}.trend output{font-size:13px}.dates,.axis{font-size:11px}}
 </style></head><body>
 <nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>2026-12-30 · 能源</span></nav>
 <main><h1>WTI 原油现货价，近 5 个观测日上升 8.91 美元/桶</h1><p class="lead">截至 12 月 22 日，最新值为 86.64 美元/桶，较上次上升 2.17 美元/桶。</p><dl><div><dt>近 20 次最低</dt><dd>77.73 美元/桶</dd></div><div><dt>最新值</dt><dd>86.64 美元/桶</dd></div><div><dt>近 20 次最高</dt><dd>87.39 美元/桶</dd></div></dl>
+<figure class="trend">
+<figcaption><strong>近 20 个交易日走势</strong><output>2026-12-22 · 86.64 美元/桶</output></figcaption>
+<div class="plot">
+<div class="axis"><span>87.39</span><span>77.73</span></div>
+<div class="track" tabindex="0" role="slider" aria-label="逐日查看指标读数"
+ aria-valuemin="1" aria-valuemax="20" aria-valuenow="20" aria-valuetext="2026-12-22 · 86.64 美元/桶">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".22"/>
+<stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 6H100M0 28H100M0 50H100M0 72H100M0 94H100" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
+<polygon points="0,100 0.000,52.915 5.263,36.700 10.526,41.983 15.789,48.087 21.053,12.104 26.316,6.000 31.579,30.414 36.842,26.406 42.105,40.708 47.368,34.969 52.632,37.520 57.895,39.159 63.158,82.431 68.421,80.700 73.684,94.000 78.947,72.410 84.211,39.888 89.474,39.888 94.737,32.600 100.000,12.832 100,100" fill="url(#wash)"/>
+<polyline points="0.000,52.915 5.263,36.700 10.526,41.983 15.789,48.087 21.053,12.104 26.316,6.000 31.579,30.414 36.842,26.406 42.105,40.708 47.368,34.969 52.632,37.520 57.895,39.159 63.158,82.431 68.421,80.700 73.684,94.000 78.947,72.410 84.211,39.888 89.474,39.888 94.737,32.600 100.000,12.832" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</svg><i style="left:0.000%;top:52.915%" data-label="2026-11-24 · 82.24 美元/桶"></i><i style="left:5.263%;top:36.700%" data-label="2026-11-25 · 84.02 美元/桶"></i><i style="left:10.526%;top:41.983%" data-label="2026-11-27 · 83.44 美元/桶"></i><i style="left:15.789%;top:48.087%" data-label="2026-11-30 · 82.77 美元/桶"></i><i style="left:21.053%;top:12.104%" data-label="2026-12-01 · 86.72 美元/桶"></i><i style="left:26.316%;top:6.000%" data-label="2026-12-02 · 87.39 美元/桶"></i><i style="left:31.579%;top:30.414%" data-label="2026-12-03 · 84.71 美元/桶"></i><i style="left:36.842%;top:26.406%" data-label="2026-12-04 · 85.15 美元/桶"></i><i style="left:42.105%;top:40.708%" data-label="2026-12-07 · 83.58 美元/桶"></i><i style="left:47.368%;top:34.969%" data-label="2026-12-08 · 84.21 美元/桶"></i><i style="left:52.632%;top:37.520%" data-label="2026-12-09 · 83.93 美元/桶"></i><i style="left:57.895%;top:39.159%" data-label="2026-12-10 · 83.75 美元/桶"></i><i style="left:63.158%;top:82.431%" data-label="2026-12-11 · 79.00 美元/桶"></i><i style="left:68.421%;top:80.700%" data-label="2026-12-14 · 79.19 美元/桶"></i><i style="left:73.684%;top:94.000%" data-label="2026-12-15 · 77.73 美元/桶"></i><i style="left:78.947%;top:72.410%" data-label="2026-12-16 · 80.10 美元/桶"></i><i style="left:84.211%;top:39.888%" data-label="2026-12-17 · 83.67 美元/桶"></i><i style="left:89.474%;top:39.888%" data-label="2026-12-18 · 83.67 美元/桶"></i><i style="left:94.737%;top:32.600%" data-label="2026-12-21 · 84.47 美元/桶"></i><i style="left:100.000%;top:12.832%" data-label="2026-12-22 · 86.64 美元/桶"></i><div class="dates"><span style="left:0.000%">11-24</span><span style="left:26.316%">12-02</span><span style="left:52.632%">12-09</span><span style="left:78.947%">12-16</span><span style="left:100.000%">12-22</span></div></div></div></figure>
+<script>
+(() => {
+ const track=document.querySelector('.track'), dots=track.querySelectorAll('i');
+ const output=document.querySelector('.trend output');
+ let index=dots.length-1;
+ function show(i){
+   dots[index].classList.remove('active');
+   index=Math.max(0,Math.min(dots.length-1,i));
+   dots[index].classList.add('active');
+   output.textContent=dots[index].dataset.label;
+   track.setAttribute('aria-valuenow',index+1);
+   track.setAttribute('aria-valuetext',output.textContent);
+ }
+ function inspect(e){
+   const box=track.getBoundingClientRect();
+   show(Math.round((e.clientX-box.left)/box.width*(dots.length-1)));
+ }
+ track.onpointerdown=track.onpointermove=inspect;
+ track.onpointerleave=e=>{if(e.pointerType==='mouse')show(dots.length-1)};
+ track.onkeydown=e=>{
+   const next={ArrowLeft:index-1,ArrowRight:index+1,ArrowUp:index+1,ArrowDown:index-1,Home:0,End:dots.length-1};
+   if(Object.hasOwn(next,e.key)){e.preventDefault();show(next[e.key])}
+ };
+ show(index);
+})();
+</script>
 <table><caption>WTI 原油现货价 · 最近 6 次有效观测</caption><thead><tr><th scope="col">观测日期</th><th scope="col">指标读数</th><th scope="col">较上次变化</th></tr></thead><tbody><tr><th scope="row">2026-12-15</th><td>77.73 美元/桶</td><td>下降 1.46 美元/桶</td></tr><tr><th scope="row">2026-12-16</th><td>80.10 美元/桶</td><td>上升 2.37 美元/桶</td></tr><tr><th scope="row">2026-12-17</th><td>83.67 美元/桶</td><td>上升 3.57 美元/桶</td></tr><tr><th scope="row">2026-12-18</th><td>83.67 美元/桶</td><td>持平</td></tr><tr><th scope="row">2026-12-21</th><td>84.47 美元/桶</td><td>上升 0.80 美元/桶</td></tr><tr><th scope="row">2026-12-22</th><td>86.64 美元/桶</td><td>上升 2.17 美元/桶</td></tr></tbody></table>
 <h2>这五个观测日发生了什么？</h2><p>从 12 月 15 日到 12 月 22 日，WTI 原油现货价从 77.73 美元/桶 变为 86.64 美元/桶。最近一次变动延续了这段时间的方向。</p><p>这五次变动中，4 次上升，0 次下降，1 次持平。单次变动幅度最大的是 12 月 17 日，幅度为 3.57 美元/桶。按起点读数计算，这段时间的累计变动为 +11.46%。前两次变动合计上涨 5.94 美元/桶，相当于全段净涨幅的 66.7%。</p><h2>放在近 20 次读数中看</h2><p>最近 5 次读数的平均值为 83.710 美元/桶，近 20 次的平均值为 83.319 美元/桶。</p><p>从 11 月 24 日起，最低值为 77.73 美元/桶，最高值为 87.39 美元/桶，两者相差 9.66 美元/桶。以最低值为起点、最高值为终点，最新值位于这段区间的 92.2% 处。</p><h2>这项变化意味着什么？</h2><p>这里跟踪美国库欣交割地的现货价格。原油是汽油的重要成本来源，油价变化会通过燃料和运输成本影响家庭开支。</p><p>以 100 桶原油为例，按起点价格计算需 7,773.00 美元，按最新现货价计算需 8,664.00 美元。两者相差 891.00 美元，未计运输、仓储和其他费用。</p><h2>下一次数据值得看什么？</h2><p>炼油利润、库存和税费也会影响零售价。不能把原油的涨跌幅直接套到汽油价格或整体 PCE 上。</p></main>
 <footer><a href="https://fred.stlouisfed.org/series/DCOILWTICO">圣路易斯联储 FRED · DCOILWTICO ↗</a><span>数据截至 2026-12-22</span></footer>
