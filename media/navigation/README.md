@@ -1,0 +1,2 @@
+<a href="https://github.com/kk9448/ehDonate/blob/main/README.md"><img src="guide.webp" width="30%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="chat.webp" width="30%" alt="Telegram 交流群"></a> <a href="../../Eh捐赠用户特别福利/README.md"><img src="perks.webp" width="30%" alt="捐赠用户福利"></a><br>
+<a href="../../BN购买美股教程/README.md"><img src="stocks.webp" width="30%" alt="币安购买美股"></a> <a href="../../App下载/README.md"><img src="app.webp" width="30%" alt="EhViewer下载"></a> <a href="../../Eh代捐赠/README.md"><img src="help.webp" width="30%" alt="代捐赠"></a>

@@ -149,38 +149,8 @@
     "original_sha256": "d33abdb15a8552f243bd3e9f5556e263ea52908b252ad027fdd92a1adf54f3f3",
     "webp_sha256": "73ef7148410fc5fb1a18f16ea7d94c042c4c3c1b4a15cdd2b8332f207769ea60"
   },
-  "nav-card-preview/app.png": {
-    "file": "nav-card-preview/app.webp",
-    "original_sha256": "836875f42c545af4eb78adc7088371078d402f36efcd2a15674aa7d86e1c1feb",
-    "webp_sha256": "b6e3e75219b195434cc033629efa284292e2f70ecf24ef4d8c4cf9c2760fcb70"
-  },
-  "nav-card-preview/chat.png": {
-    "file": "nav-card-preview/chat.webp",
-    "original_sha256": "aa2a60ef8912bfa4042ac96a91ba2a61f9233b4ce557c8050981bdfbf84615d8",
-    "webp_sha256": "60dd7d7f0941987bdb94d71dbadf7b8632d6c63426c191263c5cf976f1bba8b2"
-  },
-  "nav-card-preview/guide.png": {
-    "file": "nav-card-preview/guide.webp",
-    "original_sha256": "d901275583b3237e43cdc46f08753c8a99e5be1ee51a2247af61da02bf03ab57",
-    "webp_sha256": "ef68cb5dcd52665bb60ef1c87a12d9e2fb1af0cb81246c0ca12ae047fddf413e"
-  },
-  "nav-card-preview/help.png": {
-    "file": "nav-card-preview/help.webp",
-    "original_sha256": "fe3a21e3cbcc957023014182cc5d9b914c297d4bce0b339f17678da0449ffb79",
-    "webp_sha256": "0a0a0030a66e31697dd38f52461173395dfa6b86fbf44132f825de0cbbb183a4"
-  },
-  "nav-card-preview/perks.png": {
-    "file": "nav-card-preview/perks.webp",
-    "original_sha256": "bb97537697f480dbf1cbc204ab70d97a8a4426755601b27ba6da84d8645969f0",
-    "webp_sha256": "9e13f1d147931126b8ef6a6837619a5899925391481d28ba490333da61161a67"
-  },
-  "nav-card-preview/stocks.png": {
-    "file": "nav-card-preview/stocks.webp",
-    "original_sha256": "cf09189e0c58f572bf38d09fbd6bacf756adc6840de8f3c0b7ab2c74c32e6841",
-    "webp_sha256": "e915d92509479430743dbc6d99a5d63d19964e8b35c0f28a0006e51ae7b21795"
-  },
-  "nav-card-preview/perks-avatar.png": {
-    "file": "nav-card-preview/perks-avatar.webp",
+  "media/navigation/perks-avatar.png": {
+    "file": "media/navigation/perks-avatar.webp",
     "original_sha256": "2e71d9141c8447bb6dc03684351baf5795753f0a0e4b5b2befc48d598ee911b9",
     "webp_sha256": "3d32517aaa3600d0d0ee7591cb6d79d28a9d113745c9fa0a673097af56242108"
   }

@@ -248,7 +248,7 @@ updateThemeButton();'''
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = home.replace('<div class="market-links">', '<div class="market-links"><a href="/">首页</a>', 1)
 for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
-    with Image.open(source / 'nav-card-preview' / filename) as image:
+    with Image.open(source / 'media/navigation' / filename) as image:
         url = web_variant(image, size)
         home = home.replace('{{' + name + '}}', url)
         style = style.replace('{{' + name + '}}', url)
@@ -300,7 +300,7 @@ related_cards = {
 
 @lru_cache(maxsize=None)
 def related_icon(key):
-    # nav-card-preview renders 260×64 cards at 3x, with a 44px icon at (15, 10).
+    # Navigation images use 260×64 cards at 3x, with a 44px icon at (15, 10).
     with Image.open(source / 'media/navigation' / (key + '.png')) as card:
         if card.size != (780, 192):
             raise ValueError(f'Unexpected navigation card dimensions: {key}')
@@ -415,7 +415,7 @@ for current, (filename, label) in pages.items():
             description = '铜星、银星、金星和猫娘各有哪些福利？查看不同捐赠等级的金额与对应权益。'
         canonical = f'https://ehentai.club/{slug_name}'
         cover = f'https://ehentai.club/repo-media/{slug_name}.png'
-        shutil.copyfile(source / 'nav-card-preview' / image_name, output / f'repo-media/{slug_name}.png')
+        shutil.copyfile(source / 'media/navigation' / image_name, output / f'repo-media/{slug_name}.png')
         html = html.replace(f'<title>{escape(label)}｜ehDonate</title>', f'''<title>{title}</title>
 <link rel="canonical" href="{canonical}">
 <meta name="description" content="{description}">
