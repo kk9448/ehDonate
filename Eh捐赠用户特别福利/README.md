@@ -110,6 +110,4 @@
 
 </details>
 
----
 
-<a href="https://github.com/kk9448/ehDonate/tree/main/"><img src="../media/navigation/guide.png" width="25%" alt="捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="../media/navigation/chat.png" width="25%" alt="Telegram交流群"></a>
