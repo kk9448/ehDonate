@@ -77,15 +77,12 @@ def render_preview(article, points, records):
             y = 24 if high == low else 40 - 32 * float((value-low)/(high-low))
             coords.append(f'{x:.2f},{y:.2f}')
         line = ' '.join(coords)
-        key = 'fill-' + article['slug']
         graphic = f"""<svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
-<defs><linearGradient id="{key}" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/></linearGradient></defs>
-<path d="M10 10H190 M10 25H190 M10 40H190" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="3 3"/>
-<polygon points="10,50 {line} 188,50" fill="url(#{key})"/>
+<path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="{line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="{y}" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="{y}" r="3.4" fill="currentColor" stroke="white"/></svg>"""
-        tone = 'teal' if code in ('T10Y2Y', 'DTWEXBGS', 'DFII10') else 'blue'
+        tone = 'blue' if code == 'DCOILWTICO' else 'violet' if code == 'T10YIE' else 'teal'
         period = '20 日'
     else:
         if article['topic'] == 'PCE':
@@ -98,7 +95,7 @@ def render_preview(article, points, records):
         bars = ''.join(f'<div>{escape(k)}<i style="width:{Decimal(v.rstrip("%"))/maximum*100:.2f}%"></i>{escape(v)}</div>'
                        for k, v in pairs)
         graphic = f'<div class="compare">{bars}</div>'
-        tone, period = 'violet', ''
+        tone, period = ('teal' if article['topic'] == 'GDP' else 'violet'), ''
     return f"""<div class="preview {tone}">
 <div class="metric">{escape(label)}<small>{period}</small></div>
 <b>{escape(article['value'])}</b>{graphic}</div>"""

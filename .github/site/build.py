@@ -601,6 +601,8 @@ for code, date, sales, last, profit, prior, url in earnings['facts']:
     published.add(filename)
 
 macro_template = Path(__file__).with_name('macro.html').read_text()
+with Image.open(site_dir / 'market-covers.png') as covers:
+    home = home.replace('{{market_covers}}', web_variant(covers, 1024))
 macro_cards = []
 daily_path = Path(__file__).with_name('daily-macro.json')
 daily = json.loads(daily_path.read_text()) if daily_path.exists() else []
