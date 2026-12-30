@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="b03856b5e352fc136fe82a364a9e84d86da46926">
+<meta name="source-revision" content="a476c4710cc1f2a9243ac33ec136bc85fc387e4e">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -167,26 +167,27 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
  .services .feature{grid-template-columns:68px minmax(0,1fr);gap:10px;padding:10px}
 }
 #guides .feature{grid-template-columns:35% minmax(0,1fr);padding:14px;gap:16px}
-#guides .preview{--accent:#2658c8;--wash:#d4e5ff;container-type:inline-size;position:relative;width:100%;aspect-ratio:16/9;min-height:100px;border-radius:12px;overflow:hidden;background:linear-gradient(130deg,#f7fbff,var(--wash));color:var(--accent);box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 14%,transparent);font-variant-numeric:tabular-nums}
-#guides .teal{--accent:#07796e;--wash:#c3f0e6}
-#guides .violet{--accent:#7046bf;--wash:#e6dbff}
-#guides .metric{display:flex;align-items:center;justify-content:space-between;margin:5cqw 7cqw 0;font-size:clamp(11px,6cqw,16px);font-weight:650;line-height:1.35}
-#guides .metric small{font-size:clamp(10px,5cqw,13px);color:inherit;font-weight:500}
-#guides .preview b{display:block;margin:1cqw 7cqw;font-size:clamp(16px,13cqw,40px);line-height:1.1;letter-spacing:-.025em}
-#guides .preview svg{position:absolute;bottom:2%;left:0;width:100%;height:42%;color:inherit;stroke:none}
-#guides .compare{position:absolute;inset:auto 7% 7%;font-size:clamp(10px,5cqw,14px);line-height:1.65}
-#guides .compare div{display:grid;align-items:center;grid-template-columns:2.6em 1fr 3.4em;gap:4px}
-#guides .compare i{height:5px;background:currentColor;border-radius:4px}
-#guides .compare div:first-child i{opacity:.48}
-[data-theme=dark] #guides .preview{background:linear-gradient(130deg,#202e44,color-mix(in srgb,var(--accent) 28%,#142134));color:color-mix(in srgb,var(--wash) 75%,var(--accent))}
-@container(max-width:144px){#guides .metric small{display:none}#guides .compare div{grid-template-columns:2.4em 1fr 3em;gap:2px}}
+#guides .preview{--accent:#032cd6;--row:11.7%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
+#guides .teal{--accent:#005c38;--row:53.85%;--top:31%;--bottom:2%}
+#guides .violet{--accent:#9028d3;--row:96.9%;--top:25%;--bottom:0%}
+/* Show only the photo side of each row in the approved artwork. */
+#guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("/repo-media/optimized/add300fafe47c9210081.webp") 96% var(--row)/181% 351% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
+#guides .metric{display:flex;align-items:center;justify-content:space-between;margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
+#guides .metric small{background:var(--accent);color:white;font-size:4.4cqw;padding:.16em .4em;border-radius:.35em}
+#guides .metric small:empty{display:none}
+#guides .preview b{display:block;margin:1cqw 4%;font-size:10cqw;font-weight:850;line-height:1.15;letter-spacing:-.035em}
+#guides .preview svg{position:absolute;bottom:9%;left:2%;width:46%;height:30%;color:var(--accent);stroke:none}
+#guides .compare{position:absolute;inset:auto 55% 6% 3%;font-size:4cqw;font-weight:700;line-height:1.7}
+#guides .compare div{display:grid;align-items:center;grid-template-columns:2.5em 1fr 3em;gap:1cqw}
+#guides .compare i{height:2.5cqw;background:var(--accent);border-radius:4px}
+#guides .compare div:first-child i{opacity:.65}
 #guides h3{display:flex;align-items:center;justify-content:space-between;font-size:18px}
 #guides h3:after{content:'→';color:var(--blue);font-weight:500}
 #guides p{font-size:14px}
-@media(max-width:900px){.guide-calendar{grid-template-columns:1fr}}
+@media(max-width:1100px){.guide-calendar{grid-template-columns:1fr}}
 @media(max-width:550px){
- #guides .feature{grid-template-columns:minmax(100px,30%) minmax(0,1fr);padding:11px;gap:12px}
- #guides .preview{aspect-ratio:1;min-height:94px}
+ #guides .feature{grid-template-columns:minmax(0,1fr);padding:11px;gap:12px}
+ #guides .preview{width:min(100%,340px);justify-self:center}
  #guides h3{font-size:16px}
  #guides p{font-size:13px}
 }
@@ -363,9 +364,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="preview blue">
 <div class="metric">WTI 原油<small>20 日</small></div>
 <b>$86.64</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
-<defs><linearGradient id="fill-daily-2026-12-30" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/></linearGradient></defs>
-<path d="M10 10H190 M10 25H190 M10 40H190" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="3 3"/>
-<polygon points="10,50 10.00,25.06 19.37,19.16 28.74,21.08 38.11,23.30 47.47,10.22 56.84,8.00 66.21,16.88 75.58,15.42 84.95,20.62 94.32,18.53 103.68,19.46 113.05,20.06 122.42,35.79 131.79,35.16 141.16,40.00 150.53,32.15 159.89,20.32 169.26,20.32 178.63,17.67 188.00,10.48 188,50" fill="url(#fill-daily-2026-12-30)"/>
+<path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="10.00,25.06 19.37,19.16 28.74,21.08 38.11,23.30 47.47,10.22 56.84,8.00 66.21,16.88 75.58,15.42 84.95,20.62 94.32,18.53 103.68,19.46 113.05,20.06 122.42,35.79 131.79,35.16 141.16,40.00 150.53,32.15 159.89,20.32 169.26,20.32 178.63,17.67 188.00,10.48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="10.48447204968944" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="10.48447204968944" r="3.4" fill="currentColor" stroke="white"/></svg></div>
@@ -375,9 +374,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="preview teal">
 <div class="metric">10Y − 2Y<small>20 日</small></div>
 <b>19 基点</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
-<defs><linearGradient id="fill-daily-2026-12-29" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity=".02"/></linearGradient></defs>
-<path d="M10 10H190 M10 25H190 M10 40H190" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="3 3"/>
-<polygon points="10,50 10.00,20.00 19.37,8.00 28.74,12.00 38.11,8.00 47.47,8.00 56.84,8.00 66.21,24.00 75.58,40.00 84.95,36.00 94.32,40.00 103.68,40.00 113.05,28.00 122.42,20.00 131.79,24.00 141.16,28.00 150.53,32.00 159.89,28.00 169.26,28.00 178.63,20.00 188.00,20.00 188,50" fill="url(#fill-daily-2026-12-29)"/>
+<path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="10.00,20.00 19.37,8.00 28.74,12.00 38.11,8.00 47.47,8.00 56.84,8.00 66.21,24.00 75.58,40.00 84.95,36.00 94.32,40.00 103.68,40.00 113.05,28.00 122.42,20.00 131.79,24.00 141.16,28.00 150.53,32.00 159.89,28.00 169.26,28.00 178.63,20.00 188.00,20.00" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="20.0" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="20.0" r="3.4" fill="currentColor" stroke="white"/></svg></div>
@@ -388,7 +385,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="metric">PCE 环比<small></small></div>
 <b>+0.1%</b><div class="compare"><div>10月<i style="width:100.00%"></i>0.3%</div><div>11月<i style="width:33.33%"></i>0.1%</div></div></div>
 <div><div class="tags"><span>PCE</span><span>2026 年 11 月</span></div>
-<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=b03856b5e352fc136fe82a364a9e84d86da46926" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>美国 11 月核心通胀降了多少？</h3><p>整体 PCE 价格环比涨幅从 0.3% 降至 0.1%，核心涨幅回落了 0.1 个百分点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=a476c4710cc1f2a9243ac33ec136bc85fc387e4e" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
