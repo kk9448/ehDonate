@@ -12,7 +12,8 @@ permissions:
 
 concurrency:
   group: ehdonate-website
-  cancel-in-progress: true
+  # Finish the active deployment and keep only the newest pending build.
+  cancel-in-progress: false
 
 jobs:
   build:
