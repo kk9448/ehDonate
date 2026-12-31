@@ -155,7 +155,7 @@ def localize(url, current, attr):
     parts = urlsplit(url)
     path = unquote(parts.path)
     # Repackage Vultr image links from the checkout, even when the host is offline.
-    if parts.netloc.lower() == 'sinner.ehentai.info' and path.startswith('/repo-media/'):
+    if parts.netloc.lower() in ('ehentai.club', 'sinner.ehentai.info') and path.startswith('/repo-media/'):
         candidate = path.removeprefix('/repo-media/')
         if Path(candidate).is_absolute() or '..' in Path(candidate).parts:
             raise ValueError(f'Invalid media path: {url}')

@@ -60,7 +60,7 @@ def refresh():
         except (ValueError, TypeError, ET.ParseError, subprocess.CalledProcessError):
             print('Skipped feed:', feed[0])
     try:
-        for stamp, title, link, tag in json.loads(get('https://sinner.ehentai.info/flash.json'))['news']:
+        for stamp, title, link, tag in json.loads(get('https://ehentai.club/flash.json'))['news']:
             if urlsplit(link).scheme == 'https':
                 incoming.setdefault(link, [stamp, title, link, tag, '美联储' if tag == 'Fed' else 'Yahoo Finance', ''])
     except (ValueError, KeyError, subprocess.CalledProcessError):

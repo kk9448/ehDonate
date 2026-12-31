@@ -15,7 +15,7 @@ ROOT = Path("/www/wwwroot/ehdonate-release.GazjdflU")
 STATE = Path("/var/lib/ehdonate-sync")
 MANIFEST_URL = "https://raw.githubusercontent.com/kk9448/ehDonate/{commit}/site/build.json"
 ARCHIVE_URL = "https://codeload.github.com/kk9448/ehDonate/tar.gz/{commit}"
-SITE_URL = "https://sinner.ehentai.info/"
+SITE_URL = "https://ehentai.club/"
 REVISION = re.compile(r"^[a-f0-9]{40}$")
 DIGEST = re.compile(r"^[a-f0-9]{64}$")
 
@@ -137,7 +137,7 @@ def deploy():
             os.rename(str(stage), str(ROOT))
             response = subprocess.check_output([
                 "curl", "--fail", "--silent", "--show-error", "--max-time", "15",
-                "--noproxy", "*", "--resolve", "sinner.ehentai.info:443:127.0.0.1", SITE_URL])
+                "--noproxy", "*", "--resolve", "ehentai.club:443:127.0.0.1", SITE_URL])
             if hashlib.sha256(response).hexdigest() != manifest["files"]["index.html"]:
                 raise RuntimeError("Deployed homepage verification failed")
         except BaseException:
