@@ -36,7 +36,7 @@
 点击下方邀请按钮注册时，系统会自动填写币安邀请码。你也可以手动输入：<br>
 **R1SE0A44**
 
-<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh-aligned.webp" width="204" alt="注册E站账户"></a><br><a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
+<a href="https://forums.e-hentai.org/index.php?act=Reg&CODE=00"><img src="media/navigation/register-eh-aligned.webp" width="204" alt="注册E站账户"></a><br><a href="https://www.binance.com/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://t.me/carbon_research"><img src="media/navigation/telegram-group.png" alt="Telegram 交流群" width="204"></a>
 
 
 ## 1.1 捐赠需要多少钱？
@@ -149,13 +149,13 @@ E站只接受虚拟货币捐赠，
 点击下方按钮注册时，系统会自动填写邀请码。你也可以手动输入：<br>
 **R1SE0A44**  
 
-<a href="https://www.bsmkweb.net/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
+<a href="https://www.binance.com/join?ref=R1SE0A44"><img src="media/navigation/register-binance-aligned.webp" width="204" alt="注册币安账户"></a><br><a href="https://www.binance.com/zh-CN/download"><img src="media/navigation/bn-download.png" width="204" alt="下载币安App"></a>
 
 
 
 <!--| 相关内容 | 快速入口 |
 | --- | --- | 
-| 币安注册链接| [币安注册链接](https://www.bsmkweb.net/join?ref=R1SE0A44)  | 
+| 币安注册链接| [币安注册链接](https://www.binance.com/join?ref=R1SE0A44)  | 
 | 币安邀请码 | R1SE0A44 |
 | 美股相关产品 | [币安购买美股教程](BN购买美股教程/README.md) |
 | 下载币安App | [币安官方下载中心](https://www.binance.com/en/download?utm_source=chatgpt.com)|-->
