@@ -12,6 +12,7 @@ import subprocess
 import re
 import shutil
 from PIL import Image, ImageOps
+from copy import deepcopy
 from functools import lru_cache
 import mistune
 from daily_macro import historical_notes
@@ -289,45 +290,28 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 """
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
 
-# The GitHub README uses raster cards. On the website only the icons need pixels.
-related_cards = {
-    'guide': ('#526b63', '手机与电脑图文指引'),
-    'chat': ('#117eba', '加入群聊，交流答疑'),
-    'perks': ('#c46723', '查看专属权益'),
-    'stocks': ('#ac7b06', '5 美元，轻松投资美股'),
-    'app': ('#008478', '查看版本与安装说明'),
-    'help': ('#c44f3c', '了解代捐赠流程'),
-}
-
-
-@lru_cache(maxsize=None)
-def related_icon(key):
-    # Navigation images use 260×64 cards at 3x, with a 44px icon at (15, 10).
-    with Image.open(source / 'media/navigation' / (key + '.png')) as card:
-        if card.size != (780, 192):
-            raise ValueError(f'Unexpected navigation card dimensions: {key}')
-        icon = card.crop((45, 30, 177, 162)).resize((88, 88), Image.Resampling.LANCZOS)
-        buf = BytesIO()
-        icon.save(buf, 'WEBP', quality=86, method=6)
-    return 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+# Share the homepage destinations, artwork and copy across tutorial pages.
+services = BeautifulSoup(home, 'html.parser').select_one('.grid.services')
+services['class'] = ['related-grid']
+for card in services.select('a.feature'):
+    card['class'] = ['related-card']
+    card.h3.name = 'strong'
+    card.p.name = 'span'
 
 
 def inline_related_cards(body):
-    for image in body.select('#相关页面链接 + p > a > img'):
-        path = Path(urlsplit(image['src']).path)
-        if path.parent.as_posix() != '/repo-media/media/navigation' or path.stem not in related_cards:
-            continue
-        color, subtitle = related_cards[path.stem]
-        link = image.parent
-        link['class'] = ['related-card']
-        link['style'] = '--accent:' + color
-        title = body.new_tag('strong')
-        title.string = image['alt']
-        image.attrs = dict(src=related_icon(path.stem), alt='', width='44', height='44')
-        text = body.new_tag('span')
-        text.append(title)
-        text.append(subtitle)
-        link.append(text)
+    heading = body.find(id='相关页面链接')
+    if not heading:
+        return
+    old = heading.find_next_sibling()
+    if not old or old.name != 'p' or not old.select_one('a img'):
+        return
+    chat = old.select_one('a[href^="https://t.me/"]')
+    if chat:
+        chat.string = 'Telegram 交流群 ↗'
+        chat['class'] = ['related-chat']
+        heading.append(chat)
+    old.replace_with(deepcopy(services))
 
 
 for current, (filename, label) in pages.items():

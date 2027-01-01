@@ -87,32 +87,32 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
 .readme a:hover { background: var(--surface-hover); color: var(--link-hover); }
 .readme figure { margin: 1em 0; }
 .readme img { display: block; margin: 10px 0; max-width: 100%; height: auto; border-radius: 5px; }
-/* Keep the README's manual row break out of the website grid. */
-.readme #相关页面链接 + p {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
-  gap: 10px;
-  max-width: 800px;
+.readme #相关页面链接 { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.readme .related-chat { font-size: 14px; font-weight: 500; }
+.readme .related-grid {
+  display: grid; gap: 14px; margin: 1em 0;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(248px, 30%)), 1fr));
   container-type: inline-size;
 }
-.readme #相关页面链接 + p > br { display: none; }
-.readme #相关页面链接 + p > a { max-width: 280px; min-width: 0; }
 .readme a.related-card {
-  position: relative; display: flex; align-items: center; gap: 12px; padding: 9px 14px;
-  color: var(--muted); background: color-mix(in srgb, var(--accent) 6%, var(--surface));
-  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--surface));
-  border-radius: 16px; font-size: 15px; font-weight: 500; line-height: 20px;
+  display: grid; grid-template-columns: 48px minmax(0, 1fr) 8px; align-items: center;
+  gap: 12px; padding: 16px 14px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--surface); color: var(--muted); font-size: 13px; line-height: 1.5;
   text-decoration: none;
 }
-.readme .related-card strong { display: block; color: var(--ink); font-size: 18px; line-height: 24px; font-weight: 650; margin-bottom: 2px; }
-.readme .related-card img { flex: none; width: 44px; height: 44px; margin: 0; border-radius: 13px; }
-.readme .related-card::after { content: "↗"; position: absolute; right: 10px; top: 7px; font: 18px Arial; color: var(--accent); }
-.readme a.related-card:is(:hover,:focus-visible) { border-color: var(--accent); text-decoration: none; }
-@container (min-width: 650px) and (max-width: 775px), (min-width: 430px) and (max-width: 515px), (max-width: 250px) {
-  .readme a.related-card { gap: 7px; padding: 8px; font-size: 13px; }
-  .readme .related-card strong { font-size: 15px; }
-  .readme .related-card img { width: 36px; height: 36px; border-radius: 11px; }
-  .readme .related-card::after { right: 5px; font-size: 15px; }
+.readme .related-card strong { display: block; color: var(--ink); font-size: 17px; margin-bottom: 4px; }
+.readme .service-icon { aspect-ratio: 1; overflow: hidden; border-radius: 23%; box-shadow: 0 0 0 1px #808ca52b; }
+.readme .service-icon img { width: 100%; height: 100%; object-fit: cover; margin: 0; }
+.readme .ehviewer img { transform: scale(1.26); }
+.readme .related-card::after {
+  content: ""; width: 7px; height: 7px; border: solid currentColor;
+  border-width: 1.6px 1.6px 0 0; transform: rotate(45deg);
+}
+.readme a.related-card:is(:hover,:focus-visible) { border-color: var(--link); text-decoration: none; }
+.readme .related-card:is(:hover,:focus-visible) strong, .readme .related-card:is(:hover,:focus-visible)::after { color: var(--link); }
+@container (min-width: 960px) {
+  .readme a.related-card { grid-template-columns: 60px minmax(0, 1fr) 10px; padding: 20px; font-size: 14px; }
+  .readme .related-card strong { font-size: 19px; }
 }
 .readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
 .readme code { background: var(--surface); padding: 2px 4px; }
