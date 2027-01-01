@@ -67,7 +67,6 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
-    ('eh-guide.html', 'E站使用教程', 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14'),
     ('register.html', 'E站注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
@@ -263,6 +262,7 @@ site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
 tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
 report_tabs = Path(__file__).with_name('report-tabs.html').read_text()
+market_names.add('articles.html')  # Archive still uses the shared header.
 market_names.update(re.findall(r'href="/([^"]+\.html)"', report_tabs))
 shell_css = """
 html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
@@ -379,6 +379,10 @@ for current, (filename, label) in pages.items():
     inline_related_cards(body, filename)
     assert not body.find(['script','iframe','object','embed'])
     section = guide_sections.get(filename, filename)
+    primary_tabs = site_tabs
+    if section == 'eh-guide.html':
+        current_tab = 'page' if filename == section else 'true'
+        primary_tabs = site_tabs.replace('href="/eh-guide.html"', f'href="/eh-guide.html" aria-current="{current_tab}"')
     links = []
     for outfile, title, icon in guide_links:
         if outfile in published:
@@ -402,7 +406,7 @@ for current, (filename, label) in pages.items():
 </head>
 <body>
 <div id="site-shell">{site_header}
-{site_tabs}
+{primary_tabs}
 <div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠">{''.join(links)}</div></div>
 </div>
 <main class="site-content">

@@ -30,7 +30,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
 #site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: auto; }
 #site-shell .guide-tabs {
   display: flex;
-  flex-wrap: wrap;
+  overflow-x: auto;
+  white-space: nowrap;
+  max-width: 100%;
   width: fit-content;
   gap: 3px;
   padding: 4px;
@@ -62,11 +64,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   box-shadow: 0 3px 7px #4362fa26;
 }
 @media (max-width: 900px) {
-  #site-shell .guide-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: auto; }
   #site-shell .guide-tabs a { padding: 0 4px; gap: 6px; font-size: 14px; }
-}
-@media (max-width: 460px) {
-  #site-shell .guide-tabs { grid-template-columns: repeat(2, 1fr); }
 }
 .site-content { width: min(94%, 900px); margin: 12px auto 40px; }
 .readme {
