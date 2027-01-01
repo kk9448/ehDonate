@@ -27,6 +27,7 @@ output.mkdir(parents=True, exist_ok=False)
 revision = subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip()
 repo_url = 'https://github.com/kk9448/ehDonate'
 pages = {
+    'E站注册教程.md': ('register.html', 'E站注册教程'),
     'README.md': ('donation.html', 'EH 捐赠教程'),
     'Eh捐赠用户特别福利/README.md': ('donor-benefits.html', 'E 站捐赠用户特别福利'),
     'BN购买美股教程/README.md': ('us-stocks.html', '币安购买美股教程'),
@@ -65,6 +66,7 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
+    ('register.html', 'E站注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
     ('us-stocks.html', '币安购买美股', 'M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5'),
@@ -392,7 +394,7 @@ for current, (filename, label) in pages.items():
 <body>
 <div id="site-shell">{site_header}
 {site_tabs}
-<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="捐赠与服务">{''.join(links)}</div></div>
+<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠">{''.join(links)}</div></div>
 </div>
 <main class="site-content">
 <article class="readme" id="readme">{body}</article>
