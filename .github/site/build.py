@@ -12,7 +12,6 @@ import subprocess
 import re
 import shutil
 from PIL import Image, ImageOps
-from copy import deepcopy
 from functools import lru_cache
 import mistune
 from daily_macro import historical_notes
@@ -290,28 +289,51 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 """
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
 
-# Share the homepage destinations, artwork and copy across tutorial pages.
-services = BeautifulSoup(home, 'html.parser').select_one('.grid.services')
-services['class'] = ['related-grid']
-for card in services.select('a.feature'):
-    card['class'] = ['related-card']
-    card.h3.name = 'strong'
-    card.p.name = 'span'
+# The tutorial navigation is independent of the homepage service cards.
+related_cards = [
+    ('guide', '/donation.html', '#526b63', 'E站捐赠教程', '手机与电脑图文指引'),
+    ('chat', 'https://t.me/carbon_research', '#117eba', 'Telegram 交流群', '加入群聊，交流答疑'),
+    ('perks', '/donor-benefits.html', '#c46723', '捐赠用户福利', '查看专属权益'),
+    ('stocks', '/us-stocks.html', '#ac7b06', '币安购买美股', '5 美元，轻松投资美股'),
+    ('app', '/app-downloads.html', '#008478', 'EhViewer 下载', '查看版本与安装说明'),
+    ('help', '/proxy-donation.html', '#c44f3c', '代捐赠', '了解代捐赠流程'),
+]
 
 
-def inline_related_cards(body):
+@lru_cache(maxsize=None)
+def related_icon(key):
+    # Navigation images use 260×64 cards at 3x, with a 44px icon at (15, 10).
+    with Image.open(source / 'media/navigation' / (key + '.png')) as card:
+        if card.size != (780, 192):
+            raise ValueError(f'Unexpected navigation card dimensions: {key}')
+        icon = card.crop((45, 30, 177, 162)).resize((88, 88), Image.Resampling.LANCZOS)
+        buf = BytesIO()
+        icon.save(buf, 'WEBP', quality=86, method=6)
+    return 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+
+
+def inline_related_cards(body, filename):
     heading = body.find(id='相关页面链接')
     if not heading:
-        return
+        if filename not in {item[0] for item in guide_links}:
+            return
+        heading = body.new_tag('h3', id='相关页面链接')
+        heading.string = '相关页面链接'
+        body.h1.insert_after(heading)
     old = heading.find_next_sibling()
-    if not old or old.name != 'p' or not old.select_one('a img'):
-        return
-    chat = old.select_one('a[href^="https://t.me/"]')
-    if chat:
-        chat.string = 'Telegram 交流群 ↗'
-        chat['class'] = ['related-chat']
-        heading.append(chat)
-    old.replace_with(deepcopy(services))
+    if old and old.name == 'p' and old.select_one('img[src*="media/navigation/guide."]'):
+        old.decompose()
+    grid = body.new_tag('div', attrs={'class': 'related-grid'})
+    for key, url, color, title, subtitle in related_cards:
+        link = body.new_tag('a', href=url, style='--accent:' + color, attrs={'class': 'related-card'})
+        link.append(body.new_tag('img', src=related_icon(key), width='44', height='44', alt=''))
+        text = body.new_tag('span')
+        label = body.new_tag('strong')
+        label.string = title
+        text.extend([label, subtitle])
+        link.append(text)
+        grid.append(link)
+    heading.insert_after(grid)
 
 
 for current, (filename, label) in pages.items():
@@ -351,7 +373,7 @@ for current, (filename, label) in pages.items():
                 if "media/github/" in label_path:
                     label_path = label_path.removesuffix(".webp")
                 tag['alt'] = Path(label_path).stem
-    inline_related_cards(body)
+    inline_related_cards(body, filename)
     assert not body.find(['script','iframe','object','embed'])
     section = guide_sections.get(filename, filename)
     links = []
