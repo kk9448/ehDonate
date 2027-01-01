@@ -27,6 +27,7 @@ output.mkdir(parents=True, exist_ok=False)
 revision = subprocess.check_output(["git", "-C", str(source), "rev-parse", "HEAD"], text=True).strip()
 repo_url = 'https://github.com/kk9448/ehDonate'
 pages = {
+    'E站使用教程/README.md': ('eh-guide.html', 'E站使用教程'),
     'E站注册教程.md': ('register.html', 'E站注册教程'),
     'README.md': ('donation.html', 'EH 捐赠教程'),
     'Eh捐赠用户特别福利/README.md': ('donor-benefits.html', 'E 站捐赠用户特别福利'),
@@ -66,6 +67,7 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
+    ('eh-guide.html', 'E站使用教程', 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14'),
     ('register.html', 'E站注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
@@ -75,6 +77,7 @@ guide_links = [
     ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
 ]
 guide_sections = {
+    **{info[0]: 'eh-guide.html' for doc, info in pages.items() if doc.startswith('E站使用教程/')},
     'binance-android.html': 'app-downloads.html',
     'binance-ios.html': 'app-downloads.html',
     'binance-new-user.html': 'binance-promotion.html',
