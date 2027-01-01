@@ -5,18 +5,22 @@
 <a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://ehentai.club/repo-media/media/navigation/guide.png?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://ehentai.club/repo-media/media/navigation/chat.png?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://ehentai.club/repo-media/media/navigation/perks.png?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
 <a href="BN购买美股教程/README.md"><img src="https://ehentai.club/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="https://ehentai.club/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="Eh代捐赠/README.md"><img src="https://ehentai.club/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
-![e站上传教程图片1](picture/e站上传教程图片1.jpg)
 
 如图所示, 选择 My Uploads -> Create New Gallery
 
+
+![e站上传教程图片1](picture/e站上传教程图片1.jpg)
+
+main title 填写画廊显示名称, 不用非要填英文 Japanese Script Title 画廊的日文名称,可以不填写.  
+
 <figure><img src="picture/e站上传教程图片2.jpg" alt=""><figcaption></figcaption></figure>
 
-main title 填写画廊显示名称, 不用非要填英文 Japanese Script Title 画廊的日文名称,可以不填写.
+然后选择画廊种类  
+下面解释一下分类
 
 <figure><img src="picture/e站上传教程图片3.png" alt=""><figcaption></figcaption></figure>
 
-然后选择画廊种类\
-下面解释一下分类
+
 
 **Doujinshi** : 一般那种几十页的同人\
 **Manga** : 100页以上的那种同人的合集, 作者可以说同一个人, 也可以是很多作者的合集\
