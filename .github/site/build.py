@@ -289,15 +289,15 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 """
 shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
 
-# The GitHub README uses raster cards. On the website only the icons need pixels.
-related_cards = {
-    'guide': ('#526b63', '手机与电脑图文指引'),
-    'chat': ('#117eba', '加入群聊，交流答疑'),
-    'perks': ('#c46723', '查看专属权益'),
-    'stocks': ('#ac7b06', '5 美元，轻松投资美股'),
-    'app': ('#008478', '查看版本与安装说明'),
-    'help': ('#c44f3c', '了解代捐赠流程'),
-}
+# The tutorial navigation is independent of the homepage service cards.
+related_cards = [
+    ('guide', '/donation.html', '#526b63', 'E站捐赠教程', '手机与电脑图文指引'),
+    ('chat', 'https://t.me/carbon_research', '#117eba', 'Telegram 交流群', '加入群聊，交流答疑'),
+    ('perks', '/donor-benefits.html', '#c46723', '捐赠用户福利', '查看专属权益'),
+    ('stocks', '/us-stocks.html', '#ac7b06', '币安购买美股', '5 美元，轻松投资美股'),
+    ('app', '/app-downloads.html', '#008478', 'EhViewer 下载', '查看版本与安装说明'),
+    ('help', '/proxy-donation.html', '#c44f3c', '代捐赠', '了解代捐赠流程'),
+]
 
 
 @lru_cache(maxsize=None)
@@ -312,22 +312,28 @@ def related_icon(key):
     return 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
 
 
-def inline_related_cards(body):
-    for image in body.select('#相关页面链接 + p > a > img'):
-        path = Path(urlsplit(image['src']).path)
-        if path.parent.as_posix() != '/repo-media/media/navigation' or path.stem not in related_cards:
-            continue
-        color, subtitle = related_cards[path.stem]
-        link = image.parent
-        link['class'] = ['related-card']
-        link['style'] = '--accent:' + color
-        title = body.new_tag('strong')
-        title.string = image['alt']
-        image.attrs = dict(src=related_icon(path.stem), alt='', width='44', height='44')
+def inline_related_cards(body, filename):
+    heading = body.find(id='相关页面链接')
+    if not heading:
+        if filename not in {item[0] for item in guide_links}:
+            return
+        heading = body.new_tag('h3', id='相关页面链接')
+        heading.string = '相关页面链接'
+        body.h1.insert_after(heading)
+    old = heading.find_next_sibling()
+    if old and old.name == 'p' and old.select_one('img[src*="media/navigation/guide."]'):
+        old.decompose()
+    grid = body.new_tag('div', attrs={'class': 'related-grid'})
+    for key, url, color, title, subtitle in related_cards:
+        link = body.new_tag('a', href=url, style='--accent:' + color, attrs={'class': 'related-card'})
+        link.append(body.new_tag('img', src=related_icon(key), width='44', height='44', alt=''))
         text = body.new_tag('span')
-        text.append(title)
-        text.append(subtitle)
+        label = body.new_tag('strong')
+        label.string = title
+        text.extend([label, subtitle])
         link.append(text)
+        grid.append(link)
+    heading.insert_after(grid)
 
 
 for current, (filename, label) in pages.items():
@@ -367,7 +373,7 @@ for current, (filename, label) in pages.items():
                 if "media/github/" in label_path:
                     label_path = label_path.removesuffix(".webp")
                 tag['alt'] = Path(label_path).stem
-    inline_related_cards(body)
+    inline_related_cards(body, filename)
     assert not body.find(['script','iframe','object','embed'])
     section = guide_sections.get(filename, filename)
     links = []
