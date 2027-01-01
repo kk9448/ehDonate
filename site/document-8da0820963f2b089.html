@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="source-revision" content="36f454573e120fa6b983d9f8e4e0a2f0e4ee456f">
+<title>ban以及509解决方案｜ehDonate</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'dark' ? 'dark' : 'light';
+  } catch { root.dataset.theme ||= 'light'; }
+}
+restoreTheme();
+</script>
+<style>:root {
+  color-scheme: dark;
+  --page: #121a27;
+  --ink: #e5edf6;
+  --muted: #a8b7c9;
+  --line: #334155;
+  --link: #72cdf7;
+  --surface: #1b2738;
+  --surface-hover: #23364b;
+  --active: #19b5ef;
+  --link-hover: #a5e4ff;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page: #fff;
+  --ink: #172538;
+  --muted: #526479;
+  --line: #d6e0eb;
+  --link: #006b9e;
+  --surface: #fff;
+  --surface-hover: #e6f1fa;
+  --active: #006a99;
+  --link-hover: #004a75;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 16px; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.75 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
+a { color: var(--link); text-underline-offset: .18em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
+#site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: auto; }
+#site-shell .guide-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  gap: 3px;
+  padding: 4px;
+  background: #1b2738;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  color: #c2d2ef;
+}
+[data-theme=light] #site-shell .guide-tabs {
+  background: #eaf0fc;
+  border-color: #d6e2ff;
+  color: #456293;
+}
+#site-shell .guide-tabs a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 15px;
+  min-height: 41px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 9px;
+}
+#site-shell .guide-tabs a:hover { background: #4362fa1a; }
+#site-shell .guide-tabs a[aria-current] {
+  background: #4362fa;
+  color: white;
+  box-shadow: 0 3px 7px #4362fa26;
+}
+@media (max-width: 900px) {
+  #site-shell .guide-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: auto; }
+  #site-shell .guide-tabs a { padding: 0 4px; gap: 6px; font-size: 14px; }
+}
+@media (max-width: 460px) {
+  #site-shell .guide-tabs { grid-template-columns: repeat(2, 1fr); }
+}
+.site-content { width: min(94%, 900px); margin: 12px auto 40px; }
+.readme {
+  padding: clamp(20px, 4vw, 40px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+}
+.readme h1 { font-size: clamp(32px, 4vw, 54px); line-height: 1.15; letter-spacing: -.035em; margin: 0 0 22px; }
+.readme h2 { margin: 34px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: clamp(24px, 3vw, 36px); line-height: 1.3; }
+.readme h3 { font-size: 21px; margin: 28px 0 10px; }
+.readme p { margin: 0 0 16px; }
+.readme ul, .readme ol { padding-left: 1.5em; }
+.readme li { margin: 4px 0; }
+.readme li p { margin: 0 0 5px; }
+.readme a { font-weight: 550; }
+.readme a:hover { background: var(--surface-hover); color: var(--link-hover); }
+.readme figure { margin: 1em 0; }
+.readme img { display: block; margin: 10px 0; max-width: 100%; height: auto; border-radius: 5px; }
+.readme .related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 10px; max-width: 800px; margin-bottom: 1em;
+  container-type: inline-size;
+}
+.readme a.related-card {
+  position: relative; display: flex; align-items: center; gap: 12px; padding: 9px 14px;
+  color: var(--muted); background: color-mix(in srgb, var(--accent) 6%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--surface));
+  border-radius: 16px; font-size: 15px; font-weight: 500; line-height: 20px;
+  text-decoration: none;
+}
+.readme .related-card strong { display: block; color: var(--ink); font-size: 18px; line-height: 24px; font-weight: 650; margin-bottom: 2px; }
+.readme .related-card img { flex: none; width: 44px; height: 44px; margin: 0; border-radius: 13px; }
+.readme .related-card::after { content: "↗"; position: absolute; right: 10px; top: 7px; font: 18px Arial; color: var(--accent); }
+.readme a.related-card:is(:hover,:focus-visible) { border-color: var(--accent); text-decoration: none; }
+@container (min-width: 650px) and (max-width: 775px), (min-width: 430px) and (max-width: 515px), (max-width: 250px) {
+  .readme a.related-card { gap: 7px; padding: 8px; font-size: 13px; }
+  .readme .related-card strong { font-size: 15px; }
+  .readme .related-card img { width: 36px; height: 36px; border-radius: 11px; }
+  .readme .related-card::after { right: 5px; font-size: 15px; }
+}
+.readme pre { overflow: auto; padding: 12px; background: var(--surface); border-radius: 5px; }
+.readme code { background: var(--surface); padding: 2px 4px; }
+.readme figcaption { color: var(--muted); }
+.readme p:has(> a > img[src*="/media/perks/"]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 10px;
+  max-width: 800px;
+}
+.readme p:has(> a > img[src*="/media/perks/"]) > br { display: none; }
+.readme a > img[src*="/media/perks/"] { width: 100%; margin: 0; }
+.readme table { width: 100%; border-collapse: collapse; }
+@media (max-width: 600px) {
+  .readme #核心福利对比 + table { display: block; overflow-x: auto; }
+  .readme #核心福利对比 + table :is(th, td) {
+    font-size: 13px;
+    padding: 7px 4px;
+    white-space: nowrap;
+    text-align: center;
+  }
+  .readme #核心福利对比 + table :is(th, td):first-child { text-align: left; }
+}
+.readme th, .readme td { padding: 8px; border: 1px solid var(--line); text-align: left; }
+.readme th { background: var(--surface-hover); }
+.readme tr:nth-child(even) td { background: var(--surface); }
+.readme blockquote { border-left: 4px solid var(--active); background: var(--surface); padding: 12px 16px; margin: 1rem 0; }
+.site-footer { border-top: 1px solid var(--line); padding: 22px clamp(24px,4.5vw,64px); font-size: 14px; color: var(--muted); }
+.site-footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 820px; margin: auto; }
+@media (max-width: 760px) {
+  .site-content { margin-block: 12px 28px; }
+  .readme { padding: 20px 16px; }
+  .readme h1 { font-size: clamp(30px, 8vw, 43px); }
+}
+.readme:has(#stock-zoom) h1 {
+  padding: clamp(20px, 4vw, 44px);
+  background: linear-gradient(115deg,#102921,#215b43);
+  color: #fff;
+  border-radius: 16px;
+  border-left: 5px solid #ffda59;
+}
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) > br { display: none; }
+.readme p:has(> a > img[src*="/navigation/register-binance-aligned."]) img { margin: 0; }
+/* Cover the embedded arrows only, leaving the original rounded edges intact. */
+.readme a:has(> img[src*="/navigation/register-eh-aligned."]) {
+  --arrow-ink: #10271f;
+  --arrow-bg: linear-gradient(115deg,#d8ead6,#d6e8d3);
+}
+.readme a:has(> img[src*="/navigation/register-binance-aligned."]) {
+  --arrow-ink: #171400;
+  --arrow-bg: linear-gradient(115deg,#ffcc29,#ffc824);
+}
+.readme a:has(> img[src$="/navigation/telegram-group.png"]) {
+  --arrow-ink: white;
+  --arrow-bg: linear-gradient(#28a7e7,#239fde);
+}
+.readme a:has(> img:is([src$="/navigation/bn-download.png"],[src$="/navigation/ehv-download.png"])) {
+  --arrow-ink: white;
+  --arrow-bg: transparent;
+  display: block;
+  width: 204px;
+  border-radius: 10px;
+}
+.readme a:has(> img[src$="/navigation/ehv-download.png"]) {
+  background: #087e6b url("/repo-media/optimized/403d2fe3a96f73f542dd.webp") 8% center / 13.7% auto no-repeat;
+}
+.readme a:has(> img[src$="/navigation/bn-download.png"]) {
+  background: #1e2329 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 408 92'%3E%3Cpath fill='white' d='M56 24 69 37 64 42 56 34 48 42 43 37ZM34 46 40 40 46 46 40 52ZM50 46 56 40 62 46 56 52ZM66 46 72 40 78 46 72 52ZM43 55 48 50 56 58 64 50 69 55 56 68Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.readme img:is([src$="/navigation/bn-download.png"],[src$="/navigation/ehv-download.png"]) { clip-path: inset(0 20% 0 23%); }
+.readme a:has(> img:is([src$="/navigation/ehv-download.png"],[src$="/navigation/bn-download.png"],[src*="/navigation/register-eh-aligned."],[src*="/navigation/register-binance-aligned."],[src$="/navigation/telegram-group.png"])) {
+  position: relative;
+  max-width: 100%;
+  &::before, &::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+  }
+  &::before {
+    inset: 24% 5% 24% 80%;
+    background: var(--arrow-bg);
+    mask: linear-gradient(90deg,transparent,#000 5% 85%,transparent),linear-gradient(transparent,#000 15% 85%,transparent);
+    mask-composite: intersect;
+  }
+  &::after {
+    inset: 0;
+    background: var(--arrow-ink);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 408 92'%3E%3Cpath d='M343.5 60 370 33m-11 .5 11-.5-.5 11' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}
+.stock-shot { cursor:zoom-in; display:block; padding:0; background:none; border:0; max-width:100% }
+#stock-zoom { width:min(94vw,660px); max-height:90vh; padding:0; border:0; background:var(--page); cursor:zoom-out }
+#stock-zoom::backdrop { background:#000b }
+#stock-zoom img { width:100%; margin:0 }
+#stock-zoom button { position:sticky; top:0; width:100%; background:var(--surface); color:var(--ink); padding:12px; border:0; cursor:pointer }
+.readme:has(#stock-zoom) summary { cursor:pointer; font-weight:600; padding:10px 0 }
+
+
+html:not(.embedded){container-type:inline-size;color-scheme:dark;background:#121a27}
+html[data-theme=light]:not(.embedded){color-scheme:light;background:#f2f5fb}
+html:not(.embedded) body{margin-top:0;padding-top:0;background:#121a27}
+html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
+.embedded #site-shell{display:none}
+#site-shell{width:100cqw;margin-inline:calc(50% - 50cqw);font:15px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#72cdf7;--line:#334155;--head:#1b2738;--ink:#b4c3d7;--logo:#f8fafc}
+[data-theme=light] #site-shell{--blue:#3857ae;--line:#dae1ee;--head:white;--ink:#51617a;--logo:#182336}
+#site-shell :where(header,nav,a,button,img,svg,span,.market-links){all:revert;box-sizing:border-box}
+#site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
+#site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,max(960px,90%),1340px);margin:auto}
+#site-shell a{color:inherit;text-decoration:none;cursor:pointer}
+#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell img{width:34px;height:34px;border-radius:10px}
+#site-shell nav a:hover{color:var(--blue)}
+#site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
+#site-shell .theme-toggle:hover{color:var(--blue);border-color:currentColor}
+#site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
+[data-theme=light] #site-shell .moon{display:block}
+#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,max(960px,90%),1340px);margin-inline:auto}
+@media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:440px){#site-shell nav{gap:9px}}
+@media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
+#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}</style>
+</head>
+<body>
+<div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="moon" d="M20.985 12.486A9 9 0 1 1 11.514 3.015a7 7 0 0 0 9.471 9.471Z"/>
+</svg>
+<span>夜间模式</span>
+</button>
+</nav></header>
+<div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/articles.html">每日市场短文</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
+<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠"><a href="/register.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6"/></svg>E站注册教程</a><a href="https://ehentai.club/donate"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5"/></svg>捐赠教程</a><a href="https://ehentai.club/benefits"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8"/></svg>捐赠用户福利</a><a href="/us-stocks.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5"/></svg>币安购买美股</a><a href="/binance-promotion.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5"/></svg>币安活动</a><a href="/app-downloads.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5"/></svg>App下载</a><a href="/proxy-donation.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z"/></svg>代捐赠</a></div></div>
+</div>
+<main class="site-content">
+<article class="readme" id="readme"><h1 id="ban以及509解决方案">ban以及509解决方案</h1>
+<h2 id="目录">目录</h2>
+<ul>
+<li><p><a href="https://ehentai.club/donate">eh捐赠教程</a></p>
+</li>
+<li><p><a href="https://ehentai.club/benefits">e站捐赠用户特别福利</a></p>
+</li>
+<li><p><a href="/us-stocks.html">内地购买美股教程</a></p>
+</li>
+<li><p><a href="/app-downloads.html">Ehv最新版本下载</a></p>
+</li>
+<li><p><a href="/proxy-donation.html">代捐赠</a></p>
+</li>
+</ul>
+<p>有疑问的话, 欢迎加入群组讨论 <a href="https://t.me/carbon%5C_research">https://t.me/carbon\_research</a></p>
+<h2 id="509原因">509原因:</h2>
+<p>有2种情况会导致509</p>
+<ol>
+<li>账户配额用尽</li>
+<li>被e站检测出使用脚本大量下载(举例: 一天内下载了几个2000页的GAME CG)</li>
+</ol>
+<p>e站图片配额:\</p>
+<ol>
+<li>非捐赠用户: 配额5000, 配额和IP绑定, 比如同一个IP, 如果有3个人在使用e站, 3个人会共享5000配额</li>
+<li>捐赠用户: 配额50000, 配额和账户绑定, 不会出现多人共享配额</li>
+</ol>
+<p>509和配额关系以及解决方案:\</p>
+<ol>
+<li>非捐赠用户: 由于配额5000, 在触发e站的脚本检测前, 配额会先耗尽, 导致509的原因为配额用尽, 解决方式为更换IP</li>
+<li>捐赠用户: 在50000配额用尽前(大约每天8000), 会触发e站脚本检测, 对账户进行限制, 随着次数增加, 封禁时间也会依次延长, 第一次为8小时, 最长为7天.解决方式为更换账号</li>
+</ol>
+</article>
+</main>
+<footer class="site-footer"><div class="site-footer-inner"><a href="/">返回首页</a><a href="https://github.com/kk9448/ehDonate/blob/main/E%E7%AB%99%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/ban%E4%BB%A5%E5%8F%8A509%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.md" rel="noopener" target="_blank">GitHub 原文</a></div></footer>
+<script>
+const themeButton = document.querySelector('.theme-toggle');
+function updateThemeButton() {
+  const target = root.dataset.theme === 'light' ? '夜间模式' : '白天模式';
+  themeButton.querySelector('span').textContent = target;
+  themeButton.title = '切换到' + target;
+  themeButton.setAttribute('aria-label', themeButton.title);
+}
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  updateThemeButton();
+  try { localStorage.setItem(themeKey, root.dataset.theme); } catch { /* Page-only mode. */ }
+});
+function syncTheme() {
+  restoreTheme();
+  updateThemeButton();
+}
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) syncTheme();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) syncTheme();
+});
+updateThemeButton();
+</script>
+</body>
+</html>
