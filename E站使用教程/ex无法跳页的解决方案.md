@@ -1,14 +1,8 @@
-# 目录
+### 相关页面链接
 
-*  [eh捐赠教程](https://github.com/kk9448/ehDonate/blob/main/README.md)
+<a href="https://github.com/kk9448/ehDonate/tree/main"><img src="https://ehentai.club/repo-media/media/navigation/guide.png?v=d901275583b3" width="25%" alt="E站捐赠教程"></a> <a href="https://t.me/carbon_research"><img src="https://ehentai.club/repo-media/media/navigation/chat.png?v=aa2a60ef8912" width="25%" alt="Telegram 交流群"></a> <a href="Eh捐赠用户特别福利/README.md"><img src="https://ehentai.club/repo-media/media/navigation/perks.png?v=bb97537697f4" width="25%" alt="捐赠用户福利"></a><br>
+<a href="BN购买美股教程/README.md"><img src="https://ehentai.club/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="App下载/README.md"><img src="https://ehentai.club/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="Eh代捐赠/README.md"><img src="https://ehentai.club/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
-*  [e站捐赠用户特别福利](../Eh捐赠用户特别福利/README.md)
-
-*  [内地购买美股教程](../BN购买美股教程/README.md)
-
-*  [Ehv最新版本下载](../App下载/README.md)  
-
-*  [代捐赠](../Eh代捐赠/README.md)
 
 ## 本页内容已过时, 如果遇到问题,请更新APP
 这次ex无法翻页的原因是因为e站进行了一次大幅度更新
