@@ -251,7 +251,7 @@ updateThemeButton();'''
 # Use the homepage as the single source for the header and market destinations.
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
 home = home.replace('<div class="market-links">', '<div class="market-links"><a href="/">首页</a>', 1)
-for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192)]:
+for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192), ('perks', 'perks-avatar.png', 192)]:
     with Image.open(source / 'media/navigation' / filename) as image:
         url = web_variant(image, size)
         home = home.replace('{{' + name + '}}', url)
