@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="26fb6d130cc80de3204483955c677c0c83397ccc">
+<meta name="source-revision" content="cd0a6dbeb65ad604d2918ee62a2981010403b570">
 <title>ban以及509解决方案｜ehDonate</title>
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -49,7 +49,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
 #site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: auto; }
 #site-shell .guide-tabs {
   display: flex;
-  flex-wrap: wrap;
+  overflow-x: auto;
+  white-space: nowrap;
+  max-width: 100%;
   width: fit-content;
   gap: 3px;
   padding: 4px;
@@ -81,11 +83,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
   box-shadow: 0 3px 7px #4362fa26;
 }
 @media (max-width: 900px) {
-  #site-shell .guide-tabs { display: grid; grid-template-columns: repeat(3, 1fr); width: auto; }
   #site-shell .guide-tabs a { padding: 0 4px; gap: 6px; font-size: 14px; }
-}
-@media (max-width: 460px) {
-  #site-shell .guide-tabs { grid-template-columns: repeat(2, 1fr); }
 }
 .site-content { width: min(94%, 900px); margin: 12px auto 40px; }
 .readme {
@@ -256,7 +254,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 @media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
 @media(max-width:440px){#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
-#site-shell .market-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}</style>
+#site-shell .market-links{display:flex;overflow-x:auto;white-space:nowrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}</style>
 </head>
 <body>
 <div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="/app-downloads.html">App下载</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
@@ -267,8 +265,8 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 <span>夜间模式</span>
 </button>
 </nav></header>
-<div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/articles.html">每日市场短文</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
-<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠"><a href="/eh-guide.html" aria-current="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>E站使用教程</a><a href="/register.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6"/></svg>E站注册教程</a><a href="https://ehentai.club/donate"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5"/></svg>捐赠教程</a><a href="https://ehentai.club/benefits"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8"/></svg>捐赠用户福利</a><a href="/us-stocks.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5"/></svg>币安购买美股</a><a href="/binance-promotion.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5"/></svg>币安活动</a><a href="/app-downloads.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5"/></svg>App下载</a><a href="/proxy-donation.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z"/></svg>代捐赠</a></div></div>
+<div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/eh-guide.html" aria-current="true">E站使用教程</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
+<div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠"><a href="/register.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6"/></svg>E站注册教程</a><a href="https://ehentai.club/donate"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5"/></svg>捐赠教程</a><a href="https://ehentai.club/benefits"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8"/></svg>捐赠用户福利</a><a href="/us-stocks.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5"/></svg>币安购买美股</a><a href="/binance-promotion.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5"/></svg>币安活动</a><a href="/app-downloads.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5"/></svg>App下载</a><a href="/proxy-donation.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z"/></svg>代捐赠</a></div></div>
 </div>
 <main class="site-content">
 <article class="readme" id="readme"><h1 id="ban以及509解决方案">ban以及509解决方案</h1>
