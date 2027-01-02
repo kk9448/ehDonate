@@ -8,7 +8,7 @@
 <a href="../BN购买美股教程/README.md"><img src="https://ehentai.club/repo-media/media/navigation/stocks.png?v=cf09189e0c58" width="25%" alt="币安购买美股"></a> <a href="../App下载/README.md"><img src="https://ehentai.club/repo-media/media/navigation/app.png?v=836875f42c54" width="25%" alt="EhViewer下载"></a> <a href="README.md"><img src="https://ehentai.club/repo-media/media/navigation/help.png?v=fe3a21e3cbcc" width="25%" alt="代捐赠"></a>
 
 
-铜星200RMB(自己捐赠成本约为150RMB)  
+铜星200RMB(自己捐赠成本约为140RMB)  
 推荐自己动手, 实在觉得出入金实在麻烦可以选择代捐
 
 200R 发教程第一步自己e站的bch地址给我,  
