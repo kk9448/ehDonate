@@ -83,6 +83,8 @@ class MarketPhotos(unittest.TestCase):
             html = render_preview(dict(source='series/' + key, metric=key, value='1'),
                                   [('a', '0'), ('b', '1')], [])
             self.assertIn('preview ' + PREVIEW_ART[key], html)
+            self.assertNotRegex(html, r'<small|[0-9]\s*[月日]|Q[1-4]')
         for article in articles:
             html = render_preview(article, [], article['table'][1:])
             self.assertIn('preview ' + PREVIEW_ART[article['topic']], html)
+            self.assertNotRegex(html, r'<small|[0-9]\s*[月日]|Q[1-4]')

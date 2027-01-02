@@ -151,20 +151,18 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 }
 @media(max-width:760px){.grid.services{grid-template-columns:1fr}}
 #guides .feature{grid-template-columns:clamp(200px,42%,320px) minmax(0,1fr);padding:10px;gap:12px}
-#guides .preview{--accent:#032cd6;--row:11.7%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
-#guides .teal{--accent:#005c38;--row:53.85%;--top:31%;--bottom:2%}
-#guides .violet{--accent:#9028d3;--row:96.9%;--top:25%;--bottom:0%}
+#guides .preview{--accent:#032cd6;--row:0%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
+#guides .teal{--accent:#005c38;--row:50%;--top:31%;--bottom:2%}
+#guides .violet{--accent:#9028d3;--row:100%;--top:25%;--bottom:0%}
 /* Show only the photo side of each row in the approved artwork. */
-#guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("{{market_covers}}") 96% var(--row)/181% 351% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
+#guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("{{market_covers}}") 30% var(--row)/160% 302% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
 /* Each extra sheet contains a 2×2 grid. Inset the crop to hide adjacent photos. */
 #guides .rates{--photo:url("{{market_rates}}")}
 #guides .economy{--photo:url("{{market_economy}}")}
 #guides :is(.rates,.economy):before{inset:0 0 0 46%;background:var(--photo) var(--x,1%) var(--y,1%)/204% 204% no-repeat;clip-path:polygon(21% 0,100% 0,100% 100%,0 100%)}
 #guides :is(.interest,.capitol,.skyline,.calculator){--x:99%}
 #guides :is(.bond,.capitol,.shopping,.calculator){--y:99%}
-#guides .metric{display:flex;align-items:center;justify-content:space-between;margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
-#guides .metric small{background:var(--accent);color:white;font-size:4.4cqw;padding:.16em .4em;border-radius:.35em}
-#guides .metric small:empty{display:none}
+#guides .metric{margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
 #guides .preview b{display:block;margin:1cqw 4%;font-size:10cqw;font-weight:850;line-height:1.15;letter-spacing:-.035em}
 #guides .preview svg{position:absolute;bottom:9%;left:2%;width:46%;height:30%;color:var(--accent);stroke:none}
 #guides .compare{position:absolute;inset:auto 55% 6% 3%;font-size:4cqw;font-weight:700;line-height:1.7}

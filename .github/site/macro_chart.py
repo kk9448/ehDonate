@@ -97,20 +97,18 @@ def render_preview(article, points, records):
 <polyline points="{line}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="{y}" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="{y}" r="3.4" fill="currentColor" stroke="white"/></svg>"""
-        period = '20 日'
     else:
         if article['topic'] == 'PCE':
-            pairs = [('10月', records[0][1]), ('11月', records[0][2])]
+            pairs = [('上期', records[0][1]), ('本期', records[0][2])]
         elif article['topic'] == 'GDP':
-            pairs = [('Q2', records[0][1]), ('Q3', records[1][1])]
+            pairs = [('上期', records[0][1]), ('本期', records[1][1])]
         else:
             pairs = [(r[0], r[2]) for r in records[:2]]
         maximum = max(Decimal(v.rstrip('%')) for _, v in pairs)
         bars = ''.join(f'<div>{escape(k)}<i style="width:{Decimal(v.rstrip("%"))/maximum*100:.2f}%"></i>{escape(v)}</div>'
                        for k, v in pairs)
         graphic = f'<div class="compare">{bars}</div>'
-        period = ''
     art = PREVIEW_ART.get(code, 'blue economy calculator')
     return f"""<div class="preview {art}">
-<div class="metric">{escape(label)}<small>{period}</small></div>
+<div class="metric">{escape(label)}</div>
 <b>{escape(article['value'])}</b>{graphic}</div>"""
