@@ -256,6 +256,7 @@ for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer
         url = web_variant(image, size)
         home = home.replace('{{' + name + '}}', url)
         style = style.replace('{{' + name + '}}', url)
+home = home.replace('href="/eh-guide.html">E站教程', 'href="/donate">E站教程')
 site_header = re.search(r'<header><nav>.*?</nav></header>', home, re.S)[0]
 site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
@@ -380,10 +381,8 @@ for current, (filename, label) in pages.items():
     inline_related_cards(body, filename)
     assert not body.find(['script','iframe','object','embed'])
     section = guide_sections.get(filename, filename)
-    primary_tabs = site_tabs
-    if section == 'eh-guide.html':
-        current_tab = 'page' if filename == section else 'true'
-        primary_tabs = site_tabs.replace('href="/eh-guide.html"', f'href="/eh-guide.html" aria-current="{current_tab}"')
+    current_tab = 'page' if filename == 'donation.html' else 'true'
+    primary_tabs = site_tabs.replace('href="/donate"', f'href="/donate" aria-current="{current_tab}"')
     links = []
     for outfile, title, icon in guide_links:
         if outfile in published:
