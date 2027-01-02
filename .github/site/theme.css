@@ -27,7 +27,7 @@ html { scroll-padding-top: 16px; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.75 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif; }
 a { color: var(--link); text-underline-offset: .18em; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outline-offset: 3px; }
-#site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: auto; }
+#site-shell .guide-row { width: min(94%, max(960px, 90%), 1340px); margin: 16px auto 0; }
 #site-shell .guide-tabs {
   display: flex;
   overflow-x: auto;

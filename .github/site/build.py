@@ -250,7 +250,6 @@ updateThemeButton();'''
 
 # Use the homepage as the single source for the header and market destinations.
 home = (Path(__file__).parent / 'home.html').read_text().replace('{{revision}}', revision)
-home = home.replace('<div class="market-links">', '<div class="market-links"><a href="/">首页</a>', 1)
 for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer.png', 192), ('binance', 'binance.jpg', 192), ('perks', 'perks-avatar.png', 192)]:
     with Image.open(source / 'media/navigation' / filename) as image:
         url = web_variant(image, size)
@@ -259,7 +258,6 @@ for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer
 site_header = re.search(r'<header><nav>.*?</nav></header>', home, re.S)[0]
 site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
-tab_css = re.search(r'\.market-links\{.*?@media\(max-width:600px\).*?\}\}', home)[0]
 market_names = set(re.findall(r'href="/([^"]+\.html)"', site_tabs))
 report_tabs = Path(__file__).with_name('report-tabs.html').read_text()
 market_names.add('articles.html')  # Archive still uses the shared header.
@@ -276,7 +274,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
 #site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,max(960px,90%),1340px);margin:auto}
 #site-shell a{color:inherit;text-decoration:none;cursor:pointer}
-#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell .brand{display:flex;white-space:nowrap;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
 #site-shell img{width:34px;height:34px;border-radius:10px}
 #site-shell nav a:hover{color:var(--blue)}
 #site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
@@ -284,13 +282,14 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
 [data-theme=light] #site-shell .moon{display:block}
-#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,max(960px,90%),1340px);margin-inline:auto}
 @media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
-@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav>a:last-of-type{display:none}}
 @media(max-width:440px){#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
 """
-shell_css += tab_css.replace('.market-links', '#site-shell .market-links').replace('margin:16px 0','margin:16px auto')
+
+tab_css = re.search(r'<style id="primary-nav">(.*?)</style>', home, re.S)[1]
+shell_css += tab_css.replace('nav', '#site-shell nav')
 
 # The tutorial navigation is independent of the homepage service cards.
 related_cards = [
@@ -405,8 +404,7 @@ for current, (filename, label) in pages.items():
 {shell_css}</style>
 </head>
 <body>
-<div id="site-shell">{site_header}
-{primary_tabs}
+<div id="site-shell">{site_header.replace(site_tabs, primary_tabs)}
 <div class="guide-row"><div class="guide-tabs" role="navigation" aria-label="E站捐赠">{''.join(links)}</div></div>
 </div>
 <main class="site-content">
@@ -544,7 +542,7 @@ def with_navigation(name, html):
 """
     # Scope theme variables to avoid collisions with each page's own scripts.
     script = theme_init.removeprefix('<script>').removesuffix('</script>')
-    shell = (f'<style>{css}</style><div id="site-shell">{site_header}{primary_tabs}</div>'
+    shell = (f'<style>{css}</style><div id="site-shell">{site_header.replace(site_tabs, primary_tabs)}</div>'
              f'<script>(()=>{{if(!document.documentElement.classList.contains("embedded")){{\n{script}\n{theme_events}\n}}}})()</script>')
     if 'marketLogo' in html:
         shell += logo_html
@@ -687,6 +685,7 @@ for page in sorted((Path(__file__).parent / "market").glob("*.html")):
             html = html.replace('{{'+key+'}}', json.dumps(value, ensure_ascii=False))
     (output / page.name).write_text(with_navigation(page.name, html), encoding="utf-8")
     published.add(page.name)
+home = home.replace(site_tabs, site_tabs.replace('href="/"', 'href="/" aria-current="page"'))
 home = (home.replace('{{theme_init}}', theme_init)
             .replace('{{theme_button}}', theme_button)
             .replace('{{theme_events}}', theme_events))
