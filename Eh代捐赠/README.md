@@ -15,6 +15,6 @@
 我转bch到e站账户.
 
 
-<a class="telegram-dm" href="https://t.me/carbon_x"><img src="telegram-dm.svg" width="248" alt="Telegram 私信 @carbon_x"></a>
+<a class="telegram-dm" href="https://t.me/carbon_x"><img src="telegram-dm.svg" width="276" alt="Telegram 私信 @carbon_x"></a>
 
 如果无法私聊，请联系 @Spambot 查看账号限制。收到消息后，我会帮你完成捐赠。
