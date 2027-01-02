@@ -22,7 +22,7 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell header{background:var(--head);border-bottom:1px solid var(--line)}
 #site-shell nav{display:flex;align-items:center;gap:24px;height:74px;font-weight:600;color:var(--ink);width:min(94%,max(960px,90%),1340px);margin:auto}
 #site-shell a{color:inherit;text-decoration:none;cursor:pointer}
-#site-shell .brand{display:flex;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
+#site-shell .brand{display:flex;white-space:nowrap;align-items:center;margin-right:auto;font-size:23px;letter-spacing:-1px;gap:10px;color:var(--logo)}
 #site-shell img{width:34px;height:34px;border-radius:10px}
 #site-shell nav a:hover{color:var(--blue)}
 #site-shell .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
@@ -30,25 +30,35 @@ html[data-theme=light]:not(.embedded) body{background:#f2f5fb}
 #site-shell svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #site-shell .moon,[data-theme=light] #site-shell .sun{display:none}
 [data-theme=light] #site-shell .moon{display:block}
-#site-shell .market-links{--blue:inherit;--line:inherit;width:min(94%,max(960px,90%),1340px);margin-inline:auto}
 @media(max-width:750px){#site-shell .theme-toggle{width:38px;padding:0}#site-shell .theme-toggle span{display:none}}
-@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav a:last-of-type{display:none}}
+@media(max-width:650px){#site-shell nav{height:62px;gap:14px;font-size:13px}#site-shell .brand{font-size:19px;gap:6px}#site-shell nav>a:last-of-type{display:none}}
 @media(max-width:440px){#site-shell nav{gap:9px}}
 @media(max-width:370px){#site-shell nav{gap:8px}#site-shell .brand{font-size:16px}}
-#site-shell .market-links{display:flex;overflow-x:auto;white-space:nowrap;gap:8px;margin:16px auto}#site-shell .market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}#site-shell .market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}#site-shell .market-links a:hover{background:#638ffe33}@media(max-width:600px){#site-shell .market-links{gap:6px}#site-shell .market-links a{padding:6px 8px;font-size:13px}}
+
+#site-shell nav .market-links{display:flex;gap:4px;white-space:nowrap;overflow-x:auto;margin-right:auto}
+#site-shell nav .market-links a{padding:8px 11px;border-radius:9px;font-size:14px;font-weight:600;text-decoration:none;color:inherit}
+#site-shell nav .market-links a:hover,#site-shell nav .market-links a[aria-current]{background:#638ffe20;color:var(--blue)}
+@media(max-width:1100px){
+  #site-shell nav{flex-wrap:wrap;height:auto;row-gap:6px;padding:12px 0 8px}
+  #site-shell nav .market-links{order:1;flex:0 0 100%}
+  #site-shell nav .market-links a{padding:7px 9px;font-size:13px}
+}
+
 [data-theme=light] body{color:#202838;--line:#dae1ee;--soft:#51617a;--blue:#3857ae}
 [data-theme=light] body :is(article,aside,dialog,.row,.card,button,input,select,th,td:first-child,.hero,.rank.active,#tabs button.active){background:#fff;color:#202838;border-color:#dae1ee}
 [data-theme=light] body :is(a,em,.hero strong,.hero b){color:#3857ae}
 [data-theme=light] body :is(p,small,footer,.muted){color:#51617a}
 [data-theme=light] body #tabs button.active{background:#edf2ff;border-color:#3857ae}
-</style><div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
+</style><div id="site-shell"><header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a>
+<div class="market-links"><a href="/">首页</a><a href="/eh-guide.html">E站使用教程</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
+<a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
 <path class="moon" d="M20.985 12.486A9 9 0 1 1 11.514 3.015a7 7 0 0 0 9.471 9.471Z"/>
 </svg>
 <span>夜间模式</span>
 </button>
-</nav></header><div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/eh-guide.html">E站使用教程</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
+</nav></header></div><script>(()=>{if(!document.documentElement.classList.contains("embedded")){
 
 const themeKey = 'ehDonate.theme';
 const root = document.documentElement;

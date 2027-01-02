@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="5670389a6bf934d04925081c11e3d6dbc77aa99c">
+<meta name="source-revision" content="7ec60d96bf9b3b744c079cac3790065fb4f8941b">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -68,7 +68,7 @@ p{color:#566379;margin:0 0 14px;line-height:1.8}
 .row:hover{background:#f7f9ff;border-radius:12px}
 footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;border-top:1px solid var(--line);font-size:13px}
 @media(max-width:1050px){.grid,.lower{grid-template-columns:1fr}.lower{gap:0}.feature{grid-template-columns:min(30%,220px) 1fr}}
-@media(max-width:650px){nav{height:62px;gap:14px;font-size:13px}.brand{font-size:19px;gap:6px}nav a:last-of-type,h2 small{display:none}h2{font-size:19px;margin:20px 0 12px}.feature{padding:12px;gap:12px;grid-template-columns:28% 1fr}.feature .cover{aspect-ratio:1}.tile{height:auto;aspect-ratio:1}.feature .tile{width:62%;padding:11%}.grid{gap:12px}.tags span{font-size:11px;padding:2px 5px}h3{font-size:17px;margin:6px 0}p{font-size:13px;margin-bottom:6px}.series{grid-template-columns:1fr}.series .card{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:14px}.series .cover{grid-row:1/3}.series .meta{margin:0;align-self:end}.series small{align-self:start}}
+@media(max-width:650px){nav{height:62px;gap:14px;font-size:13px}.brand{font-size:19px;gap:6px}nav>a:last-of-type,h2 small{display:none}h2{font-size:19px;margin:20px 0 12px}.feature{padding:12px;gap:12px;grid-template-columns:28% 1fr}.feature .cover{aspect-ratio:1}.tile{height:auto;aspect-ratio:1}.feature .tile{width:62%;padding:11%}.grid{gap:12px}.tags span{font-size:11px;padding:2px 5px}h3{font-size:17px;margin:6px 0}p{font-size:13px;margin-bottom:6px}.series{grid-template-columns:1fr}.series .card{display:grid;grid-template-columns:30% 1fr;align-items:center;column-gap:14px}.series .cover{grid-row:1/3}.series .meta{margin:0;align-self:end}.series small{align-self:start}}
 .theme-toggle{display:flex;align-items:center;justify-content:center;gap:6px;flex:none;padding:0 12px;height:38px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}
 .theme-toggle:hover{color:var(--blue);border-color:currentColor}
 .theme-toggle svg{width:19px;height:19px}
@@ -137,7 +137,16 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 .mag7-panel .gain{color:var(--up)}.mag7-panel .loss{color:var(--down)}
 .mag7-panel footer{background:none;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;padding:8px 0 0;margin:4px 0 0;border-top:1px solid var(--line);font-size:11px}
 @container (max-width:535px){.quote-grid{grid-template-columns:1fr;row-gap:3px}.mag7-panel a{padding:4px 0;grid-template-columns:28px 1fr 76px 60px}}
-</style><style>.market-links{display:flex;overflow-x:auto;white-space:nowrap;gap:8px;margin:16px 0}.market-links a{padding:7px 13px;border-radius:9px;border:1px solid var(--line);background:#638ffe13;color:var(--blue);font-size:14px;font-weight:600;text-decoration:none}.market-links a[aria-current]{background:#638ffe28;border-color:var(--blue)}.market-links a:hover{background:#638ffe33}@media(max-width:600px){.market-links{gap:6px}.market-links a{padding:6px 8px;font-size:13px}}.guide-calendar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;align-items:start}
+</style><style id="primary-nav">
+nav .market-links{display:flex;gap:4px;white-space:nowrap;overflow-x:auto;margin-right:auto}
+nav .market-links a{padding:8px 11px;border-radius:9px;font-size:14px;font-weight:600;text-decoration:none;color:inherit}
+nav .market-links a:hover,nav .market-links a[aria-current]{background:#638ffe20;color:var(--blue)}
+@media(max-width:1100px){
+  nav{flex-wrap:wrap;height:auto;row-gap:6px;padding:12px 0 8px}
+  nav .market-links{order:1;flex:0 0 100%}
+  nav .market-links a{padding:7px 9px;font-size:13px}
+}
+</style><style>.guide-calendar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;align-items:start}
 #guides{display:flex;flex-direction:column;min-width:0;align-self:stretch;scroll-margin-top:80px}
 #guides h2{margin:0 0 12px;min-height:36px;line-height:36px}
 #guides h2 .meta{margin-left:auto;gap:6px}
@@ -225,7 +234,9 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 @media(max-width:1100px){.briefs .grid{grid-template-columns:1fr}.briefs .card svg{max-width:96px}}
 </style></head>
 <body>
-<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a><a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
+<header><nav><a class="brand" href="/"><img src="/favicon.png" width="34" height="34" alt="">ehDonate</a>
+<div class="market-links"><a href="/" aria-current="page">首页</a><a href="/eh-guide.html">E站使用教程</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
+<a href="https://github.com/kk9448/ehDonate">GitHub ↗</a><button class="theme-toggle" type="button" aria-label="切换到夜间模式">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
 <path class="moon" d="M20.985 12.486A9 9 0 1 1 11.514 3.015a7 7 0 0 0 9.471 9.471Z"/>
@@ -234,7 +245,6 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 </button>
 </nav></header>
 <main>
-<div class="market-links"><a href="/">首页</a><a href="https://ehentai.club/donate">E站捐赠教程</a><a href="/eh-guide.html">E站使用教程</a><a href="/earnings.html">美股财报</a><a href="/holdings.html">名人持仓</a><a href="/institutions.html">机构持仓</a></div>
 <h2><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM3 7h4m-4 5h4m-4 5h4m4-9h5m-5 4h4"/></svg>E站捐赠</h2>
 <div class="grid services">
 <a class="card feature" href="https://ehentai.club/donate">
@@ -394,7 +404,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <circle cx="188" cy="18.666666666666668" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="18.666666666666668" r="3.4" fill="currentColor" stroke="white"/></svg></div>
 <div><div class="tags"><span>实际利率</span><span>2026-12-31</span></div>
-<h3>10 年期美债实际收益率，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 29 日，最新值为 2.89%，较上次上升 2 个基点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=5670389a6bf934d04925081c11e3d6dbc77aa99c" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>10 年期美债实际收益率，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 29 日，最新值为 2.89%，较上次上升 2 个基点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=7ec60d96bf9b3b744c079cac3790065fb4f8941b" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
