@@ -45,12 +45,30 @@ pages = {
 documents = sorted(p.relative_to(source).as_posix() for p in source.rglob("*.md")
                    if not any(part.startswith(".") for part in p.relative_to(source).parts))
 pages = {doc: info for doc, info in pages.items() if doc in documents}
+# Stable public filenames for documents originally published under hashed URLs.
+public_names = {
+    'E站使用教程/ban以及509解决方案.md': 'ban-509.html',
+    'E站使用教程/eh推荐设置.md': 'settings.html',
+    'E站使用教程/eh搜索规则.md': 'search.html',
+    'E站使用教程/e站上传教程.md': 'upload.html',
+    'E站使用教程/e站注册教程.md': 'signup.html',
+    'E站使用教程/e站的3种货币GP, C, Hath.md': 'currencies.html',
+    'E站使用教程/hath, credit, GP的互相转换.md': 'currency-conversion.html',
+    'media/navigation/README.md': 'navigation-assets.html',
+}
+legacy_redirects = {}
 for doc in documents:
     if doc not in pages:
         path = Path(doc)
         label = path.parent.name if path.name.lower() == "readme.md" else path.stem
         digest = hashlib.sha256(doc.encode("utf-8")).hexdigest()[:16]
-        pages[doc] = ("document-" + digest + ".html", label)
+        old = f"document-{digest}.html"
+        filename = public_names.get(doc, old)
+        if filename != old:
+            legacy_redirects[old] = filename
+        pages[doc] = (filename, label)
+if len({name for name, _ in pages.values()}) != len(pages):
+    raise ValueError("Duplicate document filename")
 if "README.md" not in pages:
     raise ValueError("README.md is required for the homepage.")
 
@@ -67,12 +85,12 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
-    ('document-c96d5cef825ab2fe.html', '注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
-    ('document-4fd935d7c9d9af06.html', '上传教程', 'M12 15V3 M6 9l6-6 6 6 M3 16v5h18v-5'),
-    ('document-5caeaef75d08ed36.html', '推荐设置', 'M3 7h4m4 0h10 M3 17h10m4 0h4 M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0'),
+    ('signup.html', '注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
+    ('upload.html', '上传教程', 'M12 15V3 M6 9l6-6 6 6 M3 16v5h18v-5'),
+    ('settings.html', '推荐设置', 'M3 7h4m4 0h10 M3 17h10m4 0h4 M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
-    ('document-ce6b8c046e023c6e.html', '搜索规则', 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6'),
+    ('search.html', '搜索规则', 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6'),
     ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
     ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
 ]
@@ -451,6 +469,18 @@ for current, (filename, label) in pages.items():
     html = html.replace('href="/donor-benefits.html', 'href="https://ehentai.club/benefits')
     (output / filename).write_text(html, encoding="utf-8")
     print(f'{filename}: {link_count[current]} local document links')
+for old, target in legacy_redirects.items():
+    if old in published:
+        raise ValueError(f"Duplicate redirect: {old}")
+    published.add(old)
+    (output / old).write_text(f"""<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="source-revision" content="{revision}">
+<link rel="canonical" href="https://ehentai.club/{target}">
+<script>location.replace("/{target}" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0;url=/{target}">
+<title>页面已迁移</title></head><body><a href="/{target}">前往新地址</a></body></html>""", encoding="utf-8")
+
 logo_dir = Path(__file__).with_name('logos')
 shutil.copytree(logo_dir, output / 'repo-media/logos')
 shutil.copytree(Path(__file__).with_name('portraits'), output / 'repo-media/portraits')
