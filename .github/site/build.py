@@ -354,6 +354,9 @@ for current, (filename, label) in pages.items():
     if filename == 'us-stocks.html':
         widget = Path(__file__).with_name('stock-tools.html').read_text()
         body.append(BeautifulSoup(widget.split('<script>')[0], 'html.parser'))
+    # Keep the website button selectable and styled by the theme.
+    for image in body.select('a.telegram-dm > img[src="telegram-dm.svg"]'):
+        image.replace_with(image['alt'])
     used = Counter()
     for heading in body.find_all(['h1', 'h2', 'h3', 'h4']):
         name = heading.get_text(' ', strip=True)
