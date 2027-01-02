@@ -71,8 +71,8 @@ guide_links = [
     ('document-4fd935d7c9d9af06.html', '上传教程', 'M12 15V3 M6 9l6-6 6 6 M3 16v5h18v-5'),
     ('document-5caeaef75d08ed36.html', '推荐设置', 'M3 7h4m4 0h10 M3 17h10m4 0h4 M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
-    ('document-ce6b8c046e023c6e.html', '搜索规则', 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
+    ('document-ce6b8c046e023c6e.html', '搜索规则', 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6'),
     ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
     ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
 ]
