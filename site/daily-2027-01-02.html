@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10 年期盈亏平衡通胀率，近 5 个观测日上升 3 个基点 · 每日市场短文</title>
+<script>
+const themeKey = 'ehDonate.theme';
+const root = document.documentElement;
+function restoreTheme() {
+  try {
+    root.dataset.theme = localStorage.getItem(themeKey) === 'dark' ? 'dark' : 'light';
+  } catch { root.dataset.theme ||= 'light'; }
+}
+restoreTheme();
+</script>
+<style>
+body{max-width:710px;margin:auto;padding:28px 5% 64px;background:#f2f5fb;color:#202838;font:17px/1.85 system-ui,sans-serif;--blue:#3857ae;--card:white;--line:#dae1ee;--muted:#566379}
+[data-theme=dark] body{background:#16191f;color:#eef2fa;--blue:#a9c4ff;--card:#202734;--line:#374153;--muted:#b6c1d7}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.4;margin:28px 0 14px}h2{margin:32px 0 8px;font-size:21px}p{margin:10px 0}
+.lead{color:var(--muted)}dl{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--card);border-radius:16px;padding:20px 0;text-align:center}
+dl div+div{border-left:1px solid var(--line)}dt{font-size:clamp(11px,2vw,14px);color:var(--muted)}dd{margin:0;color:var(--blue);font-weight:700;font-size:clamp(15px,3vw,23px)}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid var(--line)}
+table{width:100%;font-size:15px;font-variant-numeric:tabular-nums;background:var(--card);border:1px solid var(--line);border-spacing:0;border-radius:12px;overflow:hidden}
+caption{text-align:left;font-weight:650;padding:12px 0 8px}
+th,td{padding:9px 14px;text-align:right}th:first-child{text-align:left}
+thead{color:var(--muted)}tbody th{font-weight:500}tbody :is(th,td){border-top:1px solid var(--line)}
+tbody tr:last-child{color:var(--blue);background:#6288ff0c;font-weight:650}
+@media(max-width:520px){th,td{padding:8px 4px}table{font-size:12px;line-height:1.55}tbody th{white-space:nowrap}dl{padding:12px 0}dd{font-size:13px}}
+.trend{margin:20px 0 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;font-size:15px;font-variant-numeric:tabular-nums}
+.trend figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.trend output{color:var(--blue);font-weight:600}
+.plot{display:flex;gap:10px;margin:14px 14px 26px 0;height:clamp(155px,28vw,220px)}
+.axis,.dates{font-size:12px;color:var(--muted)}
+.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right}
+.axis span:only-child{margin:auto}
+.track{position:relative;flex:1;color:var(--blue);cursor:crosshair;touch-action:pan-y}
+.track svg{width:100%;height:100%;display:block}
+.track i{position:absolute;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:currentColor;pointer-events:none}
+.track i.active{width:10px;height:10px;box-shadow:0 0 0 2px var(--card),0 0 0 5px #6489ed45}
+.dates span{position:absolute;top:100%;transform:translateX(-50%);white-space:nowrap;pointer-events:none}
+@media(max-width:520px){.trend{padding:12px}.trend output{font-size:13px}.dates,.axis{font-size:11px}}
+</style></head><body>
+<nav><a href="/#guides">← 每日市场短文</a><a href="/articles.html">全部短文</a><span>2027-01-02 · 通胀</span></nav>
+<main><h1>10 年期盈亏平衡通胀率，近 5 个观测日上升 3 个基点</h1><p class="lead">截至 12 月 31 日，最新值为 2.20%，较上次上升 4 个基点。</p><dl><div><dt>近 20 次最低</dt><dd>2.07%</dd></div><div><dt>最新值</dt><dd>2.20%</dd></div><div><dt>近 20 次最高</dt><dd>2.20%</dd></div></dl>
+<figure class="trend">
+<figcaption><strong>近 20 个交易日走势</strong><output>2026-12-31 · 2.20%</output></figcaption>
+<div class="plot">
+<div class="axis"><span>2.20</span><span>2.07</span></div>
+<div class="track" tabindex="0" role="slider" aria-label="逐日查看指标读数"
+ aria-valuemin="1" aria-valuemax="20" aria-valuenow="20" aria-valuetext="2026-12-31 · 2.20%">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="currentColor" stop-opacity=".22"/>
+<stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 6H100M0 28H100M0 50H100M0 72H100M0 94H100" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
+<polygon points="0,100 0.000,53.385 5.263,66.923 10.526,60.154 15.789,53.385 21.053,66.923 26.316,53.385 31.579,80.462 36.842,87.231 42.105,94.000 47.368,80.462 52.632,53.385 57.895,46.615 63.158,39.846 68.421,33.077 73.684,26.308 78.947,26.308 84.211,26.308 89.474,19.538 94.737,33.077 100.000,6.000 100,100" fill="url(#wash)"/>
+<polyline points="0.000,53.385 5.263,66.923 10.526,60.154 15.789,53.385 21.053,66.923 26.316,53.385 31.579,80.462 36.842,87.231 42.105,94.000 47.368,80.462 52.632,53.385 57.895,46.615 63.158,39.846 68.421,33.077 73.684,26.308 78.947,26.308 84.211,26.308 89.474,19.538 94.737,33.077 100.000,6.000" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+</svg><i style="left:0.000%;top:53.385%" data-label="2026-12-03 · 2.13%"></i><i style="left:5.263%;top:66.923%" data-label="2026-12-04 · 2.11%"></i><i style="left:10.526%;top:60.154%" data-label="2026-12-07 · 2.12%"></i><i style="left:15.789%;top:53.385%" data-label="2026-12-08 · 2.13%"></i><i style="left:21.053%;top:66.923%" data-label="2026-12-09 · 2.11%"></i><i style="left:26.316%;top:53.385%" data-label="2026-12-10 · 2.13%"></i><i style="left:31.579%;top:80.462%" data-label="2026-12-11 · 2.09%"></i><i style="left:36.842%;top:87.231%" data-label="2026-12-14 · 2.08%"></i><i style="left:42.105%;top:94.000%" data-label="2026-12-15 · 2.07%"></i><i style="left:47.368%;top:80.462%" data-label="2026-12-16 · 2.09%"></i><i style="left:52.632%;top:53.385%" data-label="2026-12-17 · 2.13%"></i><i style="left:57.895%;top:46.615%" data-label="2026-12-18 · 2.14%"></i><i style="left:63.158%;top:39.846%" data-label="2026-12-21 · 2.15%"></i><i style="left:68.421%;top:33.077%" data-label="2026-12-22 · 2.16%"></i><i style="left:73.684%;top:26.308%" data-label="2026-12-23 · 2.17%"></i><i style="left:78.947%;top:26.308%" data-label="2026-12-24 · 2.17%"></i><i style="left:84.211%;top:26.308%" data-label="2026-12-28 · 2.17%"></i><i style="left:89.474%;top:19.538%" data-label="2026-12-29 · 2.18%"></i><i style="left:94.737%;top:33.077%" data-label="2026-12-30 · 2.16%"></i><i style="left:100.000%;top:6.000%" data-label="2026-12-31 · 2.20%"></i><div class="dates"><span style="left:0.000%">12-03</span><span style="left:26.316%">12-10</span><span style="left:52.632%">12-17</span><span style="left:78.947%">12-24</span><span style="left:100.000%">12-31</span></div></div></div></figure>
+<script>
+(() => {
+ const track=document.querySelector('.track'), dots=track.querySelectorAll('i');
+ const output=document.querySelector('.trend output');
+ let index=dots.length-1;
+ function show(i){
+   dots[index].classList.remove('active');
+   index=Math.max(0,Math.min(dots.length-1,i));
+   dots[index].classList.add('active');
+   output.textContent=dots[index].dataset.label;
+   track.setAttribute('aria-valuenow',index+1);
+   track.setAttribute('aria-valuetext',output.textContent);
+ }
+ function inspect(e){
+   const box=track.getBoundingClientRect();
+   show(Math.round((e.clientX-box.left)/box.width*(dots.length-1)));
+ }
+ track.onpointerdown=track.onpointermove=inspect;
+ track.onpointerleave=e=>{if(e.pointerType==='mouse')show(dots.length-1)};
+ track.onkeydown=e=>{
+   const next={ArrowLeft:index-1,ArrowRight:index+1,ArrowUp:index+1,ArrowDown:index-1,Home:0,End:dots.length-1};
+   if(Object.hasOwn(next,e.key)){e.preventDefault();show(next[e.key])}
+ };
+ show(index);
+})();
+</script>
+<table><caption>10 年期盈亏平衡通胀率 · 最近 6 次有效观测</caption><thead><tr><th scope="col">观测日期</th><th scope="col">指标读数</th><th scope="col">较上次变化</th></tr></thead><tbody><tr><th scope="row">2026-12-23</th><td>2.17%</td><td>上升 1 个基点</td></tr><tr><th scope="row">2026-12-24</th><td>2.17%</td><td>持平</td></tr><tr><th scope="row">2026-12-28</th><td>2.17%</td><td>持平</td></tr><tr><th scope="row">2026-12-29</th><td>2.18%</td><td>上升 1 个基点</td></tr><tr><th scope="row">2026-12-30</th><td>2.16%</td><td>下降 2 个基点</td></tr><tr><th scope="row">2026-12-31</th><td>2.20%</td><td>上升 4 个基点</td></tr></tbody></table>
+<h2>这五个观测日发生了什么？</h2><p>从 12 月 23 日到 12 月 31 日，10 年期盈亏平衡通胀率从 2.17% 变为 2.20%。最近一次变动延续了这段时间的方向。</p><p>这五次变动中，2 次上升，1 次下降，2 次持平。单次变动幅度最大的是 12 月 31 日，幅度为 4 个基点。</p><h2>放在近 20 次读数中看</h2><p>最近 5 次读数的平均值为 2.176%，近 20 次的平均值为 2.134%。</p><p>从 12 月 03 日起，最低值为 2.07%，最高值为 2.20%，两者相差 13 个基点。以最低值为起点、最高值为终点，最新值位于这段区间的 100.0% 处。</p><h2>这项变化意味着什么？</h2><p>这一指标取同期限普通美债与通胀保值美债的收益率之差，反映市场要求的长期通胀补偿。</p><p>按最新读数换算，同期限普通美债与通胀保值美债的收益率相差 220 个基点。如果普通美债收益率上升 5 个基点，实际收益率同时上升 3 个基点，通胀补偿就只增加 2 个基点。</p><h2>下一次数据值得看什么？</h2><p>风险溢价和流动性也会改变这个差值。它对应长期定价，不能直接拿来预测下个月的 PCE。</p></main>
+<footer><a href="https://fred.stlouisfed.org/series/T10YIE">圣路易斯联储 FRED · T10YIE ↗</a><span>数据截至 2026-12-31</span></footer>
+</body></html>
