@@ -68,6 +68,7 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
 published = {v[0] for v in pages.values()}
 guide_links = [
     ('document-c96d5cef825ab2fe.html', '注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
+    ('document-4fd935d7c9d9af06.html', '上传教程', 'M12 15V3 M6 9l6-6 6 6 M3 16v5h18v-5'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
     ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
