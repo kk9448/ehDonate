@@ -499,13 +499,13 @@ def with_navigation(name, html):
     if name not in market_names:
         return html
     primary_tabs = site_tabs
-    tabs = report_tabs
-    if name != 'flash.html':
-        link = f'href="/{name}"'
-        if name in ('holdings.html', 'institutions.html', 'articles.html'):
-            primary_tabs = site_tabs.replace(link, link + ' aria-current="page"')
-            tabs = ''
-        else:
+    tabs = ''
+    if name != 'articles.html':
+        current = 'page' if name == 'earnings.html' else 'true'
+        primary_tabs = site_tabs.replace('href="/earnings.html"', f'href="/earnings.html" aria-current="{current}"')
+        tabs = report_tabs
+        if name != 'flash.html':
+            link = f'href="/{name}"'
             tabs = tabs.replace(link, link + ' aria-current="page"')
     if '{{report_tabs}}' in html:
         html = html.replace('{{report_tabs}}', tabs)
@@ -517,6 +517,8 @@ def with_navigation(name, html):
         html, count = re.subn(r'<nav>.*?</nav><div class="market-links">.*?</div>', '', html, count=1)
         assert count == 1
         marker = '<main>'
+        html = html.replace(marker, marker + tabs, 1)
+        tabs = ''
     elif name == 'flash.html':
         marker = '<header class="top">'
         html = html.replace('<a class="blue" href="/">返回首页 →</a>', '')
