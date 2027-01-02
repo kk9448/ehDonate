@@ -70,8 +70,6 @@ guide_links = [
     ('register.html', 'E站注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
-    ('us-stocks.html', '币安购买美股', 'M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5'),
-    ('binance-promotion.html', '币安活动', 'M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5'),
     ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
     ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
 ]
@@ -317,7 +315,7 @@ def related_icon(key):
 def inline_related_cards(body, filename):
     heading = body.find(id='相关页面链接')
     if not heading:
-        if filename not in {item[0] for item in guide_links}:
+        if filename not in {'us-stocks.html', 'binance-promotion.html'} and filename not in {item[0] for item in guide_links}:
             return
         heading = body.new_tag('h3', id='相关页面链接')
         heading.string = '相关页面链接'
