@@ -14,7 +14,6 @@
 200R 发教程第一步自己e站的bch地址给我,  
 我转bch到e站账户.
 
-推荐自己动手
 
 <a class="telegram-dm" href="https://t.me/carbon_x">Telegram 私信 @carbon_x</a>
 
