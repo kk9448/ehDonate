@@ -67,11 +67,12 @@ with Image.open(Path(__file__).with_name("favicon.png")) as icon:
     icon.save(output / "favicon.png", optimize=True)
 published = {v[0] for v in pages.values()}
 guide_links = [
-    ('register.html', 'E站注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
+    ('document-c96d5cef825ab2fe.html', '注册教程', 'M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20v-1a7 5 0 0 1 14 0v1M19 7v6m-3-3h6'),
+    ('document-4fd935d7c9d9af06.html', '上传教程', 'M12 15V3 M6 9l6-6 6 6 M3 16v5h18v-5'),
+    ('document-5caeaef75d08ed36.html', '推荐设置', 'M3 7h4m4 0h10 M3 17h10m4 0h4 M11 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0 M17 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0'),
     ('donation.html', '捐赠教程', 'M4 3h16v18H4z M8 8h8 M8 12h8 M8 16h5'),
     ('donor-benefits.html', '捐赠用户福利', 'M3 8h18v4H3z M5 12v9h14v-9 M12 8v13 M12 8C2 8 6 -3 12 8C18 -3 22 8 12 8'),
-    ('us-stocks.html', '币安购买美股', 'M3 3v18h18 M6 15l5-5 4 4 6-8 M16 6h5v5'),
-    ('binance-promotion.html', '币安活动', 'M3 5h18v16H3z M7 3v4 M17 3v4 M3 10h18 M8 15l3 3 5-5'),
+    ('document-ce6b8c046e023c6e.html', '搜索规则', 'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6'),
     ('app-downloads.html', 'App下载', 'M12 3v12 M6 9l6 6 6-6 M3 16v5h18v-5'),
     ('proxy-donation.html', '代捐赠', 'M12 21 3 12C-2 5 7 -1 12 6C17 -1 26 5 21 12Z'),
 ]
@@ -255,6 +256,7 @@ for name, filename, size in [('panda', 'panda.png', 960), ('ehviewer', 'ehviewer
         url = web_variant(image, size)
         home = home.replace('{{' + name + '}}', url)
         style = style.replace('{{' + name + '}}', url)
+home = home.replace('href="/eh-guide.html">E站教程', 'href="/donate">E站教程')
 site_header = re.search(r'<header><nav>.*?</nav></header>', home, re.S)[0]
 site_header = site_header.replace('{{theme_button}}', theme_button)
 site_tabs = re.search(r'<div class="market-links">.*?</div>', home)[0]
@@ -317,7 +319,8 @@ def related_icon(key):
 def inline_related_cards(body, filename):
     heading = body.find(id='相关页面链接')
     if not heading:
-        if filename not in {item[0] for item in guide_links}:
+        if filename not in {'register.html', 'donation.html', 'donor-benefits.html', 'us-stocks.html',
+                            'binance-promotion.html', 'app-downloads.html', 'proxy-donation.html'}:
             return
         heading = body.new_tag('h3', id='相关页面链接')
         heading.string = '相关页面链接'
@@ -378,10 +381,8 @@ for current, (filename, label) in pages.items():
     inline_related_cards(body, filename)
     assert not body.find(['script','iframe','object','embed'])
     section = guide_sections.get(filename, filename)
-    primary_tabs = site_tabs
-    if section == 'eh-guide.html':
-        current_tab = 'page' if filename == section else 'true'
-        primary_tabs = site_tabs.replace('href="/eh-guide.html"', f'href="/eh-guide.html" aria-current="{current_tab}"')
+    current_tab = 'page' if filename == 'donation.html' else 'true'
+    primary_tabs = site_tabs.replace('href="/donate"', f'href="/donate" aria-current="{current_tab}"')
     links = []
     for outfile, title, icon in guide_links:
         if outfile in published:
@@ -497,13 +498,13 @@ def with_navigation(name, html):
     if name not in market_names:
         return html
     primary_tabs = site_tabs
-    tabs = report_tabs
-    if name != 'flash.html':
-        link = f'href="/{name}"'
-        if name in ('holdings.html', 'institutions.html', 'articles.html'):
-            primary_tabs = site_tabs.replace(link, link + ' aria-current="page"')
-            tabs = ''
-        else:
+    tabs = ''
+    if name != 'articles.html':
+        current = 'page' if name == 'earnings.html' else 'true'
+        primary_tabs = site_tabs.replace('href="/earnings.html"', f'href="/earnings.html" aria-current="{current}"')
+        tabs = report_tabs
+        if name != 'flash.html':
+            link = f'href="/{name}"'
             tabs = tabs.replace(link, link + ' aria-current="page"')
     if '{{report_tabs}}' in html:
         html = html.replace('{{report_tabs}}', tabs)
@@ -515,6 +516,8 @@ def with_navigation(name, html):
         html, count = re.subn(r'<nav>.*?</nav><div class="market-links">.*?</div>', '', html, count=1)
         assert count == 1
         marker = '<main>'
+        html = html.replace(marker, marker + tabs, 1)
+        tabs = ''
     elif name == 'flash.html':
         marker = '<header class="top">'
         html = html.replace('<a class="blue" href="/">返回首页 →</a>', '')
