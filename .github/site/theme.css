@@ -81,6 +81,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--active); outlin
 .readme ul, .readme ol { padding-left: 1.5em; }
 .readme li { margin: 4px 0; }
 .readme li p { margin: 0 0 5px; }
+.readme a.telegram-dm {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: #0876b2;
+  color: white;
+  text-decoration: none;
+}
+.readme a.telegram-dm:hover { background: #075c8c; color: white; }
 .readme a { font-weight: 550; }
 .readme a:hover { background: var(--surface-hover); color: var(--link-hover); }
 .readme figure { margin: 1em 0; }

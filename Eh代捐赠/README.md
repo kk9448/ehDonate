@@ -16,7 +16,6 @@
 
 推荐自己动手
 
-1) 加入telegram群组https://t.me/carbon_research  
-2) 私聊@carbon_x  
-3) 如果发现无法私聊, 请找 @Spambot 讓它解除你全域限制  
-4) 我看见消息, 就会帮你会完成捐赠.
+<a class="telegram-dm" href="https://t.me/carbon_x">Telegram 私信 @carbon_x</a>
+
+如果无法私聊，请联系 @Spambot 查看账号限制。收到消息后，我会帮你完成捐赠。
