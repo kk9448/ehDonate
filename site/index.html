@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-revision" content="11b8b686e57a2b27799703983bc74e3b48e97933">
+<meta name="source-revision" content="31ca797a7a6e258673a349c83c5bf4c4428097da">
 <title>ehDonate｜捐献与教程</title>
 <link rel="icon" href="/favicon.png">
 <script>
@@ -160,20 +160,18 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 }
 @media(max-width:760px){.grid.services{grid-template-columns:1fr}}
 #guides .feature{grid-template-columns:clamp(200px,42%,320px) minmax(0,1fr);padding:10px;gap:12px}
-#guides .preview{--accent:#032cd6;--row:11.7%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
-#guides .teal{--accent:#005c38;--row:53.85%;--top:31%;--bottom:2%}
-#guides .violet{--accent:#9028d3;--row:96.9%;--top:25%;--bottom:0%}
+#guides .preview{--accent:#032cd6;--row:0%;--top:37%;--bottom:9%;container-type:inline-size;position:relative;aspect-ratio:2.2;overflow:hidden;border-radius:10px;background:white;color:#090a0e;box-shadow:0 2px 6px #10204726;font-variant-numeric:tabular-nums}
+#guides .teal{--accent:#005c38;--row:50%;--top:31%;--bottom:2%}
+#guides .violet{--accent:#9028d3;--row:100%;--top:25%;--bottom:0%}
 /* Show only the photo side of each row in the approved artwork. */
-#guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("/repo-media/optimized/add300fafe47c9210081.webp") 96% var(--row)/181% 351% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
+#guides .preview:before{content:"";position:absolute;inset:0 0 0 43%;background:url("/repo-media/optimized/b1758ba4d0815ff3afbb.webp") 30% var(--row)/160% 302% no-repeat;clip-path:polygon(var(--top) 0,100% 0,100% 100%,var(--bottom) 100%)}
 /* Each extra sheet contains a 2×2 grid. Inset the crop to hide adjacent photos. */
 #guides .rates{--photo:url("/repo-media/optimized/97d36c1d511cbb4f12d5.webp")}
 #guides .economy{--photo:url("/repo-media/optimized/6f980784b5b4ca50078a.webp")}
 #guides :is(.rates,.economy):before{inset:0 0 0 46%;background:var(--photo) var(--x,1%) var(--y,1%)/204% 204% no-repeat;clip-path:polygon(21% 0,100% 0,100% 100%,0 100%)}
 #guides :is(.interest,.capitol,.skyline,.calculator){--x:99%}
 #guides :is(.bond,.capitol,.shopping,.calculator){--y:99%}
-#guides .metric{display:flex;align-items:center;justify-content:space-between;margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
-#guides .metric small{background:var(--accent);color:white;font-size:4.4cqw;padding:.16em .4em;border-radius:.35em}
-#guides .metric small:empty{display:none}
+#guides .metric{margin:4cqw 48% 0 4%;font-size:5.8cqw;font-weight:800;line-height:1.2}
 #guides .preview b{display:block;margin:1cqw 4%;font-size:10cqw;font-weight:850;line-height:1.15;letter-spacing:-.035em}
 #guides .preview svg{position:absolute;bottom:9%;left:2%;width:46%;height:30%;color:var(--accent);stroke:none}
 #guides .compare{position:absolute;inset:auto 55% 6% 3%;font-size:4cqw;font-weight:700;line-height:1.7}
@@ -369,7 +367,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <div class="guide-list">
 <a class="card feature" href="/daily-2027-01-02.html">
 <div class="preview violet economy inflation">
-<div class="metric">通胀补偿<small>20 日</small></div>
+<div class="metric">通胀补偿</div>
 <b>2.20%</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
 <path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="10.00,25.23 19.37,30.15 28.74,27.69 38.11,25.23 47.47,30.15 56.84,25.23 66.21,35.08 75.58,37.54 84.95,40.00 94.32,35.08 103.68,25.23 113.05,22.77 122.42,20.31 131.79,17.85 141.16,15.38 150.53,15.38 159.89,15.38 169.26,12.92 178.63,17.85 188.00,8.00" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
@@ -379,7 +377,7 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h3>10 年期盈亏平衡通胀率，近 5 个观测日上升 3 个基点</h3><p>截至 12 月 31 日，最新值为 2.20%，较上次上升 4 个基点。</p></div></a>
 <a class="card feature" href="/daily-2027-01-01.html">
 <div class="preview blue rates bond">
-<div class="metric">2 年美债<small>20 日</small></div>
+<div class="metric">2 年美债</div>
 <b>4.83%</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
 <path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="10.00,8.00 19.37,8.00 28.74,19.79 38.11,19.79 47.47,13.05 56.84,21.47 66.21,21.47 75.58,28.21 84.95,31.58 94.32,40.00 103.68,33.26 113.05,16.42 122.42,16.42 131.79,8.00 141.16,9.68 150.53,8.00 159.89,9.68 169.26,9.68 178.63,9.68 188.00,13.05" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
@@ -389,14 +387,14 @@ footer{justify-content:space-between;color:#64728a;margin:36px 0;padding:18px 0;
 <h3>2 年期美债收益率，近 5 个观测日下降 2 个基点</h3><p>截至 12 月 30 日，最新值为 4.83%，较上次下降 2 个基点。</p></div></a>
 <a class="card feature" href="/daily-2026-12-31.html">
 <div class="preview teal rates interest">
-<div class="metric">实际利率<small>20 日</small></div>
+<div class="metric">实际利率</div>
 <b>2.89%</b><svg viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true">
 <path d="M10 10H190 M10 25H190 M10 40H190" stroke="#d2dae4" stroke-width="1.5" stroke-dasharray="5 3"/>
 <polyline points="10.00,20.44 19.37,15.11 28.74,8.00 38.11,16.89 47.47,18.67 56.84,20.44 66.21,32.89 75.58,34.67 84.95,36.44 94.32,38.22 103.68,40.00 113.05,32.89 122.42,24.00 131.79,27.56 141.16,22.22 150.53,24.00 159.89,24.00 169.26,22.22 178.63,22.22 188.00,18.67" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
 <circle cx="188" cy="18.666666666666668" r="6" fill="currentColor" opacity=".2"/>
 <circle cx="188" cy="18.666666666666668" r="3.4" fill="currentColor" stroke="white"/></svg></div>
 <div><div class="tags"><span>实际利率</span><span>2026-12-31</span></div>
-<h3>10 年期美债实际收益率，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 29 日，最新值为 2.89%，较上次上升 2 个基点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=11b8b686e57a2b27799703983bc74e3b48e97933" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
+<h3>10 年期美债实际收益率，近 5 个观测日上升 2 个基点</h3><p>截至 12 月 29 日，最新值为 2.89%，较上次上升 2 个基点。</p></div></a></div></section><iframe id="home-calendar" title="市场关注日历" src="/calendar.html?home=1&amp;v=31ca797a7a6e258673a349c83c5bf4c4428097da" style="display:block;width:100%;height:auto;align-self:stretch;min-height:360px;border:0;margin:0;background:transparent"></iframe>
 <script>
 {const frame=document.getElementById('home-calendar');frame.addEventListener('load',()=>{
 
